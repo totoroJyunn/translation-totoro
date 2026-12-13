@@ -1,0 +1,81 @@
+{
+ "fea0eeca50168e82353f9b9a4b4620c385ffd792": {
+  "ru": "VIERTES  KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| VIERTES | 第四 | viertes | 序数词，中性单数第一格，作定语 | Das ist das vierte Buch.｜这是第四本书。 |\n| KAPITEL | 章 | Kapitel | 名词，中性单数第一格 | Das Kapitel ist lang.｜这一章很长。 |\n```",
+  "rows": [
+   [
+    "viertes",
+    "VIERTES",
+    "第四",
+    "序数词，中性单数第一格，作定语",
+    "Das ist das vierte Buch.｜这是第四本书。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性单数第一格",
+    "Das Kapitel ist lang.｜这一章很长。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "d03ec3d67b276a4fb60b0025a5efc5733dec5e91": {
+  "ru": "Ein  schweigsamer  Alter  und  ein  zungenfertiger Junger",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Ein | 一个 | ein | 不定冠词，阳性单数主格 | Ein Mann kommt.｜一个男人来了。 |\n| schweigsamer | 沉默寡言的 | schweigsam | 形容词，阳性单数主格，强变化 | Er ist ein schweigsamer Mensch.｜他是一个沉默寡言的人。 |\n| Alter | 老人 | Alter | 名词，阳性单数主格（形容词作名词） | Der Alte sitzt dort.｜那位老人坐在那里。 |\n| und | 和 | und | 连词 | Ich und du.｜我和你。 |\n| ein | 一个 | ein | 不定冠词，阳性单数主格 | Ein Kind spielt.｜一个孩子在玩。 |\n| zungenfertiger | 能说会道的 | zungenfertig | 形容词，阳性单数主格，强变化 | Er ist ein zungenfertiger Redner.｜他是一个能说会道的演说家。 |\n| Junger | 年轻人 | Junger | 名词，阳性单数主格（形容词作名词） | Der Junge lacht.｜那个年轻人笑了。 |\n```",
+  "rows": [
+   [
+    "ein",
+    "Ein",
+    "一个",
+    "不定冠词，阳性单数主格",
+    "Ein Mann kommt.｜一个男人来了。"
+   ],
+   [
+    "schweigsam",
+    "schweigsamer",
+    "沉默寡言的",
+    "形容词，阳性单数主格，强变化",
+    "Er ist ein schweigsamer Mensch.｜他是一个沉默寡言的人。"
+   ],
+   [
+    "Alter",
+    "Alter",
+    "老人",
+    "名词，阳性单数主格（形容词作名词）",
+    "Der Alte sitzt dort.｜那位老人坐在那里。"
+   ],
+   [
+    "und",
+    "und",
+    "和",
+    "连词",
+    "Ich und du.｜我和你。"
+   ],
+   [
+    "ein",
+    "ein",
+    "一个",
+    "不定冠词，阳性单数主格",
+    "Ein Kind spielt.｜一个孩子在玩。"
+   ],
+   [
+    "zungenfertig",
+    "zungenfertiger",
+    "能说会道的",
+    "形容词，阳性单数主格，强变化",
+    "Er ist ein zungenfertiger Redner.｜他是一个能说会道的演说家。"
+   ],
+   [
+    "Junger",
+    "Junger",
+    "年轻人",
+    "名词，阳性单数主格（形容词作名词）",
+    "Der Junge lacht.｜那个年轻人笑了。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

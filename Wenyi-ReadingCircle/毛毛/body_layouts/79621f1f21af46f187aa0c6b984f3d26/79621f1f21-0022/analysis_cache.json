@@ -1,0 +1,60 @@
+{
+ "35930affee0f46b06f5c2b800226acbfeaf687fd": {
+  "ru": "ZWANZIGSTES  KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| ZWANZIGSTES | 第二十 | zwanzigste | 序数词，中性单数第一格（与 KAPITEL 一致） | Das zwanzigste Jahr war schön.｜第二十年很美好。 |\n| KAPITEL | 章节 | Kapitel | 名词，中性单数第一格 | Das Kapitel ist lang.｜这一章很长。 |\n```",
+  "rows": [
+   [
+    "zwanzigste",
+    "ZWANZIGSTES",
+    "第二十",
+    "序数词，中性单数第一格（与 KAPITEL 一致）",
+    "Das zwanzigste Jahr war schön.｜第二十年很美好。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章节",
+    "名词，中性单数第一格",
+    "Das Kapitel ist lang.｜这一章很长。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "a9937bf5df8a65de865bb9854a57821b723300f1": {
+  "ru": "Die  Verfolgung  der  Verfolger",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Die | 这（定冠词，阴性单数主格） | der | 定冠词，阴性单数主格 | Die Frau ist nett.｜这位女士很友善。 |\n| Verfolgung | 追捕 | Verfolgung | 名词，阴性单数主格 | Die Verfolgung beginnt.｜追捕开始了。 |\n| der | 的（定冠词，复数属格） | der | 定冠词，复数属格 | Das Haus der Eltern.｜父母的房子。 |\n| Verfolger | 追捕者 | Verfolger | 名词，阳性复数属格 | Die Spur der Verfolger.｜追捕者的踪迹。 |\n```",
+  "rows": [
+   [
+    "der",
+    "Die",
+    "这（定冠词，阴性单数主格）",
+    "定冠词，阴性单数主格",
+    "Die Frau ist nett.｜这位女士很友善。"
+   ],
+   [
+    "Verfolgung",
+    "Verfolgung",
+    "追捕",
+    "名词，阴性单数主格",
+    "Die Verfolgung beginnt.｜追捕开始了。"
+   ],
+   [
+    "der",
+    "der",
+    "的（定冠词，复数属格）",
+    "定冠词，复数属格",
+    "Das Haus der Eltern.｜父母的房子。"
+   ],
+   [
+    "Verfolger",
+    "Verfolger",
+    "追捕者",
+    "名词，阳性复数属格",
+    "Die Spur der Verfolger.｜追捕者的踪迹。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "0efd45f8f2c2a2c09c923fb37afc8b71e195c531": {
+  "ru": "ZWEITER  TEIL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| ZWEITER | 第二 | zweiter | 序数词，阳性主格单数 | Das ist mein zweiter Versuch.｜这是我的第二次尝试。 |\n| TEIL | 部分 | Teil | 名词，阳性主格单数 | Der erste Teil ist fertig.｜第一部分完成了。 |\n```",
+  "rows": [
+   [
+    "zweiter",
+    "ZWEITER",
+    "第二",
+    "序数词，阳性主格单数",
+    "Das ist mein zweiter Versuch.｜这是我的第二次尝试。"
+   ],
+   [
+    "Teil",
+    "TEIL",
+    "部分",
+    "名词，阳性主格单数",
+    "Der erste Teil ist fertig.｜第一部分完成了。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "1a846c59dd629221a3c23aa992f7de1a9b3a4480": {
+  "ru": "DIE  GRAUEN  HERREN",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| DIE | 那些 | die | 定冠词，复数主格，用于阴性名词复数 | Die Bücher sind neu.｜这些书是新的。 |\n| GRAUEN | 灰色的 | grau | 形容词，复数主格，弱变化（前有定冠词） | Die grauen Wolken ziehen.｜灰色的云在移动。 |\n| HERREN | 先生们 | Herr | 名词，阳性复数主格 | Die Herren warten draußen.｜先生们在外面等着。 |\n```",
+  "rows": [
+   [
+    "die",
+    "DIE",
+    "那些",
+    "定冠词，复数主格，用于阴性名词复数",
+    "Die Bücher sind neu.｜这些书是新的。"
+   ],
+   [
+    "grau",
+    "GRAUEN",
+    "灰色的",
+    "形容词，复数主格，弱变化（前有定冠词）",
+    "Die grauen Wolken ziehen.｜灰色的云在移动。"
+   ],
+   [
+    "Herr",
+    "HERREN",
+    "先生们",
+    "名词，阳性复数主格",
+    "Die Herren warten draußen.｜先生们在外面等着。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

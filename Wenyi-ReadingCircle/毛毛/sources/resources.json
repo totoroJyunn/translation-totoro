@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "05a6c632545e4973b71e3086aaef2fea",
+      "name": "Momo.epub",
+      "path": "sources/original.epub",
+      "sha256": "143489d980f3b69b1d574457a7dfca3d7612605bf13a88d6aaaa79cb34b9aaaa",
+      "size": 747172,
+      "role": "original",
+      "language": "de",
+      "added_at": "2026-11-26T06:24:13.870115+00:00"
+    },
+    {
+      "id": "7855125336e9442abddb80db246b6c21",
+      "name": "Momo_ch.epub",
+      "path": "sources/f18be69cbf1ac67e-Momo_ch.epub",
+      "sha256": "f18be69cbf1ac67ecee62e9f41edbe6de8a7d28eecc4abf3a8760ea7bd6e16a5",
+      "size": 278318,
+      "role": "reference",
+      "language": "zh",
+      "added_at": "2026-11-26T06:24:13.878377+00:00"
+    },
+    {
+      "id": "d901733232804cd4b4c305a4c1b7a559",
+      "name": "Momo_en.epub",
+      "path": "sources/619442289443cef6-Momo_en.epub",
+      "sha256": "619442289443cef6e531c66ba2d413deabb37798660802680d0f0ff1c546eae3",
+      "size": 2105653,
+      "role": "reference",
+      "language": "en",
+      "added_at": "2026-11-26T06:24:13.884533+00:00"
+    },
+    {
+      "id": "275c0f3adbf8482ea0cc3f27b868134b",
+      "name": "Momo_fr.epub",
+      "path": "sources/670dd2eecc666731-Momo_fr.epub",
+      "sha256": "670dd2eecc6667314a5f15e65ac603b8282e9261c2e1104928102e2e4f7db497",
+      "size": 309235,
+      "role": "reference",
+      "language": "fr",
+      "added_at": "2026-11-26T06:24:13.891350+00:00"
+    },
+    {
+      "id": "135a9c4756634b1fae2d67305af70e94",
+      "name": "Momo_ja.epub",
+      "path": "sources/37006f1d02a57068-Momo_ja.epub",
+      "sha256": "37006f1d02a5706846da2c119621d2de09b68df818008c16eedaa46ca25a2601",
+      "size": 4726559,
+      "role": "reference",
+      "language": "ja",
+      "added_at": "2026-11-26T06:24:13.901795+00:00"
+    },
+    {
+      "id": "b66822e365dd478380e8eb96b99414b8",
+      "name": "Momo.mp3.amux.mkv",
+      "path": "sources/211eb4b3d3393980-Momo.mp3.amux.mkv",
+      "sha256": "211eb4b3d33939801467402716012bf03fe586f738fc9c6e763bf9ffaabc58cd",
+      "size": 603189879,
+      "role": "audio",
+      "language": "de",
+      "added_at": "2026-11-26T06:24:14.579980+00:00"
+    }
+  ]
+}

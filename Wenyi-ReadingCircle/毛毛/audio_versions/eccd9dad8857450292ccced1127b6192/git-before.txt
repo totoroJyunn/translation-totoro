@@ -1,0 +1,86 @@
+ M ../README.md
+ M ../scripts/analyze_deepseek.py
+ M ../scripts/book_alignment.py
+ M ../scripts/book_import.py
+ M ../scripts/study_server.py
+ M ../tests/test_book_import.py
+ M ../tests/test_sentence_study.cjs
+ M ../web/study.css
+ M ../web/study.html
+ M ../web/study.js
+?? ../.DS_Store
+?? ../AGENTS.md
+?? ../analysis_cache.json
+?? ../asr_c12.log
+?? ../asr_pilot.log
+?? ../audio.m4a
+?? ../build.log
+?? ../concat.txt
+?? ../convert.log
+?? ../docs/
+?? ../entries.json
+?? ../library_state.json
+?? ../render.log
+?? ../requirements-speech.txt
+?? ../scripts/alignment_prototype.py
+?? ../scripts/alignment_workbench.py
+?? ../scripts/body_organization.py
+?? ../scripts/correction_import.py
+?? ../scripts/cue_structure.py
+?? ../scripts/ebook_audio.py
+?? ../scripts/ebook_nearby.py
+?? ../scripts/ebook_reader.py
+?? ../scripts/ebook_tools.py
+?? ../scripts/edition_alignment.py
+?? ../scripts/external_tasks.py
+?? ../scripts/external_translation.py
+?? ../scripts/grammar_refresh.py
+?? ../scripts/learning_package.py
+?? ../scripts/library_home.py
+?? ../scripts/library_view.py
+?? ../scripts/reading_document.py
+?? ../scripts/subtitle_book.py
+?? ../scripts/subtitle_exchange.py
+?? ../scripts/timeline_editor.py
+?? ../scripts/wenyi_import.py
+?? ../scripts/word_speech.py
+?? ../tests/test_alignment_boundary_move.py
+?? ../tests/test_body_organization.py
+?? ../tests/test_combined_tasks.py
+?? ../tests/test_correction_import.py
+?? ../tests/test_cue_selection.cjs
+?? ../tests/test_cue_structure.py
+?? ../tests/test_ebook_flow.py
+?? ../tests/test_ebook_http.py
+?? ../tests/test_ebook_nearby.py
+?? ../tests/test_ebook_reader.py
+?? ../tests/test_epub_playback.js
+?? ../tests/test_external_tasks.py
+?? ../tests/test_external_translation.py
+?? ../tests/test_grammar_jobs.py
+?? ../tests/test_grammar_refresh.py
+?? ../tests/test_imported_catalog.py
+?? ../tests/test_learning_package.py
+?? ../tests/test_library_delete.py
+?? ../tests/test_library_home.py
+?? ../tests/test_library_resegment.py
+?? ../tests/test_library_view.py
+?? ../tests/test_live_seam.cjs
+?? ../tests/test_reading_continuation.cjs
+?? ../tests/test_reading_document.py
+?? ../tests/test_shortcuts.cjs
+?? ../tests/test_study_controls.cjs
+?? ../tests/test_subdivide_reading.py
+?? ../tests/test_subtitle_book_smoke.py
+?? ../tests/test_timeline_editor.cjs
+?? ../tests/test_timeline_editor.py
+?? ../tests/test_timeline_viewport.cjs
+?? ../tests/test_wenyi_import.py
+?? ../video_only.mp4
+?? ../web/alignment_workbench.html
+?? ../web/edition_reading.js
+?? ../web/library.css
+?? ../web/library.js
+?? ../web/reader_ui.js
+?? ./
+?? "../\347\275\252\344\270\216\347\275\232/"

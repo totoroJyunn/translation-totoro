@@ -1,0 +1,67 @@
+{
+ "80d628c0ec0fef6c9241d39fcce26f26f48c5bbf": {
+  "ru": "ACHTZEHNTES  KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| ACHTZEHNTES | 第十八 | achtzehnte | 序数词，中性单数第一格（作定语） | Das achtzehnte Kapitel ist kurz.｜第十八章很短。 |\n| KAPITEL | 章 | Kapitel | 名词，中性单数第一格 | Das Kapitel beginnt hier.｜这一章从这里开始。 |\n```",
+  "rows": [
+   [
+    "achtzehnte",
+    "ACHTZEHNTES",
+    "第十八",
+    "序数词，中性单数第一格（作定语）",
+    "Das achtzehnte Kapitel ist kurz.｜第十八章很短。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性单数第一格",
+    "Das Kapitel beginnt hier.｜这一章从这里开始。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "21eabe0cd15b909e620d05d4052ab778ca331f36": {
+  "ru": "Wenn  man  voraussieht  ohne  zurückzuschauen",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Wenn | 如果 | wenn | 连词，引导条件从句 | Wenn es regnet, bleiben wir hier.｜如果下雨，我们就待在这里。 |\n| man | 人们 | man | 不定代词，主格，单数 | Man kann das leicht lernen.｜人们可以轻松学会这个。 |\n| voraussieht | 预见 | voraussehen | 动词，第三人称单数现在时，可分动词 | Er sieht das Problem voraus.｜他预见到了这个问题。 |\n| ohne | 不，没有 | ohne | 前置词，支配第四格；此处引导不定式结构 | Ohne zu essen, geht er los.｜他没吃饭就出发了。 |\n| zurückzuschauen | 回头看 | zurückschauen | 动词，带 zu 的不定式，可分动词 | Ich versuche, zurückzuschauen.｜我试着回头看。 |\n```",
+  "rows": [
+   [
+    "wenn",
+    "Wenn",
+    "如果",
+    "连词，引导条件从句",
+    "Wenn es regnet, bleiben wir hier.｜如果下雨，我们就待在这里。"
+   ],
+   [
+    "man",
+    "man",
+    "人们",
+    "不定代词，主格，单数",
+    "Man kann das leicht lernen.｜人们可以轻松学会这个。"
+   ],
+   [
+    "voraussehen",
+    "voraussieht",
+    "预见",
+    "动词，第三人称单数现在时，可分动词",
+    "Er sieht das Problem voraus.｜他预见到了这个问题。"
+   ],
+   [
+    "ohne",
+    "ohne",
+    "不，没有",
+    "前置词，支配第四格；此处引导不定式结构",
+    "Ohne zu essen, geht er los.｜他没吃饭就出发了。"
+   ],
+   [
+    "zurückschauen",
+    "zurückzuschauen",
+    "回头看",
+    "动词，带 zu 的不定式，可分动词",
+    "Ich versuche, zurückzuschauen.｜我试着回头看。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

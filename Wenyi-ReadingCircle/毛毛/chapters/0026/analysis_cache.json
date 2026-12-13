@@ -1,0 +1,46 @@
+{
+ "dcd83abd22686710f5751be2dfe782a2cc4889b3": {
+  "ru": "DRITTER  TEIL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| DRITTER | 第三 | dritter | 序数词，阳性主格单数，用于修饰 TEIL | Das ist der dritte Tag.｜这是第三天。 |\n| TEIL | 部分；篇 | Teil | 名词，阳性主格单数 | Der erste Teil ist fertig.｜第一部分完成了。 |\n```",
+  "rows": [
+   [
+    "dritter",
+    "DRITTER",
+    "第三",
+    "序数词，阳性主格单数，用于修饰 TEIL",
+    "Das ist der dritte Tag.｜这是第三天。"
+   ],
+   [
+    "Teil",
+    "TEIL",
+    "部分；篇",
+    "名词，阳性主格单数",
+    "Der erste Teil ist fertig.｜第一部分完成了。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "9e5a75452ade7734727ef92ec263e701b28b79c3": {
+  "ru": "DIE  STUNDEN-BLUMEN",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| DIE | 这些（复数定冠词） | der | 定冠词，复数，主格 | Die Blumen blühen.｜花开了。 |\n| STUNDEN-BLUMEN | 时之花（复合名词，复数） | Stunden-Blume | 名词，阴性，复数，主格 | Die Stunden-Blumen leuchten.｜时之花闪耀。 |\n```",
+  "rows": [
+   [
+    "der",
+    "DIE",
+    "这些（复数定冠词）",
+    "定冠词，复数，主格",
+    "Die Blumen blühen.｜花开了。"
+   ],
+   [
+    "Stunden-Blume",
+    "STUNDEN-BLUMEN",
+    "时之花（复合名词，复数）",
+    "名词，阴性，复数，主格",
+    "Die Stunden-Blumen leuchten.｜时之花闪耀。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

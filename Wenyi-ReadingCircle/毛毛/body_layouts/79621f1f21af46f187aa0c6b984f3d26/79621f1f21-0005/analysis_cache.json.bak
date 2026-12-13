@@ -1,0 +1,24 @@
+{
+ "fea0eeca50168e82353f9b9a4b4620c385ffd792": {
+  "ru": "VIERTES  KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| VIERTES | 第四 | viertes | 序数词，中性单数第一格，作定语 | Das ist das vierte Buch.｜这是第四本书。 |\n| KAPITEL | 章 | Kapitel | 名词，中性单数第一格 | Das Kapitel ist lang.｜这一章很长。 |\n```",
+  "rows": [
+   [
+    "viertes",
+    "VIERTES",
+    "第四",
+    "序数词，中性单数第一格，作定语",
+    "Das ist das vierte Buch.｜这是第四本书。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性单数第一格",
+    "Das Kapitel ist lang.｜这一章很长。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

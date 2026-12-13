@@ -1,0 +1,89 @@
+{
+ "b440ff426a9599f01a48a55d1ba41fa2a3574936": {
+  "ru": "ZEHNTES  KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| ZEHNTES | 第十 | zehnt | 序数词，中性、单数、主格（此处作章节标题用，大写） | Das zehnte Buch ist neu.｜第十本书是新的。 |\n| KAPITEL | 章 | Kapitel | 名词，中性、单数、主格（此处作标题用，大写） | Das Kapitel ist kurz.｜这一章很短。 |\n```",
+  "rows": [
+   [
+    "zehnt",
+    "ZEHNTES",
+    "第十",
+    "序数词，中性、单数、主格（此处作章节标题用，大写）",
+    "Das zehnte Buch ist neu.｜第十本书是新的。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性、单数、主格（此处作标题用，大写）",
+    "Das Kapitel ist kurz.｜这一章很短。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "ca60ccbd06cc39b8d846d7017fda4bdf7a344204": {
+  "ru": "Eine  wilde  Verfolgung",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Eine | 一场 | ein | 不定冠词，阴性单数主格 | Eine Frau lacht.｜一个女人在笑。 |\n| wilde | 狂野的 | wild | 形容词，阴性单数主格，弱变化 | Ein wilder Hund bellt.｜一只野狗在叫。 |\n| Verfolgung | 追逐 | Verfolgung | 名词，阴性单数主格 | Die Verfolgung endet.｜追逐结束了。 |\n```",
+  "rows": [
+   [
+    "ein",
+    "Eine",
+    "一场",
+    "不定冠词，阴性单数主格",
+    "Eine Frau lacht.｜一个女人在笑。"
+   ],
+   [
+    "wild",
+    "wilde",
+    "狂野的",
+    "形容词，阴性单数主格，弱变化",
+    "Ein wilder Hund bellt.｜一只野狗在叫。"
+   ],
+   [
+    "Verfolgung",
+    "Verfolgung",
+    "追逐",
+    "名词，阴性单数主格",
+    "Die Verfolgung endet.｜追逐结束了。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "c64963d20b87eee4f37c14bbebcca733a17338a9": {
+  "ru": "und  eine  geruhsame  Flucht",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| und | 和 | und | 连词，并列连接 | Brot und Wasser｜面包和水 |\n| eine | 一个 | ein | 不定冠词，阴性单数主格/宾格 | eine Frau｜一个女人 |\n| geruhsame | 平静的 | geruhsam | 形容词，弱变化，阴性单数主格/宾格 | ein geruhsamer Tag｜平静的一天 |\n| Flucht | 逃亡 | Flucht | 名词，阴性单数主格/宾格 | die Flucht planen｜策划逃亡 |\n```",
+  "rows": [
+   [
+    "und",
+    "und",
+    "和",
+    "连词，并列连接",
+    "Brot und Wasser｜面包和水"
+   ],
+   [
+    "ein",
+    "eine",
+    "一个",
+    "不定冠词，阴性单数主格/宾格",
+    "eine Frau｜一个女人"
+   ],
+   [
+    "geruhsam",
+    "geruhsame",
+    "平静的",
+    "形容词，弱变化，阴性单数主格/宾格",
+    "ein geruhsamer Tag｜平静的一天"
+   ],
+   [
+    "Flucht",
+    "Flucht",
+    "逃亡",
+    "名词，阴性单数主格/宾格",
+    "die Flucht planen｜策划逃亡"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

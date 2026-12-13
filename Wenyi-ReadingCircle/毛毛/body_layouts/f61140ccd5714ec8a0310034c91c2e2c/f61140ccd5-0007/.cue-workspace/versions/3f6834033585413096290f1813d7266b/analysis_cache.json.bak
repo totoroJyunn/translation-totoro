@@ -1,0 +1,45 @@
+{
+ "ffdb283cdbe98212a5c05c05b33ee32dd7d984f7": {
+  "ru": "ZWEITER  TEIL:\nDIE  GRAUEN  HERREN",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| ZWEITER | 第二 | zweite | 序数词，阳性主格单数 | Das ist der zweite Tag.｜这是第二天。 |\n| TEIL | 部分 | Teil | 名词，阳性主格单数 | Der Teil fehlt.｜这部分缺失了。 |\n| DIE | 定冠词 | der | 定冠词，复数主格 | Die Kinder spielen.｜孩子们在玩。 |\n| GRAUEN | 灰色的 | grau | 形容词，弱变化复数主格 | Die grauen Wolken ziehen.｜灰色的云在移动。 |\n| HERREN | 先生们 | Herr | 名词，阳性复数主格 | Die Herren warten.｜先生们在等待。 |\n```",
+  "rows": [
+   [
+    "zweite",
+    "ZWEITER",
+    "第二",
+    "序数词，阳性主格单数",
+    "Das ist der zweite Tag.｜这是第二天。"
+   ],
+   [
+    "Teil",
+    "TEIL",
+    "部分",
+    "名词，阳性主格单数",
+    "Der Teil fehlt.｜这部分缺失了。"
+   ],
+   [
+    "der",
+    "DIE",
+    "定冠词",
+    "定冠词，复数主格",
+    "Die Kinder spielen.｜孩子们在玩。"
+   ],
+   [
+    "grau",
+    "GRAUEN",
+    "灰色的",
+    "形容词，弱变化复数主格",
+    "Die grauen Wolken ziehen.｜灰色的云在移动。"
+   ],
+   [
+    "Herr",
+    "HERREN",
+    "先生们",
+    "名词，阳性复数主格",
+    "Die Herren warten.｜先生们在等待。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

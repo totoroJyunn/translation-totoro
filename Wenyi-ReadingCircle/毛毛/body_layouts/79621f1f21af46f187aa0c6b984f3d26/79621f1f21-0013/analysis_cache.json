@@ -1,0 +1,88 @@
+{
+ "6039ea75d6ed40295b6744b8f8b61163774920d1": {
+  "ru": "ELFTES  KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| ELFTES | 第十一 | elfte | 序数词，中性主格单数，作定语 | Das elfte Haus ist neu.｜第十一栋房子是新的。 |\n| KAPITEL | 章 | Kapitel | 名词，中性主格单数 | Das Kapitel ist kurz.｜这一章很短。 |\n```",
+  "rows": [
+   [
+    "elfte",
+    "ELFTES",
+    "第十一",
+    "序数词，中性主格单数，作定语",
+    "Das elfte Haus ist neu.｜第十一栋房子是新的。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性主格单数",
+    "Das Kapitel ist kurz.｜这一章很短。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "fa881279750cacf8586187ea0654a356c2a9b16b": {
+  "ru": "Wenn  Böse  aus  dem  Schlechten  das  Beste  machen.",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Wenn | 如果 | wenn | 连词，引导条件从句 | Wenn es regnet, bleiben wir hier.｜如果下雨，我们就待在这里。 |\n| Böse | 坏人；恶 | böse | 形容词作名词，中性弱变化，主格/宾格复数 | Die Bösen werden bestraft.｜坏人会受到惩罚。 |\n| aus | 从……中；由……做成 | aus | 前置词，支配第三格 | Er kommt aus Berlin.｜他来自柏林。 |\n| dem | 这；那个 | der | 定冠词，中性第三格 | Ich helfe dem Kind.｜我帮助这个孩子。 |\n| Schlechten | 坏的事物；恶 | schlecht | 形容词作名词，中性弱变化，第三格 | Im Schlechten liegt oft eine Lehre.｜坏事中常含教训。 |\n| das | 这；那个 | der | 定冠词，中性宾格 | Ich sehe das Haus.｜我看见那座房子。 |\n| Beste | 最好的事物；最好 | beste | 形容词作名词，中性弱变化，宾格 | Das Beste kommt noch.｜最好的还在后头。 |\n| machen | 做；使成为 | machen | 动词，不定式 | Wir machen Musik.｜我们在做音乐。 |\n```",
+  "rows": [
+   [
+    "wenn",
+    "Wenn",
+    "如果",
+    "连词，引导条件从句",
+    "Wenn es regnet, bleiben wir hier.｜如果下雨，我们就待在这里。"
+   ],
+   [
+    "böse",
+    "Böse",
+    "坏人；恶",
+    "形容词作名词，中性弱变化，主格/宾格复数",
+    "Die Bösen werden bestraft.｜坏人会受到惩罚。"
+   ],
+   [
+    "aus",
+    "aus",
+    "从……中；由……做成",
+    "前置词，支配第三格",
+    "Er kommt aus Berlin.｜他来自柏林。"
+   ],
+   [
+    "der",
+    "dem",
+    "这；那个",
+    "定冠词，中性第三格",
+    "Ich helfe dem Kind.｜我帮助这个孩子。"
+   ],
+   [
+    "schlecht",
+    "Schlechten",
+    "坏的事物；恶",
+    "形容词作名词，中性弱变化，第三格",
+    "Im Schlechten liegt oft eine Lehre.｜坏事中常含教训。"
+   ],
+   [
+    "der",
+    "das",
+    "这；那个",
+    "定冠词，中性宾格",
+    "Ich sehe das Haus.｜我看见那座房子。"
+   ],
+   [
+    "beste",
+    "Beste",
+    "最好的事物；最好",
+    "形容词作名词，中性弱变化，宾格",
+    "Das Beste kommt noch.｜最好的还在后头。"
+   ],
+   [
+    "machen",
+    "machen",
+    "做；使成为",
+    "动词，不定式",
+    "Wir machen Musik.｜我们在做音乐。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

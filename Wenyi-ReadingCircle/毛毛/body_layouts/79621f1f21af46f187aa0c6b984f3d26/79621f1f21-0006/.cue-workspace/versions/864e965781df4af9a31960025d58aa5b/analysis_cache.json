@@ -1,0 +1,158 @@
+{
+ "f1803915672e6c78efc00c62fd6eb3bc763380f8": {
+  "ru": "FÜNFTES  KAPITEL:\nGeschichten  für  viele  und  Geschichten  für  eine",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| FÜNFTES | 第五 | fünfte | 序数词，中性强变化，第一格 | Das fünfte Haus ist neu.｜第五栋房子是新的。 |\n| KAPITEL | 章 | Kapitel | 名词，中性，单数，第一格 | Das Kapitel ist lang.｜这一章很长。 |\n| Geschichten | 故事 | Geschichte | 名词，阴性，复数，第一格 | Die Geschichten sind lustig.｜这些故事很有趣。 |\n| für | 为 | für | 前置词，支配第四格 | Das ist für dich.｜这是给你的。 |\n| viele | 许多 | viel | 形容词，复数，强变化，第一格 | Viele Leute kommen.｜许多人来了。 |\n| und | 和 | und | 连词 | Ich und du.｜我和你。 |\n| Geschichten | 故事 | Geschichte | 名词，阴性，复数，第一格 | Die Geschichten sind lustig.｜这些故事很有趣。 |\n| für | 为 | für | 前置词，支配第四格 | Das ist für dich.｜这是给你的。 |\n| eine | 一个 | ein | 不定冠词，阴性，单数，第四格 | Ich sehe eine Frau.｜我看见一个女人。 |\n```",
+  "rows": [
+   [
+    "fünfte",
+    "FÜNFTES",
+    "第五",
+    "序数词，中性强变化，第一格",
+    "Das fünfte Haus ist neu.｜第五栋房子是新的。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性，单数，第一格",
+    "Das Kapitel ist lang.｜这一章很长。"
+   ],
+   [
+    "Geschichte",
+    "Geschichten",
+    "故事",
+    "名词，阴性，复数，第一格",
+    "Die Geschichten sind lustig.｜这些故事很有趣。"
+   ],
+   [
+    "für",
+    "für",
+    "为",
+    "前置词，支配第四格",
+    "Das ist für dich.｜这是给你的。"
+   ],
+   [
+    "viel",
+    "viele",
+    "许多",
+    "形容词，复数，强变化，第一格",
+    "Viele Leute kommen.｜许多人来了。"
+   ],
+   [
+    "und",
+    "und",
+    "和",
+    "连词",
+    "Ich und du.｜我和你。"
+   ],
+   [
+    "Geschichte",
+    "Geschichten",
+    "故事",
+    "名词，阴性，复数，第一格",
+    "Die Geschichten sind lustig.｜这些故事很有趣。"
+   ],
+   [
+    "für",
+    "für",
+    "为",
+    "前置词，支配第四格",
+    "Das ist für dich.｜这是给你的。"
+   ],
+   [
+    "ein",
+    "eine",
+    "一个",
+    "不定冠词，阴性，单数，第四格",
+    "Ich sehe eine Frau.｜我看见一个女人。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "2362c18f87ca260ff9cb08172d7d5252efa6f50c": {
+  "ru": "Nach und nach war Momo für Gigi Fremdenführer ganz unentbehrlich geworden.",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Nach | 逐渐（与und nach构成固定搭配） | nach | 前置词，此处与und nach构成固定短语 | Nach dem Essen gehen wir spazieren.｜饭后我们去散步。 |\n| und | 和（与nach构成固定搭配） | und | 连词，连接nach构成固定短语nach und nach | Ich trinke Tee und Kaffee.｜我喝茶和咖啡。 |\n| nach | 逐渐（与Nach und构成固定搭配） | nach | 前置词，此处与Nach und构成固定短语 | Nach dem Regen ist es kühl.｜雨后很凉爽。 |\n| war | 是（过去时） | sein | 动词sein的过去时第三人称单数 | Er war gestern krank.｜他昨天病了。 |\n| Momo | 莫莫（人名） | Momo | 名词，专有名词，阴性，主格单数 | Momo ist ein Mädchen.｜莫莫是个女孩。 |\n| für | 对于 | für | 前置词，支配第四格 | Das Geschenk ist für dich.｜这礼物是给你的。 |\n| Gigi | 吉吉（人名） | Gigi | 名词，专有名词，阳性，第四格单数（受für支配） | Gigi ist mein Freund.｜吉吉是我的朋友。 |\n| Fremdenführer | 导游 | Fremdenführer | 名词，阳性，此处作Gigi的同位语，第四格单数 | Der Fremdenführer erklärt die Stadt.｜导游讲解这座城市。 |\n| ganz | 完全 | ganz | 副词，修饰形容词unentbehrlich | Das ist ganz einfach.｜这完全简单。 |\n| unentbehrlich | 不可或缺的 | unentbehrlich | 形容词，表语，阳性单数 | Wasser ist unentbehrlich.｜水是不可或缺的。 |\n| geworden | 变得（完成时） | werden | 动词werden的第二分词，与war构成过去完成时 | Es ist kalt geworden.｜天变冷了。 |\n```",
+  "rows": [
+   [
+    "nach",
+    "Nach",
+    "逐渐（与und nach构成固定搭配）",
+    "前置词，此处与und nach构成固定短语",
+    "Nach dem Essen gehen wir spazieren.｜饭后我们去散步。"
+   ],
+   [
+    "und",
+    "und",
+    "和（与nach构成固定搭配）",
+    "连词，连接nach构成固定短语nach und nach",
+    "Ich trinke Tee und Kaffee.｜我喝茶和咖啡。"
+   ],
+   [
+    "nach",
+    "nach",
+    "逐渐（与Nach und构成固定搭配）",
+    "前置词，此处与Nach und构成固定短语",
+    "Nach dem Regen ist es kühl.｜雨后很凉爽。"
+   ],
+   [
+    "sein",
+    "war",
+    "是（过去时）",
+    "动词sein的过去时第三人称单数",
+    "Er war gestern krank.｜他昨天病了。"
+   ],
+   [
+    "Momo",
+    "Momo",
+    "莫莫（人名）",
+    "名词，专有名词，阴性，主格单数",
+    "Momo ist ein Mädchen.｜莫莫是个女孩。"
+   ],
+   [
+    "für",
+    "für",
+    "对于",
+    "前置词，支配第四格",
+    "Das Geschenk ist für dich.｜这礼物是给你的。"
+   ],
+   [
+    "Gigi",
+    "Gigi",
+    "吉吉（人名）",
+    "名词，专有名词，阳性，第四格单数（受für支配）",
+    "Gigi ist mein Freund.｜吉吉是我的朋友。"
+   ],
+   [
+    "Fremdenführer",
+    "Fremdenführer",
+    "导游",
+    "名词，阳性，此处作Gigi的同位语，第四格单数",
+    "Der Fremdenführer erklärt die Stadt.｜导游讲解这座城市。"
+   ],
+   [
+    "ganz",
+    "ganz",
+    "完全",
+    "副词，修饰形容词unentbehrlich",
+    "Das ist ganz einfach.｜这完全简单。"
+   ],
+   [
+    "unentbehrlich",
+    "unentbehrlich",
+    "不可或缺的",
+    "形容词，表语，阳性单数",
+    "Wasser ist unentbehrlich.｜水是不可或缺的。"
+   ],
+   [
+    "werden",
+    "geworden",
+    "变得（完成时）",
+    "动词werden的第二分词，与war构成过去完成时",
+    "Es ist kalt geworden.｜天变冷了。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

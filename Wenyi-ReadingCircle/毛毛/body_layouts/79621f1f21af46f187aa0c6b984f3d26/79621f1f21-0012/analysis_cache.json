@@ -1,0 +1,81 @@
+{
+ "b440ff426a9599f01a48a55d1ba41fa2a3574936": {
+  "ru": "ZEHNTES  KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| ZEHNTES | 第十 | zehnte | 序数词，中性单数第一格 | Das zehnte Haus ist neu.｜第十栋房子是新的。 |\n| KAPITEL | 章 | Kapitel | 名词，中性单数第一格 | Das Kapitel ist lang.｜这一章很长。 |\n```",
+  "rows": [
+   [
+    "zehnte",
+    "ZEHNTES",
+    "第十",
+    "序数词，中性单数第一格",
+    "Das zehnte Haus ist neu.｜第十栋房子是新的。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性单数第一格",
+    "Das Kapitel ist lang.｜这一章很长。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "d511d5a326b565c89ed201ff40238b4574224b6f": {
+  "ru": "Eine  wilde  Verfolgung  und  eine  geruhsame  Flucht",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Eine | 一场 | ein | 不定冠词，阴性单数主格 | Eine Frau lacht.｜一个女人在笑。 |\n| wilde | 狂野的 | wild | 形容词，阴性单数主格，弱变化 | Ein wilder Hund bellt.｜一只野狗在叫。 |\n| Verfolgung | 追逐 | Verfolgung | 名词，阴性单数主格 | Die Verfolgung endet.｜追逐结束了。 |\n| und | 和 | und | 连词，并列 | Ich und du.｜我和你。 |\n| eine | 一场 | ein | 不定冠词，阴性单数主格 | Eine Katze schläft.｜一只猫在睡觉。 |\n| geruhsame | 平静的 | geruhsam | 形容词，阴性单数主格，弱变化 | Ein geruhsamer Tag.｜平静的一天。 |\n| Flucht | 逃亡 | Flucht | 名词，阴性单数主格 | Die Flucht gelingt.｜逃亡成功了。 |\n```",
+  "rows": [
+   [
+    "ein",
+    "Eine",
+    "一场",
+    "不定冠词，阴性单数主格",
+    "Eine Frau lacht.｜一个女人在笑。"
+   ],
+   [
+    "wild",
+    "wilde",
+    "狂野的",
+    "形容词，阴性单数主格，弱变化",
+    "Ein wilder Hund bellt.｜一只野狗在叫。"
+   ],
+   [
+    "Verfolgung",
+    "Verfolgung",
+    "追逐",
+    "名词，阴性单数主格",
+    "Die Verfolgung endet.｜追逐结束了。"
+   ],
+   [
+    "und",
+    "und",
+    "和",
+    "连词，并列",
+    "Ich und du.｜我和你。"
+   ],
+   [
+    "ein",
+    "eine",
+    "一场",
+    "不定冠词，阴性单数主格",
+    "Eine Katze schläft.｜一只猫在睡觉。"
+   ],
+   [
+    "geruhsam",
+    "geruhsame",
+    "平静的",
+    "形容词，阴性单数主格，弱变化",
+    "Ein geruhsamer Tag.｜平静的一天。"
+   ],
+   [
+    "Flucht",
+    "Flucht",
+    "逃亡",
+    "名词，阴性单数主格",
+    "Die Flucht gelingt.｜逃亡成功了。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "9d46737ec2f9c4f99ce0e9a696a02361a71c49ce": {
+  "ru": "Kurzes Nachwort des Verfassers",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Kurzes | 简短的 | kurz | 形容词，中性、单数、主格（强变化） | Ein kurzes Wort genügt.｜一个简短的词就够了。 |\n| Nachwort | 后记 | Nachwort | 名词，中性、单数、主格 | Das Nachwort ist wichtig.｜后记很重要。 |\n| des | 的 | der | 定冠词，阳性、单数、属格 | Das Ende des Films.｜电影的结尾。 |\n| Verfassers | 作者的 | Verfasser | 名词，阳性、单数、属格 | Das Buch des Verfassers.｜作者的书。 |\n```",
+  "rows": [
+   [
+    "kurz",
+    "Kurzes",
+    "简短的",
+    "形容词，中性、单数、主格（强变化）",
+    "Ein kurzes Wort genügt.｜一个简短的词就够了。"
+   ],
+   [
+    "Nachwort",
+    "Nachwort",
+    "后记",
+    "名词，中性、单数、主格",
+    "Das Nachwort ist wichtig.｜后记很重要。"
+   ],
+   [
+    "der",
+    "des",
+    "的",
+    "定冠词，阳性、单数、属格",
+    "Das Ende des Films.｜电影的结尾。"
+   ],
+   [
+    "Verfasser",
+    "Verfassers",
+    "作者的",
+    "名词，阳性、单数、属格",
+    "Das Buch des Verfassers.｜作者的书。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

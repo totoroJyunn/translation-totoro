@@ -1,0 +1,616 @@
+{
+ "1631da1452e7f5261cf5d0cfa892bfedf9df868f": {
+  "ru": "Ich weiß nicht, wie du heißt.",
+  "md": "| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Ich | 我 | ich | 代词，第一人称单数主格 | Ich lese.｜我读书。 |\n| wei | 知道 | wissen | 动词，第一人称单数现在时（词干部分） | Ich wei es.｜我知道这事。 |\n| nicht | 不 | nicht | 语气词，否定 | Ich weiß nicht.｜我不知道。 |\n| wie | 如何 | wie | 疑问副词 | Wie geht es?｜你好吗？ |\n| du | 你 | du | 代词，第二人称单数主格 | Du kommst.｜你来。 |\n| hei | 叫 | heißen | 动词，第二人称单数现在时（词干部分） | Wie hei du?｜你叫什么？ |\n| t | 叫（词尾） | heißen | 动词，第二人称单数现在时词尾 | Er hei t.｜他叫。 |",
+  "rows": [
+   [
+    "ich",
+    "Ich",
+    "我",
+    "代词，第一人称单数主格",
+    "Ich lese.｜我读书。"
+   ],
+   [
+    "wissen",
+    "wei",
+    "知道",
+    "动词，第一人称单数现在时（词干部分）",
+    "Ich wei es.｜我知道这事。"
+   ],
+   [
+    "nicht",
+    "nicht",
+    "不",
+    "语气词，否定",
+    "Ich weiß nicht.｜我不知道。"
+   ],
+   [
+    "wie",
+    "wie",
+    "如何",
+    "疑问副词",
+    "Wie geht es?｜你好吗？"
+   ],
+   [
+    "du",
+    "du",
+    "你",
+    "代词，第二人称单数主格",
+    "Du kommst.｜你来。"
+   ],
+   [
+    "heißen",
+    "hei",
+    "叫",
+    "动词，第二人称单数现在时（词干部分）",
+    "Wie hei du?｜你叫什么？"
+   ],
+   [
+    "heißen",
+    "t",
+    "叫（词尾）",
+    "动词，第二人称单数现在时词尾",
+    "Er hei t.｜他叫。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "fb264cbde88a7a089028a0b241efe4f640a6390a": {
+  "ru": "Es scheint so nah und doch so fern.",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Es | 它 | es | 代词，中性单数主格，人称代词 | Es ist kalt.｜天冷。 |\n| scheint | 似乎 | scheinen | 动词，第三人称单数现在时 | Er scheint müde.｜他似乎累了。 |\n| so | 如此 | so | 副词，程度副词 | So gut!｜这么好！ |\n| nah | 近 | nah | 形容词，表语用法，无词尾 | Der Bahnhof ist nah.｜车站很近。 |\n| und | 而 | und | 连词，并列连词 | Du und ich.｜你和我。 |\n| doch | 却 | doch | 语气词/连词，转折强调 | Doch er kam.｜他却来了。 |\n| so | 如此 | so | 副词，程度副词 | So schön!｜如此美！ |\n| fern | 远 | fern | 形容词，表语用法，无词尾 | Das Ziel ist fern.｜目标很远。 |\n```",
+  "rows": [
+   [
+    "es",
+    "Es",
+    "它",
+    "代词，中性单数主格，人称代词",
+    "Es ist kalt.｜天冷。"
+   ],
+   [
+    "scheinen",
+    "scheint",
+    "似乎",
+    "动词，第三人称单数现在时",
+    "Er scheint müde.｜他似乎累了。"
+   ],
+   [
+    "so",
+    "so",
+    "如此",
+    "副词，程度副词",
+    "So gut!｜这么好！"
+   ],
+   [
+    "nah",
+    "nah",
+    "近",
+    "形容词，表语用法，无词尾",
+    "Der Bahnhof ist nah.｜车站很近。"
+   ],
+   [
+    "und",
+    "und",
+    "而",
+    "连词，并列连词",
+    "Du und ich.｜你和我。"
+   ],
+   [
+    "doch",
+    "doch",
+    "却",
+    "语气词/连词，转折强调",
+    "Doch er kam.｜他却来了。"
+   ],
+   [
+    "so",
+    "so",
+    "如此",
+    "副词，程度副词",
+    "So schön!｜如此美！"
+   ],
+   [
+    "fern",
+    "fern",
+    "远",
+    "形容词，表语用法，无词尾",
+    "Das Ziel ist fern.｜目标很远。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "d91c92d589d82274ff463afb47c1c183c3ada3f7": {
+  "ru": "Im Dunkel scheint dein Licht.",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Im | 在……中 | in | 前置词（in + dem 的缩合形式），表地点，接第三格 | Im Haus ist es warm.｜房子里很暖和。 |\n| Dunkel | 黑暗中 | Dunkel | 名词，中性，单数，第三格（与 im 连用） | Im Dunkel sieht man nichts.｜黑暗中什么也看不见。 |\n| scheint | 照耀 | scheinen | 动词，现在时，第三人称单数 | Die Sonne scheint hell.｜太阳明亮地照耀。 |\n| dein | 你的 | dein | 物主代词，中性，单数，第一格（修饰 Licht） | Dein Buch ist neu.｜你的书是新的。 |\n| Licht | 光 | Licht | 名词，中性，单数，第一格（句子主语） | Das Licht ist an.｜灯亮着。 |\n```",
+  "rows": [
+   [
+    "in",
+    "Im",
+    "在……中",
+    "前置词（in + dem 的缩合形式），表地点，接第三格",
+    "Im Haus ist es warm.｜房子里很暖和。"
+   ],
+   [
+    "Dunkel",
+    "Dunkel",
+    "黑暗中",
+    "名词，中性，单数，第三格（与 im 连用）",
+    "Im Dunkel sieht man nichts.｜黑暗中什么也看不见。"
+   ],
+   [
+    "scheinen",
+    "scheint",
+    "照耀",
+    "动词，现在时，第三人称单数",
+    "Die Sonne scheint hell.｜太阳明亮地照耀。"
+   ],
+   [
+    "dein",
+    "dein",
+    "你的",
+    "物主代词，中性，单数，第一格（修饰 Licht）",
+    "Dein Buch ist neu.｜你的书是新的。"
+   ],
+   [
+    "Licht",
+    "Licht",
+    "光",
+    "名词，中性，单数，第一格（句子主语）",
+    "Das Licht ist an.｜灯亮着。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "fa89c91a30ddb47515d803294cc367188ce16c6c": {
+  "ru": "Woher, ich weiß es nicht.",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Woher | 从哪里 | woher | 疑问副词 | Woher kommst du?｜你从哪里来？ |\n| ich | 我 | ich | 人称代词，第一人称单数，主格 | Ich bin Student.｜我是学生。 |\n| wei | 知道（口语缩略形式，等于 weiß） | wissen | 动词，第一人称单数，现在时 | Ich weiß es.｜我知道这件事。 |\n| es | 这件事 | это | 指示代词，中性单数，宾格 | Es ist wichtig.｜这很重要。 |\n| nicht | 不 | nicht | 否定语气词 | Ich weiß nicht.｜我不知道。 |\n```",
+  "rows": [
+   [
+    "woher",
+    "Woher",
+    "从哪里",
+    "疑问副词",
+    "Woher kommst du?｜你从哪里来？"
+   ],
+   [
+    "ich",
+    "ich",
+    "我",
+    "人称代词，第一人称单数，主格",
+    "Ich bin Student.｜我是学生。"
+   ],
+   [
+    "wissen",
+    "wei",
+    "知道（口语缩略形式，等于 weiß）",
+    "动词，第一人称单数，现在时",
+    "Ich weiß es.｜我知道这件事。"
+   ],
+   [
+    "это",
+    "es",
+    "这件事",
+    "指示代词，中性单数，宾格",
+    "Es ist wichtig.｜这很重要。"
+   ],
+   [
+    "nicht",
+    "nicht",
+    "不",
+    "否定语气词",
+    "Ich weiß nicht.｜我不知道。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "453905a5f2f5474cf14eb5777830f1b2b3f190cc": {
+  "ru": "Was du auch immer seist:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Was | 无论什么 | was | 代词，疑问/关系代词，中性，主格 | Was willst du?｜你想要什么？ |\n| du | 你 | du | 代词，第二人称单数，主格 | Du bist klug.｜你很聪明。 |\n| auch | 也，无论 | auch | 语气词/副词，强调 | Ich komme auch.｜我也来。 |\n| immer | 总是，无论 | immer | 副词，强调 | Er kommt immer.｜他总是来。 |\n| seist | 是（虚拟式） | sein | 动词，第二人称单数，现在时，虚拟式I式 | Seist du bereit?｜你准备好了吗？ |\n```",
+  "rows": [
+   [
+    "was",
+    "Was",
+    "无论什么",
+    "代词，疑问/关系代词，中性，主格",
+    "Was willst du?｜你想要什么？"
+   ],
+   [
+    "du",
+    "du",
+    "你",
+    "代词，第二人称单数，主格",
+    "Du bist klug.｜你很聪明。"
+   ],
+   [
+    "auch",
+    "auch",
+    "也，无论",
+    "语气词/副词，强调",
+    "Ich komme auch.｜我也来。"
+   ],
+   [
+    "immer",
+    "immer",
+    "总是，无论",
+    "副词，强调",
+    "Er kommt immer.｜他总是来。"
+   ],
+   [
+    "sein",
+    "seist",
+    "是（虚拟式）",
+    "动词，第二人称单数，现在时，虚拟式I式",
+    "Seist du bereit?｜你准备好了吗？"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "d5f9c4978a646e3b4142449585b44984c404a120": {
+  "ru": "Schimmere, schimmere, kleiner Stern!",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Schimmere | 闪烁吧 | schimmern | 动词，命令式单数第二人称 | Schimmere hell am Himmel｜在天上明亮地闪烁吧 |\n| schimmere | 闪烁吧 | schimmern | 动词，命令式单数第二人称 | Schimmere noch einmal｜再闪烁一次吧 |\n| kleiner | 小小的 | klein | 形容词，阳性单数第一格，弱变化 | Ein kleiner Hund bellt｜一只小狗在叫 |\n| Stern | 星星 | Stern | 名词，阳性单数第一格 | Der Stern leuchtet hell｜星星明亮地照耀 |\n```",
+  "rows": [
+   [
+    "schimmern",
+    "Schimmere",
+    "闪烁吧",
+    "动词，命令式单数第二人称",
+    "Schimmere hell am Himmel｜在天上明亮地闪烁吧"
+   ],
+   [
+    "schimmern",
+    "schimmere",
+    "闪烁吧",
+    "动词，命令式单数第二人称",
+    "Schimmere noch einmal｜再闪烁一次吧"
+   ],
+   [
+    "klein",
+    "kleiner",
+    "小小的",
+    "形容词，阳性单数第一格，弱变化",
+    "Ein kleiner Hund bellt｜一只小狗在叫"
+   ],
+   [
+    "Stern",
+    "Stern",
+    "星星",
+    "名词，阳性单数第一格",
+    "Der Stern leuchtet hell｜星星明亮地照耀"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "082947015ff30afc2e8e3c86c57bf714ade4b389": {
+  "ru": "(Nach einem alten irischen Kinderlied)",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Nach | 根据；依照 | nach | 前置词，接第三格 | Nach dem Plan｜按计划 |\n| einem | 一首 | ein | 不定冠词，阳性/中性第三格单数 | einem Freund helfen｜帮助一位朋友 |\n| alten | 古老的 | alt | 形容词，中性第三格单数，弱变化 | ein altes Haus｜一座老房子 |\n| irischen | 爱尔兰的 | irisch | 形容词，中性第三格单数，弱变化 | ein irisches Lied｜一首爱尔兰歌曲 |\n| Kinderlied | 儿歌 | Kinderlied | 名词，中性第三格单数 | ein schönes Kinderlied｜一首好听的儿歌 |\n```",
+  "rows": [
+   [
+    "nach",
+    "Nach",
+    "根据；依照",
+    "前置词，接第三格",
+    "Nach dem Plan｜按计划"
+   ],
+   [
+    "ein",
+    "einem",
+    "一首",
+    "不定冠词，阳性/中性第三格单数",
+    "einem Freund helfen｜帮助一位朋友"
+   ],
+   [
+    "alt",
+    "alten",
+    "古老的",
+    "形容词，中性第三格单数，弱变化",
+    "ein altes Haus｜一座老房子"
+   ],
+   [
+    "irisch",
+    "irischen",
+    "爱尔兰的",
+    "形容词，中性第三格单数，弱变化",
+    "ein irisches Lied｜一首爱尔兰歌曲"
+   ],
+   [
+    "Kinderlied",
+    "Kinderlied",
+    "儿歌",
+    "名词，中性第三格单数",
+    "ein schönes Kinderlied｜一首好听的儿歌"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "d801008b214535fca0a6aa3b94b45fe8a1030009": {
+  "ru": "ERSTES KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| ERSTES | 第一章的“第一” | первый | 序数词，中性单数主格 | Это моё первое письмо.｜这是我的第一封信。 |\n| KAPITEL | 章 | Kapitel | 名词，中性单数主格 | Эта глава — Kapitel eins.｜这一章是第一章。 |\n```",
+  "rows": [
+   [
+    "первый",
+    "ERSTES",
+    "第一章的“第一”",
+    "序数词，中性单数主格",
+    "Это моё первое письмо.｜这是我的第一封信。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性单数主格",
+    "Эта глава — Kapitel eins.｜这一章是第一章。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "2fe1d77274b76f66a1cfcd43eaacdc55f9dd9d2c": {
+  "ru": "Eine große Stadt und ein kleines Mädchen",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Eine | 一个 | eine | 不定冠词，阴性单数主格 | Eine Frau steht hier｜一个女人站在这里 |\n| gro | 大的 | groß | 形容词，阴性单数主格（此处为词干形式） | Ein großer Baum｜一棵大树 |\n| e | （词尾） | e | 形容词词尾，阴性单数主格 | Eine schöne Stadt｜一座美丽的城市 |\n| Stadt | 城市 | Stadt | 名词，阴性单数主格 | Die Stadt ist alt｜这座城市很古老 |\n| und | 和 | und | 连词 | Du und ich｜你和我 |\n| ein | 一个 | ein | 不定冠词，中性单数主格 | Ein Kind spielt｜一个孩子在玩 |\n| kleines | 小的 | klein | 形容词，中性单数主格 | Ein kleines Haus｜一座小房子 |\n| M | （词干） | Mädchen | 名词词干，中性单数 | Das M ist klar｜这个M很清楚 |\n| dchen | 女孩 | Mädchen | 名词，中性单数主格（与M合为Mädchen） | Das Mädchen lacht｜女孩在笑 |\n```",
+  "rows": [
+   [
+    "eine",
+    "Eine",
+    "一个",
+    "不定冠词，阴性单数主格",
+    "Eine Frau steht hier｜一个女人站在这里"
+   ],
+   [
+    "groß",
+    "gro",
+    "大的",
+    "形容词，阴性单数主格（此处为词干形式）",
+    "Ein großer Baum｜一棵大树"
+   ],
+   [
+    "e",
+    "e",
+    "（词尾）",
+    "形容词词尾，阴性单数主格",
+    "Eine schöne Stadt｜一座美丽的城市"
+   ],
+   [
+    "Stadt",
+    "Stadt",
+    "城市",
+    "名词，阴性单数主格",
+    "Die Stadt ist alt｜这座城市很古老"
+   ],
+   [
+    "und",
+    "und",
+    "和",
+    "连词",
+    "Du und ich｜你和我"
+   ],
+   [
+    "ein",
+    "ein",
+    "一个",
+    "不定冠词，中性单数主格",
+    "Ein Kind spielt｜一个孩子在玩"
+   ],
+   [
+    "klein",
+    "kleines",
+    "小的",
+    "形容词，中性单数主格",
+    "Ein kleines Haus｜一座小房子"
+   ],
+   [
+    "Mädchen",
+    "M",
+    "（词干）",
+    "名词词干，中性单数",
+    "Das M ist klar｜这个M很清楚"
+   ],
+   [
+    "Mädchen",
+    "dchen",
+    "女孩",
+    "名词，中性单数主格（与M合为Mädchen）",
+    "Das Mädchen lacht｜女孩在笑"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "af3680e065029c1c474a1d3b8ca903b9467ea7a0": {
+  "ru": "gab es in den warmen  Ländern schon",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| gab | 有（存在） | дать | 动词，过去时，阳性单数（此处用于固定结构 es gab） | Он дал книгу｜他给了书 |\n| es | 它（作形式主语） | оно | 代词，中性单数主格（用于无人称结构 es gab） | Es холодно｜天冷 |\n| in | 在……里 | в | 前置词，接第六格表示地点 | в доме｜在房子里 |\n| den | 那些（定冠词） | der | 定冠词，复数第三格（与 in 连用） | den Kindern｜给孩子们 |\n| warmen | 温暖的 | warm | 形容词，复数第三格弱变化 | warme Tage｜温暖的日子 |\n| L | L（字母/缩写片段） | L | 名词性片段，此处按原文保留（疑似 Länder 的拆分部分） | L ist ein Buchstabe｜L是一个字母 |\n| ndern | ndern（片段） | ndern | 名词性片段，此处按原文保留（与 L 合成 Ländern） | ndern ist ein Teil｜ndern是一个部分 |\n| schon | 已经 | schon | 副词，表示时间“已经” | Он уже пришёл｜他已经来了 |\n```",
+  "rows": [
+   [
+    "дать",
+    "gab",
+    "有（存在）",
+    "动词，过去时，阳性单数（此处用于固定结构 es gab）",
+    "Он дал книгу｜他给了书"
+   ],
+   [
+    "оно",
+    "es",
+    "它（作形式主语）",
+    "代词，中性单数主格（用于无人称结构 es gab）",
+    "Es холодно｜天冷"
+   ],
+   [
+    "в",
+    "in",
+    "在……里",
+    "前置词，接第六格表示地点",
+    "в доме｜在房子里"
+   ],
+   [
+    "der",
+    "den",
+    "那些（定冠词）",
+    "定冠词，复数第三格（与 in 连用）",
+    "den Kindern｜给孩子们"
+   ],
+   [
+    "warm",
+    "warmen",
+    "温暖的",
+    "形容词，复数第三格弱变化",
+    "warme Tage｜温暖的日子"
+   ],
+   [
+    "L",
+    "L",
+    "L（字母/缩写片段）",
+    "名词性片段，此处按原文保留（疑似 Länder 的拆分部分）",
+    "L ist ein Buchstabe｜L是一个字母"
+   ],
+   [
+    "ndern",
+    "ndern",
+    "ndern（片段）",
+    "名词性片段，此处按原文保留（与 L 合成 Ländern）",
+    "ndern ist ein Teil｜ndern是一个部分"
+   ],
+   [
+    "schon",
+    "schon",
+    "已经",
+    "副词，表示时间“已经”",
+    "Он уже пришёл｜他已经来了"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "81abab18b348a175521ffaf2f8c9edaf4582f88d": {
+  "ru": "als die Menschen noch in ganz anderen Sprachen redeten,",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| als | 当……时 | als | 连词，引导时间从句 | als ich kam｜当我来的时候 |\n| die | 那些 | der | 定冠词，复数第一格 | die Bücher｜那些书 |\n| Menschen | 人们 | Mensch | 名词，阳性复数第一格 | Menschen leben｜人们生活 |\n| noch | 还 | noch | 副词，时间副词 | noch nicht｜还没有 |\n| in | 用 | in | 前置词，接第六格 | in der Stadt｜在城市里 |\n| ganz | 完全 | ganz | 副词，程度副词 | ganz gut｜很好 |\n| anderen | 别的 | ander | 形容词，复数第六格 | anderen Leuten｜别的人们 |\n| Sprachen | 语言 | Sprache | 名词，阴性复数第六格 | viele Sprachen｜许多语言 |\n| redeten | 说话 | reden | 动词，过去时，复数第三人称 | sie redeten｜他们说话 |\n```",
+  "rows": [
+   [
+    "als",
+    "als",
+    "当……时",
+    "连词，引导时间从句",
+    "als ich kam｜当我来的时候"
+   ],
+   [
+    "der",
+    "die",
+    "那些",
+    "定冠词，复数第一格",
+    "die Bücher｜那些书"
+   ],
+   [
+    "Mensch",
+    "Menschen",
+    "人们",
+    "名词，阳性复数第一格",
+    "Menschen leben｜人们生活"
+   ],
+   [
+    "noch",
+    "noch",
+    "还",
+    "副词，时间副词",
+    "noch nicht｜还没有"
+   ],
+   [
+    "in",
+    "in",
+    "用",
+    "前置词，接第六格",
+    "in der Stadt｜在城市里"
+   ],
+   [
+    "ganz",
+    "ganz",
+    "完全",
+    "副词，程度副词",
+    "ganz gut｜很好"
+   ],
+   [
+    "ander",
+    "anderen",
+    "别的",
+    "形容词，复数第六格",
+    "anderen Leuten｜别的人们"
+   ],
+   [
+    "Sprache",
+    "Sprachen",
+    "语言",
+    "名词，阴性复数第六格",
+    "viele Sprachen｜许多语言"
+   ],
+   [
+    "reden",
+    "redeten",
+    "说话",
+    "动词，过去时，复数第三人称",
+    "sie redeten｜他们说话"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "f3574b5f409e651a9ce9b16272fd2745f88b38aa": {
+  "ru": "große und prächtige Städte.",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| gro | 大的 | groß | 形容词，阳性/中性/复数第一格强变化词干（此处为分词片段） | Das ist ein großer Baum.｜这是一棵大树。 |\n| e | （词尾片段） | e | 形容词词尾片段，不独立成词 | Das ist eine große Stadt.｜这是一座大城市。 |\n| und | 和 | und | 连词，连接并列成分 | Ich und du.｜我和你。 |\n| pr | （词首片段） | pr | 不独立成词，仅为词首片段 | —｜— |\n| chtige | 华丽的 | prächtig | 形容词，复数第一格强变化形式（此处为分词片段） | Das sind prächtige Blumen.｜这些是华丽的花。 |\n| St | （词首片段） | St | 不独立成词，仅为词首片段 | —｜— |\n| dte | 城市 | Stadt | 名词，阴性复数第一格（此处为分词片段） | Das sind große Städte.｜这些是大城市。 |\n```",
+  "rows": [
+   [
+    "groß",
+    "gro",
+    "大的",
+    "形容词，阳性/中性/复数第一格强变化词干（此处为分词片段）",
+    "Das ist ein großer Baum.｜这是一棵大树。"
+   ],
+   [
+    "e",
+    "e",
+    "（词尾片段）",
+    "形容词词尾片段，不独立成词",
+    "Das ist eine große Stadt.｜这是一座大城市。"
+   ],
+   [
+    "und",
+    "und",
+    "和",
+    "连词，连接并列成分",
+    "Ich und du.｜我和你。"
+   ],
+   [
+    "pr",
+    "pr",
+    "（词首片段）",
+    "不独立成词，仅为词首片段",
+    "—｜—"
+   ],
+   [
+    "prächtig",
+    "chtige",
+    "华丽的",
+    "形容词，复数第一格强变化形式（此处为分词片段）",
+    "Das sind prächtige Blumen.｜这些是华丽的花。"
+   ],
+   [
+    "St",
+    "St",
+    "（词首片段）",
+    "不独立成词，仅为词首片段",
+    "—｜—"
+   ],
+   [
+    "Stadt",
+    "dte",
+    "城市",
+    "名词，阴性复数第一格（此处为分词片段）",
+    "Das sind große Städte.｜这些是大城市。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

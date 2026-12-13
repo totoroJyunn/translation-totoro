@@ -1,0 +1,537 @@
+{
+  "sources": {
+    "import/31c53ab04c024be6bb3bdb62d9ee0ca8/0001": {
+      "structure": {
+        "revision": "43a03c18fa512d534c64b2897a5a4f1b32746b98856e7e004d3fd09f0244c850",
+        "can_undo": false,
+        "can_redo": false
+      },
+      "timing": {
+        "source_digest": "941dc9b495797567f9f5c597d5b46505f8930cf26010fba76b14036f00ea3212",
+        "revision": "",
+        "entries": {},
+        "base": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "stale": false
+      },
+      "alignment_report": {},
+      "correction_report": {},
+      "chapter": "import/31c53ab04c024be6bb3bdb62d9ee0ca8/0001",
+      "chapter_name": "MICHAEL  ENDE",
+      "book": "Untitled",
+      "title": "Untitled",
+      "reading_source_chapter": null,
+      "text_only": true,
+      "language": "zh",
+      "entries": [
+        {
+          "ru": "MICHAEL  ENDE",
+          "zh": "",
+          "start": 0,
+          "end": 1,
+          "sentence": 0,
+          "ruby": []
+        },
+        {
+          "ru": "Momo",
+          "zh": "",
+          "start": 1,
+          "end": 2,
+          "sentence": 1,
+          "ruby": []
+        }
+      ],
+      "reading_segments": {
+        "Он так устал от целого месяца этой сосредоточенной тоски своей и мрачного возбуждения, что хотя одну минуту хотелось ему вздохнуть в другом мире, хотя бы в каком бы то ни было, и, несмотря на всю грязь обстановки, он с удовольствием оставался теперь в распивочной.": [
+          {
+            "ru": "Он так устал от целого месяца этой сосредоточенной тоски своей и мрачного возбуждения,",
+            "zh": "整整一个月来，这种专注的苦闷和阴沉的激动已使他疲惫不堪，"
+          },
+          {
+            "ru": "что хотя одну минуту хотелось ему вздохнуть в другом мире,",
+            "zh": "哪怕只有一分钟，也想到另一个世界里去透口气，"
+          },
+          {
+            "ru": "хотя бы в каком бы то ни было,",
+            "zh": "随便什么样的世界都行；"
+          },
+          {
+            "ru": "и, несмотря на всю грязь обстановки,",
+            "zh": "因此，尽管这地方肮脏不堪，"
+          },
+          {
+            "ru": "он с удовольствием оставался теперь в распивочной.",
+            "zh": "他现在却乐意待在这家酒馆里"
+          }
+        ]
+      },
+      "sentences": [
+        {
+          "idx": 0,
+          "ru": "MICHAEL  ENDE",
+          "zh": "",
+          "start": 0,
+          "end": 1,
+          "sentence": 0,
+          "ruby": []
+        },
+        {
+          "idx": 1,
+          "ru": "Momo",
+          "zh": "",
+          "start": 1,
+          "end": 2,
+          "sentence": 1,
+          "ruby": []
+        }
+      ],
+      "tokens": [],
+      "edits": {
+        "version": 1,
+        "entries": {},
+        "rows": {},
+        "sources": {
+          "entries": {
+            "0": "d464b977f68d5b6fcc2c1dbf71fa45c8f213659ed159e8d6f97cee191fcb2044",
+            "1": "36f82507a44c5f3f7a59db36976a6a7d56fc76d1c87f1a65cffa3afeed3118d0"
+          },
+          "rows": {
+            "0:0": "d464b977f68d5b6fcc2c1dbf71fa45c8f213659ed159e8d6f97cee191fcb2044:0:MICHAEL",
+            "0:1": "d464b977f68d5b6fcc2c1dbf71fa45c8f213659ed159e8d6f97cee191fcb2044:1:ENDE",
+            "1:0": "36f82507a44c5f3f7a59db36976a6a7d56fc76d1c87f1a65cffa3afeed3118d0:0:Momo"
+          }
+        },
+        "unmatched": {
+          "entries": {},
+          "rows": {}
+        },
+        "translation_revision": null
+      },
+      "style": {
+        "scroll_speed": 120,
+        "header_font": 23,
+        "main_font": 19,
+        "detail_font": 18,
+        "example_font": 15,
+        "subtitle_ru_font": 52,
+        "subtitle_zh_font": 34
+      },
+      "repairs": 0,
+      "fallback_rows": 0,
+      "reading_entries": null
+    },
+    "import/31c53ab04c024be6bb3bdb62d9ee0ca8/0003": {
+      "structure": {
+        "revision": "9a1f6e1c05d7fede19590b0c697bcebbb8dce4729ab008a0d432a4960d53aca4",
+        "can_undo": false,
+        "can_redo": false
+      },
+      "timing": {
+        "source_digest": "5dcfb3752299fc3c0cd1855b03570db11bd357c2eb2cda5c7f669a62932731a2",
+        "revision": "",
+        "entries": {},
+        "base": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "stale": false
+      },
+      "alignment_report": {},
+      "correction_report": {},
+      "chapter": "import/31c53ab04c024be6bb3bdb62d9ee0ca8/0003",
+      "chapter_name": "ERSTER  TEIL:",
+      "book": "Untitled",
+      "title": "Untitled",
+      "reading_source_chapter": null,
+      "text_only": true,
+      "language": "zh",
+      "entries": [
+        {
+          "ru": "ERSTER  TEIL:",
+          "zh": "",
+          "start": 0,
+          "end": 1,
+          "sentence": 0,
+          "ruby": []
+        },
+        {
+          "ru": "MOMO  UND  IHRE  FREUNDE",
+          "zh": "",
+          "start": 1,
+          "end": 2,
+          "sentence": 1,
+          "ruby": []
+        }
+      ],
+      "reading_segments": {
+        "Он так устал от целого месяца этой сосредоточенной тоски своей и мрачного возбуждения, что хотя одну минуту хотелось ему вздохнуть в другом мире, хотя бы в каком бы то ни было, и, несмотря на всю грязь обстановки, он с удовольствием оставался теперь в распивочной.": [
+          {
+            "ru": "Он так устал от целого месяца этой сосредоточенной тоски своей и мрачного возбуждения,",
+            "zh": "整整一个月来，这种专注的苦闷和阴沉的激动已使他疲惫不堪，"
+          },
+          {
+            "ru": "что хотя одну минуту хотелось ему вздохнуть в другом мире,",
+            "zh": "哪怕只有一分钟，也想到另一个世界里去透口气，"
+          },
+          {
+            "ru": "хотя бы в каком бы то ни было,",
+            "zh": "随便什么样的世界都行；"
+          },
+          {
+            "ru": "и, несмотря на всю грязь обстановки,",
+            "zh": "因此，尽管这地方肮脏不堪，"
+          },
+          {
+            "ru": "он с удовольствием оставался теперь в распивочной.",
+            "zh": "他现在却乐意待在这家酒馆里"
+          }
+        ]
+      },
+      "sentences": [
+        {
+          "idx": 0,
+          "ru": "ERSTER  TEIL:",
+          "zh": "",
+          "start": 0,
+          "end": 1,
+          "sentence": 0,
+          "ruby": []
+        },
+        {
+          "idx": 1,
+          "ru": "MOMO  UND  IHRE  FREUNDE",
+          "zh": "",
+          "start": 1,
+          "end": 2,
+          "sentence": 1,
+          "ruby": []
+        }
+      ],
+      "tokens": [],
+      "edits": {
+        "version": 1,
+        "entries": {},
+        "rows": {},
+        "sources": {
+          "entries": {
+            "0": "2be4784f0df5a6a725d7aa58117cfa3be64aeffc431a5e1d33863b85863f4663",
+            "1": "abc6a4b4d9c40826fe449b9a75c19f3f626c7adfe8e72409c927a004050730be"
+          },
+          "rows": {
+            "0:0": "2be4784f0df5a6a725d7aa58117cfa3be64aeffc431a5e1d33863b85863f4663:0:ERSTER",
+            "0:1": "2be4784f0df5a6a725d7aa58117cfa3be64aeffc431a5e1d33863b85863f4663:1:TEIL",
+            "1:0": "abc6a4b4d9c40826fe449b9a75c19f3f626c7adfe8e72409c927a004050730be:0:MOMO",
+            "1:1": "abc6a4b4d9c40826fe449b9a75c19f3f626c7adfe8e72409c927a004050730be:1:UND",
+            "1:2": "abc6a4b4d9c40826fe449b9a75c19f3f626c7adfe8e72409c927a004050730be:2:IHRE",
+            "1:3": "abc6a4b4d9c40826fe449b9a75c19f3f626c7adfe8e72409c927a004050730be:3:FREUNDE"
+          }
+        },
+        "unmatched": {
+          "entries": {},
+          "rows": {}
+        },
+        "translation_revision": null
+      },
+      "style": {
+        "scroll_speed": 120,
+        "header_font": 23,
+        "main_font": 19,
+        "detail_font": 18,
+        "example_font": 15,
+        "subtitle_ru_font": 52,
+        "subtitle_zh_font": 34
+      },
+      "repairs": 0,
+      "fallback_rows": 0,
+      "reading_entries": null
+    },
+    "import/31c53ab04c024be6bb3bdb62d9ee0ca8/0002": {
+      "structure": {
+        "revision": "c66a97c7ea2281eb43a326f01152023c06db284ee979c10ae2a04049f8a7b25c",
+        "can_undo": false,
+        "can_redo": false
+      },
+      "timing": {
+        "source_digest": "7db2a9f6297680eef09082949576d387f6204d056f08a32158070f8d2cc6d6ca",
+        "revision": "",
+        "entries": {},
+        "base": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "stale": false
+      },
+      "alignment_report": {},
+      "correction_report": {},
+      "chapter": "import/31c53ab04c024be6bb3bdb62d9ee0ca8/0002",
+      "chapter_name": "Im Dunkel scheint dein Licht.",
+      "book": "Untitled",
+      "title": "Untitled",
+      "reading_source_chapter": null,
+      "text_only": true,
+      "language": "zh",
+      "entries": [
+        {
+          "ru": "Im Dunkel scheint dein Licht.",
+          "zh": "",
+          "start": 0,
+          "end": 1,
+          "sentence": 0,
+          "ruby": []
+        },
+        {
+          "ru": "Woher, ich weiß es nicht.",
+          "zh": "",
+          "start": 1,
+          "end": 2,
+          "sentence": 1,
+          "ruby": []
+        },
+        {
+          "ru": "Es scheint so nah und doch so fern.",
+          "zh": "",
+          "start": 2,
+          "end": 3,
+          "sentence": 2,
+          "ruby": []
+        },
+        {
+          "ru": "Ich weiß nicht, wie du heißt.",
+          "zh": "",
+          "start": 3,
+          "end": 4,
+          "sentence": 3,
+          "ruby": []
+        },
+        {
+          "ru": "Was du auch immer seist:",
+          "zh": "",
+          "start": 4,
+          "end": 5,
+          "sentence": 4,
+          "ruby": []
+        },
+        {
+          "ru": "Schimmere, schimmere, kleiner Stern!",
+          "zh": "",
+          "start": 5,
+          "end": 6,
+          "sentence": 5,
+          "ruby": []
+        },
+        {
+          "ru": "(Nach  einem  alten  irischen  Kinderlied)",
+          "zh": "",
+          "start": 6,
+          "end": 7,
+          "sentence": 6,
+          "ruby": []
+        }
+      ],
+      "reading_segments": {
+        "Он так устал от целого месяца этой сосредоточенной тоски своей и мрачного возбуждения, что хотя одну минуту хотелось ему вздохнуть в другом мире, хотя бы в каком бы то ни было, и, несмотря на всю грязь обстановки, он с удовольствием оставался теперь в распивочной.": [
+          {
+            "ru": "Он так устал от целого месяца этой сосредоточенной тоски своей и мрачного возбуждения,",
+            "zh": "整整一个月来，这种专注的苦闷和阴沉的激动已使他疲惫不堪，"
+          },
+          {
+            "ru": "что хотя одну минуту хотелось ему вздохнуть в другом мире,",
+            "zh": "哪怕只有一分钟，也想到另一个世界里去透口气，"
+          },
+          {
+            "ru": "хотя бы в каком бы то ни было,",
+            "zh": "随便什么样的世界都行；"
+          },
+          {
+            "ru": "и, несмотря на всю грязь обстановки,",
+            "zh": "因此，尽管这地方肮脏不堪，"
+          },
+          {
+            "ru": "он с удовольствием оставался теперь в распивочной.",
+            "zh": "他现在却乐意待在这家酒馆里"
+          }
+        ]
+      },
+      "sentences": [
+        {
+          "idx": 0,
+          "ru": "Im Dunkel scheint dein Licht.",
+          "zh": "",
+          "start": 0,
+          "end": 1,
+          "sentence": 0,
+          "ruby": []
+        },
+        {
+          "idx": 1,
+          "ru": "Woher, ich weiß es nicht.",
+          "zh": "",
+          "start": 1,
+          "end": 2,
+          "sentence": 1,
+          "ruby": []
+        },
+        {
+          "idx": 2,
+          "ru": "Es scheint so nah und doch so fern.",
+          "zh": "",
+          "start": 2,
+          "end": 3,
+          "sentence": 2,
+          "ruby": []
+        },
+        {
+          "idx": 3,
+          "ru": "Ich weiß nicht, wie du heißt.",
+          "zh": "",
+          "start": 3,
+          "end": 4,
+          "sentence": 3,
+          "ruby": []
+        },
+        {
+          "idx": 4,
+          "ru": "Was du auch immer seist:",
+          "zh": "",
+          "start": 4,
+          "end": 5,
+          "sentence": 4,
+          "ruby": []
+        },
+        {
+          "idx": 5,
+          "ru": "Schimmere, schimmere, kleiner Stern!",
+          "zh": "",
+          "start": 5,
+          "end": 6,
+          "sentence": 5,
+          "ruby": []
+        },
+        {
+          "idx": 6,
+          "ru": "(Nach  einem  alten  irischen  Kinderlied)",
+          "zh": "",
+          "start": 6,
+          "end": 7,
+          "sentence": 6,
+          "ruby": []
+        }
+      ],
+      "tokens": [],
+      "edits": {
+        "version": 1,
+        "entries": {},
+        "rows": {},
+        "sources": {
+          "entries": {
+            "0": "f232db0b3e2822014ee13ec48ce319a46dbd160e13382085d7034e60807f1a26",
+            "1": "26eb12d0e8593f8e425018d367398466a47866bbfdc2965a1ec7aad80e3de855",
+            "2": "e893cdf80a9347bc932b6e145d0159cae15341a62875ae94c70c81d018bec773",
+            "3": "e3ba7d5b8372849285234053e6e3e1e280d213e46dbfb7190255bfd47fe866c0",
+            "4": "03abe0750f933e20f20c7daa08b3796abfdc67be38e22bd7377fa102d5614aa7",
+            "5": "bdb88980fd9e3d0ce499cc9a4afad6faa6c7124be8437330397308d9ef1a0c34",
+            "6": "eb344630ecbb6e57569b96356dc4e09ee50c0b60685e125c3aa80d3cf1f11a36"
+          },
+          "rows": {
+            "0:0": "f232db0b3e2822014ee13ec48ce319a46dbd160e13382085d7034e60807f1a26:0:Im",
+            "0:1": "f232db0b3e2822014ee13ec48ce319a46dbd160e13382085d7034e60807f1a26:1:Dunkel",
+            "0:2": "f232db0b3e2822014ee13ec48ce319a46dbd160e13382085d7034e60807f1a26:2:scheint",
+            "0:3": "f232db0b3e2822014ee13ec48ce319a46dbd160e13382085d7034e60807f1a26:3:dein",
+            "0:4": "f232db0b3e2822014ee13ec48ce319a46dbd160e13382085d7034e60807f1a26:4:Licht",
+            "1:0": "26eb12d0e8593f8e425018d367398466a47866bbfdc2965a1ec7aad80e3de855:0:Woher",
+            "1:1": "26eb12d0e8593f8e425018d367398466a47866bbfdc2965a1ec7aad80e3de855:1:ich",
+            "1:2": "26eb12d0e8593f8e425018d367398466a47866bbfdc2965a1ec7aad80e3de855:2:wei",
+            "1:3": "26eb12d0e8593f8e425018d367398466a47866bbfdc2965a1ec7aad80e3de855:3:es",
+            "1:4": "26eb12d0e8593f8e425018d367398466a47866bbfdc2965a1ec7aad80e3de855:4:nicht",
+            "2:0": "e893cdf80a9347bc932b6e145d0159cae15341a62875ae94c70c81d018bec773:0:Es",
+            "2:1": "e893cdf80a9347bc932b6e145d0159cae15341a62875ae94c70c81d018bec773:1:scheint",
+            "2:2": "e893cdf80a9347bc932b6e145d0159cae15341a62875ae94c70c81d018bec773:2:so",
+            "2:3": "e893cdf80a9347bc932b6e145d0159cae15341a62875ae94c70c81d018bec773:3:nah",
+            "2:4": "e893cdf80a9347bc932b6e145d0159cae15341a62875ae94c70c81d018bec773:4:und",
+            "2:5": "e893cdf80a9347bc932b6e145d0159cae15341a62875ae94c70c81d018bec773:5:doch",
+            "2:6": "e893cdf80a9347bc932b6e145d0159cae15341a62875ae94c70c81d018bec773:6:so",
+            "2:7": "e893cdf80a9347bc932b6e145d0159cae15341a62875ae94c70c81d018bec773:7:fern",
+            "3:0": "e3ba7d5b8372849285234053e6e3e1e280d213e46dbfb7190255bfd47fe866c0:0:Ich",
+            "3:1": "e3ba7d5b8372849285234053e6e3e1e280d213e46dbfb7190255bfd47fe866c0:1:wei",
+            "3:2": "e3ba7d5b8372849285234053e6e3e1e280d213e46dbfb7190255bfd47fe866c0:2:nicht",
+            "3:3": "e3ba7d5b8372849285234053e6e3e1e280d213e46dbfb7190255bfd47fe866c0:3:wie",
+            "3:4": "e3ba7d5b8372849285234053e6e3e1e280d213e46dbfb7190255bfd47fe866c0:4:du",
+            "3:5": "e3ba7d5b8372849285234053e6e3e1e280d213e46dbfb7190255bfd47fe866c0:5:hei",
+            "3:6": "e3ba7d5b8372849285234053e6e3e1e280d213e46dbfb7190255bfd47fe866c0:6:t",
+            "4:0": "03abe0750f933e20f20c7daa08b3796abfdc67be38e22bd7377fa102d5614aa7:0:Was",
+            "4:1": "03abe0750f933e20f20c7daa08b3796abfdc67be38e22bd7377fa102d5614aa7:1:du",
+            "4:2": "03abe0750f933e20f20c7daa08b3796abfdc67be38e22bd7377fa102d5614aa7:2:auch",
+            "4:3": "03abe0750f933e20f20c7daa08b3796abfdc67be38e22bd7377fa102d5614aa7:3:immer",
+            "4:4": "03abe0750f933e20f20c7daa08b3796abfdc67be38e22bd7377fa102d5614aa7:4:seist",
+            "5:0": "bdb88980fd9e3d0ce499cc9a4afad6faa6c7124be8437330397308d9ef1a0c34:0:Schimmere",
+            "5:1": "bdb88980fd9e3d0ce499cc9a4afad6faa6c7124be8437330397308d9ef1a0c34:1:schimmere",
+            "5:2": "bdb88980fd9e3d0ce499cc9a4afad6faa6c7124be8437330397308d9ef1a0c34:2:kleiner",
+            "5:3": "bdb88980fd9e3d0ce499cc9a4afad6faa6c7124be8437330397308d9ef1a0c34:3:Stern",
+            "6:0": "eb344630ecbb6e57569b96356dc4e09ee50c0b60685e125c3aa80d3cf1f11a36:0:Nach",
+            "6:1": "eb344630ecbb6e57569b96356dc4e09ee50c0b60685e125c3aa80d3cf1f11a36:1:einem",
+            "6:2": "eb344630ecbb6e57569b96356dc4e09ee50c0b60685e125c3aa80d3cf1f11a36:2:alten",
+            "6:3": "eb344630ecbb6e57569b96356dc4e09ee50c0b60685e125c3aa80d3cf1f11a36:3:irischen",
+            "6:4": "eb344630ecbb6e57569b96356dc4e09ee50c0b60685e125c3aa80d3cf1f11a36:4:Kinderlied"
+          }
+        },
+        "unmatched": {
+          "entries": {},
+          "rows": {}
+        },
+        "translation_revision": null
+      },
+      "style": {
+        "scroll_speed": 120,
+        "header_font": 23,
+        "main_font": 19,
+        "detail_font": 18,
+        "example_font": 15,
+        "subtitle_ru_font": 52,
+        "subtitle_zh_font": 34
+      },
+      "repairs": 0,
+      "fallback_rows": 0,
+      "reading_entries": null
+    }
+  }
+}

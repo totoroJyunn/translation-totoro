@@ -1,0 +1,67 @@
+{
+ "f2fe2d692f10ae1ee6da377d7d34e580989be932": {
+  "ru": "SIEBZEHNTES  KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| SIEBZEHNTES | 第十七 | siebzehnte | 序数词，中性主格单数，作定语 | Das siebzehnte Haus ist neu.｜第十七栋房子是新的。 |\n| KAPITEL | 章 | Kapitel | 名词，中性主格单数 | Das Kapitel ist kurz.｜这一章很短。 |\n```",
+  "rows": [
+   [
+    "siebzehnte",
+    "SIEBZEHNTES",
+    "第十七",
+    "序数词，中性主格单数，作定语",
+    "Das siebzehnte Haus ist neu.｜第十七栋房子是新的。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性主格单数",
+    "Das Kapitel ist kurz.｜这一章很短。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "6e31eccbb539318edd89a517578b5ee6b351fe7a": {
+  "ru": "Große  Angst  und  größerer  Mut",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Große | 巨大的 | groß | 形容词，阳性弱变化/混合变化，单数，第一格（与 Angst 搭配） | Ein großer Fehler｜一个大错误 |\n| Angst | 恐惧 | Angst | 名词，阴性，单数，第一格 | Die Angst ist groß｜恐惧很大 |\n| und | 和 | und | 连词，并列连接 | Du und ich｜你和我 |\n| größerer | 更大的 | groß | 形容词，比较级，阳性强变化，单数，第一格 | Ein größerer Hund｜一只更大的狗 |\n| Mut | 勇气 | Mut | 名词，阳性，单数，第一格 | Mut ist wichtig｜勇气很重要 |\n```",
+  "rows": [
+   [
+    "groß",
+    "Große",
+    "巨大的",
+    "形容词，阳性弱变化/混合变化，单数，第一格（与 Angst 搭配）",
+    "Ein großer Fehler｜一个大错误"
+   ],
+   [
+    "Angst",
+    "Angst",
+    "恐惧",
+    "名词，阴性，单数，第一格",
+    "Die Angst ist groß｜恐惧很大"
+   ],
+   [
+    "und",
+    "und",
+    "和",
+    "连词，并列连接",
+    "Du und ich｜你和我"
+   ],
+   [
+    "groß",
+    "größerer",
+    "更大的",
+    "形容词，比较级，阳性强变化，单数，第一格",
+    "Ein größerer Hund｜一只更大的狗"
+   ],
+   [
+    "Mut",
+    "Mut",
+    "勇气",
+    "名词，阳性，单数，第一格",
+    "Mut ist wichtig｜勇气很重要"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

@@ -40,8 +40,19 @@ def stamp(value):
     return f'{h:02d}:{m:02d}:{s:02d},{n:03d}'
 
 
-def read_srt(path):
-    data = path.read_text(encoding='utf-8-sig').replace('\r\n', '\n').strip()
+def read_srt(path, *, generated=False):
+    # Whisper 偶尔会输出不完整的 UTF-8 字符。仅对新生成的字幕容错，
+    # 已有字幕仍严格解码，避免在补录时无声改坏手工校对的文字。
+    raw = path.read_bytes()
+    try:
+        data = raw.decode('utf-8-sig')
+    except UnicodeDecodeError as exc:
+        if not generated:
+            raise
+        data = raw.decode('utf-8-sig', errors='replace')
+        print(f'  ⚠️ Whisper 新字幕存在无效 UTF-8（字节位置 {exc.start}）；'
+              f'已用替换字符 � 标记，请校对该处。', flush=True)
+    data = data.replace('\r\n', '\n').strip()
     if not data:
         return []
     cues = []
@@ -101,13 +112,15 @@ def transcribe_interval(video, start, end, args, tmpdir):
            '-l', args.language, '-osrt', '-of', str(out), '-mc', '0', '-nf', '-sns']
     if args.vad_model:
         cmd += ['--vad', '-vm', str(args.vad_model)]
-    run = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+    # stderr 是诊断日志，不应因单个无效字节而丢弃已识别完成的字幕。
+    run = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE,
+                         encoding='utf-8', errors='replace')
     if run.returncode != 0:
         raise RuntimeError(f'whisper-cli 执行失败:\n{run.stderr[-1500:]}')
     if not srt.exists() or not srt.stat().st_size:
         return []
     result = []
-    for c in read_srt(srt):
+    for c in read_srt(srt, generated=True):
         x, y = start + c.start, start + c.end
         # 解码器可能返回几毫秒越界；这里不裁剪跨音频边界的内容文字。
         x, y = max(start, x), min(end, y)

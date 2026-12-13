@@ -1,0 +1,81 @@
+{
+ "382431fa6d3fc3380452c4548a5f5a20cdeecf1a": {
+  "ru": "FÜNFTES  KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| FÜNFTES | 第五 | fünfte | 序数词，中性单数第一格 | Das fünfte Haus ist neu.｜第五栋房子是新的。 |\n| KAPITEL | 章 | Kapitel | 名词，中性单数第一格 | Das Kapitel ist lang.｜这一章很长。 |\n```",
+  "rows": [
+   [
+    "fünfte",
+    "FÜNFTES",
+    "第五",
+    "序数词，中性单数第一格",
+    "Das fünfte Haus ist neu.｜第五栋房子是新的。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性单数第一格",
+    "Das Kapitel ist lang.｜这一章很长。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "7b3cc441727c8aa5e793906a613781d88227dd92": {
+  "ru": "Geschichten  für  viele  und  Geschichten  für  eine",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Geschichten | 故事（复数） | Geschichte | 名词，阴性，复数，主格/宾格 | Ich lese Geschichten｜我读故事 |\n| für | 为了/给 | für | 前置词，支配第四格 | Das ist für dich｜这是给你的 |\n| viele | 许多 | viel | 形容词，复数，第四格 | Viele Leute kommen｜许多人来 |\n| und | 和 | und | 连词 | Tom und Anna｜汤姆和安娜 |\n| Geschichten | 故事（复数） | Geschichte | 名词，阴性，复数，主格/宾格 | Wir erzählen Geschichten｜我们讲故事 |\n| für | 为了/给 | für | 前置词，支配第四格 | Das ist für mich｜这是给我的 |\n| eine | 一个 | ein | 不定冠词，阴性，单数，第四格 | Ich habe eine Idee｜我有一个主意 |\n```",
+  "rows": [
+   [
+    "Geschichte",
+    "Geschichten",
+    "故事（复数）",
+    "名词，阴性，复数，主格/宾格",
+    "Ich lese Geschichten｜我读故事"
+   ],
+   [
+    "für",
+    "für",
+    "为了/给",
+    "前置词，支配第四格",
+    "Das ist für dich｜这是给你的"
+   ],
+   [
+    "viel",
+    "viele",
+    "许多",
+    "形容词，复数，第四格",
+    "Viele Leute kommen｜许多人来"
+   ],
+   [
+    "und",
+    "und",
+    "和",
+    "连词",
+    "Tom und Anna｜汤姆和安娜"
+   ],
+   [
+    "Geschichte",
+    "Geschichten",
+    "故事（复数）",
+    "名词，阴性，复数，主格/宾格",
+    "Wir erzählen Geschichten｜我们讲故事"
+   ],
+   [
+    "für",
+    "für",
+    "为了/给",
+    "前置词，支配第四格",
+    "Das ist für mich｜这是给我的"
+   ],
+   [
+    "ein",
+    "eine",
+    "一个",
+    "不定冠词，阴性，单数，第四格",
+    "Ich habe eine Idee｜我有一个主意"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

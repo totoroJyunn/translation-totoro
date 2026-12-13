@@ -1,0 +1,60 @@
+{
+ "9ca907dba857cf4a2daa4a71ffd32d14766f3e82": {
+  "ru": "SECHZEHNTES  KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| SECHZEHNTES | 第十六 | sechzehnte | 序数词，中性主格单数，用于修饰 KAPITEL | Das sechzehnte Haus ist neu.｜第十六栋房子是新的。 |\n| KAPITEL | 章 | Kapitel | 名词，中性主格单数 | Das Kapitel ist kurz.｜这一章很短。 |\n```",
+  "rows": [
+   [
+    "sechzehnte",
+    "SECHZEHNTES",
+    "第十六",
+    "序数词，中性主格单数，用于修饰 KAPITEL",
+    "Das sechzehnte Haus ist neu.｜第十六栋房子是新的。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性主格单数",
+    "Das Kapitel ist kurz.｜这一章很短。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "87e89e92d1f7b943186af8d8b8b3d98c678a9c59": {
+  "ru": "Die  Not  im  Überfluß",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Die | 这；该 | der | 定冠词，阴性单数主格 | Die Frau ist nett.｜这位女士很友善。 |\n| Not | 困境；苦难 | Not | 名词，阴性单数主格 | Die Not ist groß.｜困境很严重。 |\n| im | 在……中 | in | 前置词，in + dem 的缩合形式，此处表状态 | Im Haus ist es warm.｜屋里很暖和。 |\n| Überfluß | 过剩；富足 | Überfluß | 名词，阳性单数与格（受 im 支配） | Der Überfluß an Obst ist groß.｜水果过剩很多。 |\n```",
+  "rows": [
+   [
+    "der",
+    "Die",
+    "这；该",
+    "定冠词，阴性单数主格",
+    "Die Frau ist nett.｜这位女士很友善。"
+   ],
+   [
+    "Not",
+    "Not",
+    "困境；苦难",
+    "名词，阴性单数主格",
+    "Die Not ist groß.｜困境很严重。"
+   ],
+   [
+    "in",
+    "im",
+    "在……中",
+    "前置词，in + dem 的缩合形式，此处表状态",
+    "Im Haus ist es warm.｜屋里很暖和。"
+   ],
+   [
+    "Überfluß",
+    "Überfluß",
+    "过剩；富足",
+    "名词，阳性单数与格（受 im 支配）",
+    "Der Überfluß an Obst ist groß.｜水果过剩很多。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

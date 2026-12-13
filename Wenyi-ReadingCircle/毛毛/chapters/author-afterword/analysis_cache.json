@@ -1,0 +1,137 @@
+{
+ "9d46737ec2f9c4f99ce0e9a696a02361a71c49ce": {
+  "ru": "Kurzes Nachwort des Verfassers",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Kurzes | 简短的 | kurz | 形容词，中性、单数、主格（强变化） | Ein kurzes Wort genügt.｜一个简短的词就够了。 |\n| Nachwort | 后记 | Nachwort | 名词，中性、单数、主格 | Das Nachwort ist wichtig.｜后记很重要。 |\n| des | 的 | der | 定冠词，阳性、单数、属格 | Das Ende des Films.｜电影的结尾。 |\n| Verfassers | 作者的 | Verfasser | 名词，阳性、单数、属格 | Das Buch des Verfassers.｜作者的书。 |\n```",
+  "rows": [
+   [
+    "kurz",
+    "Kurzes",
+    "简短的",
+    "形容词，中性、单数、主格（强变化）",
+    "Ein kurzes Wort genügt.｜一个简短的词就够了。"
+   ],
+   [
+    "Nachwort",
+    "Nachwort",
+    "后记",
+    "名词，中性、单数、主格",
+    "Das Nachwort ist wichtig.｜后记很重要。"
+   ],
+   [
+    "der",
+    "des",
+    "的",
+    "定冠词，阳性、单数、属格",
+    "Das Ende des Films.｜电影的结尾。"
+   ],
+   [
+    "Verfasser",
+    "Verfassers",
+    "作者的",
+    "名词，阳性、单数、属格",
+    "Das Buch des Verfassers.｜作者的书。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "cece365521b277c2f60b16bc910f103e9978d685": {
+  "ru": "Vielleicht wird manch einer meiner Leser nun viele Fragen auf dem Herzen haben.",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Vielleicht | 也许 | vielleicht | 副词 | Vielleicht kommt er später.｜也许他晚点来。 |\n| wird | 将 | werden | 动词，werden 的第三人称单数现在时，助动词 | Er wird morgen kommen.｜他明天会来。 |\n| manch | 有些 | manch | 不定代词，无词尾变化形式 | Manch einer weiß es.｜有些人知道。 |\n| einer | 一个人 | einer | 不定代词，阳性单数主格 | Einer muss es tun.｜总得有人做。 |\n| meiner | 我的 | mein | 物主代词，第一人称单数，阳性单数属格 | Das ist meiner Meinung nach.｜依我看是这样。 |\n| Leser | 读者 | Leser | 名词，阳性单数属格（复数同形） | Der Leser liest gern.｜读者喜欢阅读。 |\n| nun | 现在 | nun | 副词 | Nun geht es los.｜现在开始了。 |\n| viele | 许多 | viel | 形容词，复数宾格 | Ich habe viele Bücher.｜我有很多书。 |\n| Fragen | 问题 | Frage | 名词，阴性复数宾格 | Ich stelle zwei Fragen.｜我提两个问题。 |\n| auf | 在……上 | auf | 前置词，支配第三格 | Das Buch liegt auf dem Tisch.｜书在桌上。 |\n| dem | 那 | der | 定冠词，中性/阳性单数第三格 | Ich gehe dem Mann nach.｜我跟着那个男人。 |\n| Herzen | 心 | Herz | 名词，中性单数第三格 | Das liegt mir am Herzen.｜这对我很重要。 |\n| haben | 有 | haben | 动词，不定式 | Wir haben Zeit.｜我们有时间。 |\n```",
+  "rows": [
+   [
+    "vielleicht",
+    "Vielleicht",
+    "也许",
+    "副词",
+    "Vielleicht kommt er später.｜也许他晚点来。"
+   ],
+   [
+    "werden",
+    "wird",
+    "将",
+    "动词，werden 的第三人称单数现在时，助动词",
+    "Er wird morgen kommen.｜他明天会来。"
+   ],
+   [
+    "manch",
+    "manch",
+    "有些",
+    "不定代词，无词尾变化形式",
+    "Manch einer weiß es.｜有些人知道。"
+   ],
+   [
+    "einer",
+    "einer",
+    "一个人",
+    "不定代词，阳性单数主格",
+    "Einer muss es tun.｜总得有人做。"
+   ],
+   [
+    "mein",
+    "meiner",
+    "我的",
+    "物主代词，第一人称单数，阳性单数属格",
+    "Das ist meiner Meinung nach.｜依我看是这样。"
+   ],
+   [
+    "Leser",
+    "Leser",
+    "读者",
+    "名词，阳性单数属格（复数同形）",
+    "Der Leser liest gern.｜读者喜欢阅读。"
+   ],
+   [
+    "nun",
+    "nun",
+    "现在",
+    "副词",
+    "Nun geht es los.｜现在开始了。"
+   ],
+   [
+    "viel",
+    "viele",
+    "许多",
+    "形容词，复数宾格",
+    "Ich habe viele Bücher.｜我有很多书。"
+   ],
+   [
+    "Frage",
+    "Fragen",
+    "问题",
+    "名词，阴性复数宾格",
+    "Ich stelle zwei Fragen.｜我提两个问题。"
+   ],
+   [
+    "auf",
+    "auf",
+    "在……上",
+    "前置词，支配第三格",
+    "Das Buch liegt auf dem Tisch.｜书在桌上。"
+   ],
+   [
+    "der",
+    "dem",
+    "那",
+    "定冠词，中性/阳性单数第三格",
+    "Ich gehe dem Mann nach.｜我跟着那个男人。"
+   ],
+   [
+    "Herz",
+    "Herzen",
+    "心",
+    "名词，中性单数第三格",
+    "Das liegt mir am Herzen.｜这对我很重要。"
+   ],
+   [
+    "haben",
+    "haben",
+    "有",
+    "动词，不定式",
+    "Wir haben Zeit.｜我们有时间。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "3081af1ce60fbf7be570a6e9aaa78d895b7bea1d": {
+  "ru": "NEUNZEHNTES  KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| NEUNZEHNTES | 第十九 | neunzehnte | 序数词，中性主格单数，用于章节标题 | Das neunzehnte Kapitel ist kurz.｜第十九章很短。 |\n| KAPITEL | 章 | Kapitel | 名词，中性主格单数 | Das Kapitel beginnt hier.｜这一章从这里开始。 |\n```",
+  "rows": [
+   [
+    "neunzehnte",
+    "NEUNZEHNTES",
+    "第十九",
+    "序数词，中性主格单数，用于章节标题",
+    "Das neunzehnte Kapitel ist kurz.｜第十九章很短。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性主格单数",
+    "Das Kapitel beginnt hier.｜这一章从这里开始。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "5759eda9d0c08645f5c29e027a49d897384d740b": {
+  "ru": "Die  Eingeschlossenen  müssen  sich  entschließen",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Die | 这些 | der | 定冠词，复数主格 | Die Kinder spielen.｜孩子们在玩。 |\n| Eingeschlossenen | 被困者 | Eingeschlossene | 名词化形容词，复数主格 | Die Eingeschlossenen warten.｜被困者在等待。 |\n| müssen | 必须 | müssen | 情态动词，现在时，第三人称复数 | Wir müssen gehen.｜我们必须走。 |\n| sich | 自己 | sich | 反身代词，第三人称复数宾格 | Sie waschen sich.｜他们在洗漱。 |\n| entschließen | 决定 | entschließen | 动词，不定式 | Ich will entschließen.｜我想做决定。 |\n```",
+  "rows": [
+   [
+    "der",
+    "Die",
+    "这些",
+    "定冠词，复数主格",
+    "Die Kinder spielen.｜孩子们在玩。"
+   ],
+   [
+    "Eingeschlossene",
+    "Eingeschlossenen",
+    "被困者",
+    "名词化形容词，复数主格",
+    "Die Eingeschlossenen warten.｜被困者在等待。"
+   ],
+   [
+    "müssen",
+    "müssen",
+    "必须",
+    "情态动词，现在时，第三人称复数",
+    "Wir müssen gehen.｜我们必须走。"
+   ],
+   [
+    "sich",
+    "sich",
+    "自己",
+    "反身代词，第三人称复数宾格",
+    "Sie waschen sich.｜他们在洗漱。"
+   ],
+   [
+    "entschließen",
+    "entschließen",
+    "决定",
+    "动词，不定式",
+    "Ich will entschließen.｜我想做决定。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

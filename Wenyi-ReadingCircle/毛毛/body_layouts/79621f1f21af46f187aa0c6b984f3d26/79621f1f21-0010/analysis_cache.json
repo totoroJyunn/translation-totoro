@@ -1,0 +1,81 @@
+{
+ "3867650e53cbc660fdaa708f791c5e830f739379": {
+  "ru": "ACHTES  KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| ACHTES | 第八 | achte | 序数词，中性单数第一格 | Das achte Kind ist krank.｜第八个孩子病了。 |\n| KAPITEL | 章 | Kapitel | 名词，中性单数第一格 | Das Kapitel ist lang.｜这一章很长。 |\n```",
+  "rows": [
+   [
+    "achte",
+    "ACHTES",
+    "第八",
+    "序数词，中性单数第一格",
+    "Das achte Kind ist krank.｜第八个孩子病了。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性单数第一格",
+    "Das Kapitel ist lang.｜这一章很长。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "c9f2f14d93257b5b8a777d070f2bb3526d6b8caa": {
+  "ru": "Eine  Menge  Träume  und  ein  paar  Bedenken",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Eine | 一个 | ein | 不定冠词，阴性单数主格 | Eine Frau lacht.｜一个女人在笑。 |\n| Menge | 大量 | Menge | 名词，阴性单数主格 | Die Menge wächst.｜数量在增长。 |\n| Träume | 梦想 | Traum | 名词，阳性复数主格 | Träume sind frei.｜梦想是自由的。 |\n| und | 和 | und | 连词 | Ich und du.｜我和你。 |\n| ein | 一个 | ein | 不定冠词，中性单数主格 | Ein Kind spielt.｜一个孩子在玩。 |\n| paar | 几个 | paar | 形容词，中性单数主格 | Ein paar Leute kommen.｜几个人来了。 |\n| Bedenken | 顾虑 | Bedenken | 名词，中性复数主格 | Bedenken bleiben.｜顾虑仍在。 |\n```",
+  "rows": [
+   [
+    "ein",
+    "Eine",
+    "一个",
+    "不定冠词，阴性单数主格",
+    "Eine Frau lacht.｜一个女人在笑。"
+   ],
+   [
+    "Menge",
+    "Menge",
+    "大量",
+    "名词，阴性单数主格",
+    "Die Menge wächst.｜数量在增长。"
+   ],
+   [
+    "Traum",
+    "Träume",
+    "梦想",
+    "名词，阳性复数主格",
+    "Träume sind frei.｜梦想是自由的。"
+   ],
+   [
+    "und",
+    "und",
+    "和",
+    "连词",
+    "Ich und du.｜我和你。"
+   ],
+   [
+    "ein",
+    "ein",
+    "一个",
+    "不定冠词，中性单数主格",
+    "Ein Kind spielt.｜一个孩子在玩。"
+   ],
+   [
+    "paar",
+    "paar",
+    "几个",
+    "形容词，中性单数主格",
+    "Ein paar Leute kommen.｜几个人来了。"
+   ],
+   [
+    "Bedenken",
+    "Bedenken",
+    "顾虑",
+    "名词，中性复数主格",
+    "Bedenken bleiben.｜顾虑仍在。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "8c1d48d605da7df1b0a6bde00bffac3a766dbc34": {
+  "ru": "ZWÖLFTES  KAPITEL:",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| ZWÖLFTES | 第十二 | zwölfte | 序数词，中性主格单数，用于修饰 KAPITEL | Das zwölfte Haus ist groß.｜第十二栋房子很大。 |\n| KAPITEL | 章 | Kapitel | 名词，中性主格单数 | Das Kapitel ist kurz.｜这一章很短。 |\n```",
+  "rows": [
+   [
+    "zwölfte",
+    "ZWÖLFTES",
+    "第十二",
+    "序数词，中性主格单数，用于修饰 KAPITEL",
+    "Das zwölfte Haus ist groß.｜第十二栋房子很大。"
+   ],
+   [
+    "Kapitel",
+    "KAPITEL",
+    "章",
+    "名词，中性主格单数",
+    "Das Kapitel ist kurz.｜这一章很短。"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ },
+ "d3b8ce7670ccf5a7d972fe8e76649de3879d777f": {
+  "ru": "Momo  kommt  hin,  wo  die  Zeit  herkommt",
+  "md": "```markdown\n| 变形 | 翻译 | 原型 | 语法信息 | 例句 |\n|---|---|---|---|---|\n| Momo | 莫莫（人名） | Momo | 名词，专有名词，主格，单数，阴性 | Momo lacht｜莫莫笑了 |\n| kommt | 来 | kommen | 动词，现在时，第三人称单数 | Er kommt bald｜他很快来 |\n| hin | 去（到那里） | hin | 副词，方向副词 | Geh hin!｜去那里！ |\n| wo | 那里（关系副词） | wo | 关系副词，引导关系从句 | Wo er wohnt｜他住的地方 |\n| die | 定冠词 | der | 定冠词，阴性，单数，主格 | die Frau｜这位女士 |\n| Zeit | 时间 | Zeit | 名词，阴性，单数，主格 | Die Zeit vergeht｜时间流逝 |\n| herkommt | 来自 | herkommen | 动词，现在时，第三人称单数，可分动词 | Er herkommt｜他来自这里 |\n```",
+  "rows": [
+   [
+    "Momo",
+    "Momo",
+    "莫莫（人名）",
+    "名词，专有名词，主格，单数，阴性",
+    "Momo lacht｜莫莫笑了"
+   ],
+   [
+    "kommen",
+    "kommt",
+    "来",
+    "动词，现在时，第三人称单数",
+    "Er kommt bald｜他很快来"
+   ],
+   [
+    "hin",
+    "hin",
+    "去（到那里）",
+    "副词，方向副词",
+    "Geh hin!｜去那里！"
+   ],
+   [
+    "wo",
+    "wo",
+    "那里（关系副词）",
+    "关系副词，引导关系从句",
+    "Wo er wohnt｜他住的地方"
+   ],
+   [
+    "der",
+    "die",
+    "定冠词",
+    "定冠词，阴性，单数，主格",
+    "die Frau｜这位女士"
+   ],
+   [
+    "Zeit",
+    "Zeit",
+    "时间",
+    "名词，阴性，单数，主格",
+    "Die Zeit vergeht｜时间流逝"
+   ],
+   [
+    "herkommen",
+    "herkommt",
+    "来自",
+    "动词，现在时，第三人称单数，可分动词",
+    "Er herkommt｜他来自这里"
+   ]
+  ],
+  "model": "deepseek-flash",
+  "status": "generated"
+ }
+}
