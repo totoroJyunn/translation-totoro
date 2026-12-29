@@ -1,0 +1,823 @@
+[
+ {
+  "ru": "　村の病院では、別にどこも悪いところはなかごたるが、まあ栄養のちいっと足りんごたるけん、身につく物ば食べてみなっせ、ということだった。",
+  "zh": "村里的医院说，看不出哪儿特别不好，倒像是有点儿缺营养，吃点儿长身子的东西试试看吧。",
+  "parent_id": "p0853",
+  "cue_id": "b138d9a6fd205a81ab7766421c903ca0",
+  "source_row": 853,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    67
+   ],
+   "zh": [
+    0,
+    41
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.786
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 853
+  },
+  "start": 5.7,
+  "end": 21.1,
+  "sentence": 0,
+  "idx": 0
+ },
+ {
+  "ru": "手足がなんとなくしびれて、よくつまずくのは皆の症状だったが、梅雨前の雨がきまぐれに寒いゆえかもしれないし、それに近ごろはアメリカからも支那からも放射能というものも降ってくるというから、用心したに越したことはない、と二人はいい合ったが、口のまわりの筋肉がなんだか鈍く張っていて、ゆきはものがいいにくく、唇に指を当ててみるが、指に唇が触れる感じも両方から鈍く心細くへだてられているのである。",
+  "zh": "手脚莫名其妙地发麻，走路常绊着，人人都有这症状，可兴许是梅雨前的雨水说冷就冷的缘故，再说近来听说连美国呀中国呀，也都有种什么放射性从天上落下来，还是小心点儿的好。两个人彼此这么说着，可阿雪嘴巴四周的肌肉隐隐发木发胀，说话费事，试着把手指头按在嘴唇上，连手指碰着嘴唇的感觉，也从两头都钝了下去，像隔着层什么，叫人心里没个依傍。",
+  "parent_id": "p0853",
+  "cue_id": "745999c93e3d5f97b3026cb15ad97703",
+  "source_row": 853,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    67,
+    260
+   ],
+   "zh": [
+    41,
+    203
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.868
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 853
+  },
+  "start": 21.1,
+  "end": 65.41,
+  "sentence": 1,
+  "idx": 1
+ },
+ {
+  "ru": "　茂平は一丁櫓にして沖へ出たが、舟を降りて陸へもどると、生簀の中から素性の良さそうな魚を選んできて、おっくうがるゆきに替って土間に洗い桶をかかえ出して据え、まな板を乗せて踏んばり、びくびく動く魚のうろこをはいだ。",
+  "zh": "茂平改用一把橹出了外海，下船回到岸上，就从活鱼舱里挑出几条看着底子好的鱼来，替懒得动弹的阿雪把洗衣盆抱到泥地屋里放稳，架上砧板，两脚一撑，把还在扑扑跳的鱼刮去了鳞。",
+  "parent_id": "p0854",
+  "cue_id": "65b3811130455c47b00427a3f5b700db",
+  "source_row": 854,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    106
+   ],
+   "zh": [
+    0,
+    82
+   ]
+  },
+  "ruby": [
+   {
+    "start": 28,
+    "end": 30,
+    "form": "生簀",
+    "reading": "いけす",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.884
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 854
+  },
+  "start": 65.41,
+  "end": 88.52,
+  "sentence": 2,
+  "idx": 2
+ },
+ {
+  "ru": "水甕の水も冷たくとり替えて刺身をとり、塩湯を沸かしてタコを茹で、塩湯の下のカマドの中にくべていて焼きあがったグチ魚の頭と尾を捧げるように両手にもって、薪のくすぼりを吹き吹き、土間をあがってくるのである。",
+  "zh": "水缸里的水也换上清凉的，切好生鱼片，烧起一锅盐水煮章鱼，又从煮盐水的灶膛里取出放进去烤熟了的石首鱼，像捧着供品似的，两手托住鱼头鱼尾，一边吹着柴火熏上的烟灰，一边从泥地屋登上地板来。",
+  "parent_id": "p0854",
+  "cue_id": "e2969979d44b5afab5a95e76c0b42bc3",
+  "source_row": 854,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    106,
+    207
+   ],
+   "zh": [
+    82,
+    173
+   ]
+  },
+  "ruby": [
+   {
+    "start": 0,
+    "end": 2,
+    "form": "水甕",
+    "reading": "がめ",
+    "source": "epub"
+   },
+   {
+    "start": 29,
+    "end": 30,
+    "form": "茹",
+    "reading": "ゆ",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.886
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 854
+  },
+  "start": 88.52,
+  "end": 111.85,
+  "sentence": 3,
+  "idx": 3
+ },
+ {
+  "ru": "「ぬしが魚じゃ、うんと食え」",
+  "zh": "“这是你的鱼，放开肚子吃。”",
+  "parent_id": "p0855",
+  "cue_id": "e04f9748f5d75568bee6d13e7c696f53",
+  "source_row": 855,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    14
+   ],
+   "zh": [
+    0,
+    14
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.923
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 855
+  },
+  "start": 111.85,
+  "end": 115.74,
+  "sentence": 4,
+  "idx": 4
+ },
+ {
+  "ru": "　と茂平はいう。",
+  "zh": "茂平说。",
+  "parent_id": "p0856",
+  "cue_id": "d67622dab01c54b6a7bc199f829cf5c6",
+  "source_row": 856,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    8
+   ],
+   "zh": [
+    0,
+    4
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.857
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 856
+  },
+  "start": 115.74,
+  "end": 119.2,
+  "sentence": 5,
+  "idx": 5
+ },
+ {
+  "ru": "ぶりぶり引きしまっているはずの刺身が妙に頼りない舌の遠くに逃げて、布ぎれのような味気ない口ざわりになるのを、ごくんごくんと呑みくだしながら、ゆきは嬉しそうな顔つきをしていた。",
+  "zh": "本该又紧实又弹牙的生鱼片，逃到那条软弱无力得异样的舌头远处去了，嚼在嘴里像块布头，寡淡无味。阿雪一口一口咕咚咕咚咽下去，脸上还摆着一副欢欢喜喜的样子。",
+  "parent_id": "p0856",
+  "cue_id": "06ab9e64096451acbb161f3e565859b1",
+  "source_row": 856,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    8,
+    95
+   ],
+   "zh": [
+    4,
+    79
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.872
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 856
+  },
+  "start": 119.2,
+  "end": 138.47,
+  "sentence": 6,
+  "idx": 6
+ },
+ {
+  "ru": "　から藷の作りつけがすむころ、ときどきうねにしゃがみ込んで立ちあがれぬこめかみから、土用もこぬのに汗がとめどなく吹き出した。",
+  "zh": "红薯栽完的时候，她有时蹲在田垄上就再也站不起来，明明还没到三伏天，两边太阳穴上已不住地往外冒汗。",
+  "parent_id": "p0857",
+  "cue_id": "f9abfcbc153559c28102d0b1d1f3b711",
+  "source_row": 857,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    62
+   ],
+   "zh": [
+    0,
+    48
+   ]
+  },
+  "ruby": [
+   {
+    "start": 3,
+    "end": 4,
+    "form": "藷",
+    "reading": "いも",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.903
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 857
+  },
+  "start": 138.47,
+  "end": 154.48,
+  "sentence": 7,
+  "idx": 7
+ },
+ {
+  "ru": "　足首をさすり、脛をさすり、腿をさすり、ふるえだした両足をひきずって彼女は、灸をすえに通った。",
+  "zh": "她揉着脚脖子，揉着小腿，揉着大腿，拖着开始发抖的两条腿，一趟趟去灸艾。",
+  "parent_id": "p0858",
+  "cue_id": "b99e141d1f4057a580ad2402ca23abd3",
+  "source_row": 858,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    47
+   ],
+   "zh": [
+    0,
+    35
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.887
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 858
+  },
+  "start": 154.48,
+  "end": 166.9,
+  "sentence": 8,
+  "idx": 8
+ },
+ {
+  "ru": "街の病院に行き出している者もあったが、彼女はまた病院で栄養失調などといわれては、爺ちゃんにすまないと思ったのである。",
+  "zh": "也有人开始上镇里的医院看病了，可她想，再去医院，又叫人家说是什么营养不良，可怎么对得起老头子呢。",
+  "parent_id": "p0858",
+  "cue_id": "a98af8ca86f2592482e49dcddb31983a",
+  "source_row": 858,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    47,
+    105
+   ],
+   "zh": [
+    35,
+    83
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.958
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 858
+  },
+  "start": 166.9,
+  "end": 177.95,
+  "sentence": 9,
+  "idx": 9
+ },
+ {
+  "ru": "それに爺ちゃんの稼ぎは、自分が舟に乗れなくなってから、ほとんど金になっていない。",
+  "zh": "再说，自打自己不能上船，老头子出海打鱼，几乎就换不来钱了。",
+  "parent_id": "p0858",
+  "cue_id": "3a90432fc622562ca8205df78cdb54e4",
+  "source_row": 858,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    105,
+    145
+   ],
+   "zh": [
+    83,
+    112
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.976
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 858
+  },
+  "start": 177.95,
+  "end": 187.75,
+  "sentence": 10,
+  "idx": 10
+ },
+ {
+  "ru": "　わずらいらしいことは、最初の嫁入りの冬、お多福風邪を病んだぐらいの達者な体であり、更年期に近いので、神経痛か脚気の気が出はじめたかと思いたかった。",
+  "zh": "她一向身强体健，说得上是场病的，也不过头一回出嫁那年冬天害过一场痄腮。眼看快到更年期了，她但愿是神经痛或是脚气病刚刚露了点苗头。",
+  "parent_id": "p0859",
+  "cue_id": "3e7483005b7f50de9cc40b319681ee97",
+  "source_row": 859,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    74
+   ],
+   "zh": [
+    0,
+    64
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.897
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 859
+  },
+  "start": 187.75,
+  "end": 205.33,
+  "sentence": 11,
+  "idx": 11
+ },
+ {
+  "ru": "鍼灸院には、青ぶくれした神経痛の両ひざを立ててかがんでいる婆さまや、乳腫れを抱えたうら若い母親などが肌脱ぎになって、互いの病患をさすりあっていた。",
+  "zh": "针灸院里，有害神经痛的老婆婆，两只膝盖肿得发青，曲着膝盖蹲坐着，也有托着肿胀的乳房的年轻母亲，她们都褪下上衣，彼此揉搓着对方的病痛处。",
+  "parent_id": "p0859",
+  "cue_id": "0fa74583d142555ab682e1fa3ebe0aa7",
+  "source_row": 859,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    74,
+    147
+   ],
+   "zh": [
+    64,
+    131
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.878
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 859
+  },
+  "start": 205.33,
+  "end": 222.56,
+  "sentence": 12,
+  "idx": 12
+ },
+ {
+  "ru": "「冬のあいだは、灸も、ホンゴホンゴと体のぬくもってよかばってん、今年の夏はもうから、いつもより、えらい暑かりようの違うばい」",
+  "zh": "“冬天里头呀，灸灸艾，身上烘烘暖暖的，倒也舒服。可今年夏天这才到哪儿呀，比往年可不知热出了多少哟。”",
+  "parent_id": "p0860",
+  "cue_id": "8c4c32418dde5fe7babc6dec148b4954",
+  "source_row": 860,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    62
+   ],
+   "zh": [
+    0,
+    50
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.892
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 860
+  },
+  "start": 222.56,
+  "end": 235.36,
+  "sentence": 13,
+  "idx": 13
+ },
+ {
+  "ru": "　と婆さまたちはいい、ゆきの震えを見ながら、その灸焼き仲間たちは、",
+  "zh": "老婆婆们这么说。那些个一块儿灸艾的伴儿，看着阿雪身上发抖，",
+  "parent_id": "p0861",
+  "cue_id": "ebb5a7203eda58399e31d1f3711b539f",
+  "source_row": 861,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    33
+   ],
+   "zh": [
+    0,
+    29
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.853
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 861
+  },
+  "start": 235.36,
+  "end": 243.84,
+  "sentence": 14,
+  "idx": 14
+ },
+ {
+  "ru": "「あんたも、月ノ浦のハイカラ病になったかな」",
+  "zh": "“你莫非也得了月之浦的时髦病了吧。”",
+  "parent_id": "p0862",
+  "cue_id": "3e644d40f7ad53798143957eae7c0d52",
+  "source_row": 862,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    22
+   ],
+   "zh": [
+    0,
+    18
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.905
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 862
+  },
+  "start": 243.84,
+  "end": 249.29,
+  "sentence": 15,
+  "idx": 15
+ },
+ {
+  "ru": "　といった。",
+  "zh": "她们说。",
+  "parent_id": "p0863",
+  "cue_id": "11f5fbd7c4b053c090886f55c60b06d6",
+  "source_row": 863,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    6
+   ],
+   "zh": [
+    0,
+    4
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 863
+  },
+  "start": 249.29,
+  "end": 254.04,
+  "sentence": 16,
+  "idx": 16
+ },
+ {
+  "ru": "刺身の一升ぐらいは朝晩にナメんと、漁師がたなかばい、といっていた剛気な網の親方の益人やんが、朝舟からコノシロを入れた手網をかついで降りがけに、あれ、おるも、ちいっと左の腕のしびれたごたるよ、月ノ浦のハイカラ病にかかったかもしれんぞ、と冗談をいって笑った。",
+  "zh": "那位气概豪迈的渔网把头益人大哥，常说早晚不吞下个一升来生鱼片，哪里当得了渔夫呀。有天早晨下船，肩上扛着兜了斑鰶的手抄网，笑着打趣说，哎呀，我这左胳膊好像也有点发麻哟，莫不是也染上了月之浦的时髦病吧。",
+  "parent_id": "p0863",
+  "cue_id": "12a4ff4c0dd5542087aee6da4fc11190",
+  "source_row": 863,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    6,
+    133
+   ],
+   "zh": [
+    4,
+    103
+   ]
+  },
+  "ruby": [
+   {
+    "start": 40,
+    "end": 42,
+    "form": "益人",
+    "reading": "ますと",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.875
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 863
+  },
+  "start": 254.04,
+  "end": 284.69,
+  "sentence": 17,
+  "idx": 17
+ },
+ {
+  "ru": "土間に手網をおいて、息子の嫁女の話で出水からやってきた客のために、酒盛りの魚ごしらえをして、その接待を、たしかに十二時すぎまでつとめていたが、いつもは朝の早い益人やんが朝めしに出てこぬので、女房が毛布をはたきあげてみると、もうかすかに目ばかりをとろんとさせて、いくらゆすって呼んでも、コケのように口をひくひくあけて、あう、あう、と声を出すばかりだったのである。",
+  "zh": "他把手抄网搁在泥地屋里，为了款待从出水来谈儿子亲事的客人，动手收拾下酒的鱼，作陪待客，确确实实一直忙到过了十二点。益人大哥平素起得早，这一早却没出来吃早饭，婆娘把毛毯一掀，只见他两只眼睛微微睁着，迷迷糊糊，无论怎么摇他，怎么喊他，他只像条鲤鱼似的，嘴巴一抽一抽地张开，发出啊呜、啊呜的声音。",
+  "parent_id": "p0863",
+  "cue_id": "9842d700f877596fa14bf70cadd3f519",
+  "source_row": 863,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    133,
+    313
+   ],
+   "zh": [
+    103,
+    248
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.864
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 863
+  },
+  "start": 284.69,
+  "end": 326.12,
+  "sentence": 18,
+  "idx": 18
+ },
+ {
+  "ru": "　つづけて、嫁女をもらう段取りになっていた息子と、女房が、すぐふたりとも動けなくなってしまったのである。",
+  "zh": "紧跟着，那已经安排好了娶媳妇的儿子，还有婆娘，没多久也都动弹不得了。",
+  "parent_id": "p0864",
+  "cue_id": "ca0578d6c2a45ff887976616c1e56fde",
+  "source_row": 864,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    52
+   ],
+   "zh": [
+    0,
+    34
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.927
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 864
+  },
+  "start": 326.12,
+  "end": 335.7,
+  "sentence": 19,
+  "idx": 19
+ },
+ {
+  "ru": "益人やんの家族は三人とも〝学用患者〟というものになって熊大につれてゆかれた。",
+  "zh": "益人大哥一家三口，全做了什么“教学研究病例”，给带到熊本大学去了。",
+  "parent_id": "p0864",
+  "cue_id": "adce12fae930534289259d6d88bdf83a",
+  "source_row": 864,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    52,
+    90
+   ],
+   "zh": [
+    34,
+    67
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.978
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 864
+  },
+  "start": 335.7,
+  "end": 344.9,
+  "sentence": 20,
+  "idx": 20
+ },
+ {
+  "ru": "益人やんは二十日あまり、声の出ぬ口をあけたままに病んで、いい置きもできずに死んだのである。",
+  "zh": "益人大哥张着发不出声的嘴，病了二十多天，连句话也没能留下就死了。",
+  "parent_id": "p0864",
+  "cue_id": "7f2dad64a99958368e2cc8e7e389c2e3",
+  "source_row": 864,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    90,
+    135
+   ],
+   "zh": [
+    67,
+    99
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.957
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 864
+  },
+  "start": 344.9,
+  "end": 357.41,
+  "sentence": 21,
+  "idx": 21
+ },
+ {
+  "ru": "中風になるには早い四十五歳であった。",
+  "zh": "才四十五岁，要说中风，还嫌早了点。",
+  "parent_id": "p0864",
+  "cue_id": "c253d6ed7b2f5b5d84bf509aae7707d5",
+  "source_row": 864,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    135,
+    153
+   ],
+   "zh": [
+    99,
+    116
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 864
+  },
+  "start": 357.41,
+  "end": 364.03,
+  "sentence": 22,
+  "idx": 22
+ }
+]

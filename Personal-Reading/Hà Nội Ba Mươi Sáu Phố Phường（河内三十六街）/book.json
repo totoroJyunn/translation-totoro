@@ -1,0 +1,51 @@
+{
+ "id": "f4a21d7363444d8d93c1e1b1db10b56a",
+ "category": "personal",
+ "episode": null,
+ "title": "Hà Nội Ba Mươi Sáu Phố Phường（河内三十六街）",
+ "files": {
+  "audio": {
+   "name": "Ha_Noi_36_Pho_Phuong.mp4",
+   "size": 145475045,
+   "path": "sources/audio.mp4",
+   "uploaded": true,
+   "sha256": "d41e2c775a41c793abb95d3ca96fbe8e3beac3741e04b17fa41877fc65fbcd94"
+  },
+  "subtitles": {
+   "name": "Hanoi36.vi-zh.srt",
+   "size": 216179,
+   "path": "sources/subtitles.srt",
+   "uploaded": true,
+   "sha256": "7950341ddbecb5391239850182041d7cdb3339332ae5040f3044568ff6c8087f"
+  }
+ },
+ "mode": "bilingual",
+ "update_book": null,
+ "expected_book": null,
+ "segment_minutes": 103,
+ "media_kind": "video",
+ "language": "vi",
+ "import_order": "source-first",
+ "subtitle_order": "source-first",
+ "book": "Hà Nội Ba Mươi Sáu Phố Phường（河内三十六街）",
+ "duration": 6144.02322,
+ "chapters": [
+  {
+   "folder": "chapters/0001",
+   "name": "全书",
+   "order": 1,
+   "start": 0.359,
+   "end": 6143.07
+  }
+ ],
+ "subtitle_count": 1118,
+ "status": "bilingual_ready",
+ "summary": {
+  "reading_parts": 1,
+  "russian_blocks": 0,
+  "chinese_blocks": 0
+ },
+ "message": "双语字幕和音频已就绪，原分段及时间完整保留。旧版本不会覆盖。",
+ "author": "Thạch Lam（石蓝）",
+ "translation_language": "zh"
+}

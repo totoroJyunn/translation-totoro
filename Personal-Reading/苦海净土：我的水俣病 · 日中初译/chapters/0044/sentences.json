@@ -1,0 +1,7124 @@
+[
+ {
+  "ru": "草の親",
+  "zh": "草的双亲",
+  "parent_id": "p1311",
+  "cue_id": "31d74a1d98c0591fa24c7b553a30078e",
+  "source_row": 1311,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    3
+   ],
+   "zh": [
+    0,
+    4
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1311
+  },
+  "start": 1.28,
+  "end": 4.84,
+  "sentence": 0,
+  "idx": 0
+ },
+ {
+  "ru": "　年月は、岩をうがってゆく潮の満ち干になんとよく似ていることだろう。",
+  "zh": "岁月同那凿穿岩石的潮涨潮落，是多么相像啊。",
+  "parent_id": "p1312",
+  "cue_id": "7df067f87864538a9df80f5252ad7b76",
+  "source_row": 1312,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    34
+   ],
+   "zh": [
+    0,
+    21
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.861
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1312
+  },
+  "start": 4.84,
+  "end": 13.21,
+  "sentence": 1,
+  "idx": 1
+ },
+ {
+  "ru": "それは風化や侵蝕やをもたらす。",
+  "zh": "它带来风化，带来侵蚀。",
+  "parent_id": "p1312",
+  "cue_id": "36dd83b31bb45561b611620d8e668a3b",
+  "source_row": 1312,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    34,
+    49
+   ],
+   "zh": [
+    21,
+    32
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.944
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1312
+  },
+  "start": 13.21,
+  "end": 17.24,
+  "sentence": 2,
+  "idx": 2
+ },
+ {
+  "ru": "ことにこのような岸辺に住みついている人びとにとっては──。",
+  "zh": "尤其对于在这样的岸边落脚生根的人们——",
+  "parent_id": "p1312",
+  "cue_id": "89b9da5ff50b5e46a1ee339bbb7dccfa",
+  "source_row": 1312,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    49,
+    78
+   ],
+   "zh": [
+    32,
+    51
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1312
+  },
+  "start": 17.24,
+  "end": 24.76,
+  "sentence": 3,
+  "idx": 3
+ },
+ {
+  "ru": "　杉原彦次の次女ゆり。",
+  "zh": "杉原彦次的次女由里。",
+  "parent_id": "p1313",
+  "cue_id": "84318c4914fb5cee954a8372348295ec",
+  "source_row": 1313,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    11
+   ],
+   "zh": [
+    0,
+    10
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1313
+  },
+  "start": 24.76,
+  "end": 28.23,
+  "sentence": 4,
+  "idx": 4
+ },
+ {
+  "ru": "41号患者。",
+  "zh": "第41号患者。",
+  "parent_id": "p1313",
+  "cue_id": "051b932d7bd7566a966dd9681f8dbe21",
+  "source_row": 1313,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    11,
+    17
+   ],
+   "zh": [
+    10,
+    17
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1313
+  },
+  "start": 28.23,
+  "end": 29.5,
+  "sentence": 5,
+  "idx": 5
+ },
+ {
+  "ru": "　熊本大学水俣病医学研究班が昭和三十一年八月からはじめて四十一年三月、十年の歳月をかけてまとめあげた大冊、「水俣病──有機水銀中毒に関する研究──」の中に、変り果ててゆく少女の姿が散見的に、次のように観察記録されている。",
+  "zh": "熊本大学水俣病医学研究组自昭和三十一年八月起，直至四十一年三月，耗时十年编成了一部大书《水俣病——关于有机汞中毒的研究》。翻阅其间，处处散见这少女变得面目全非的身影。以下便是对她所做的观察记录。",
+  "parent_id": "p1389",
+  "cue_id": "d78b003164d654fb96d6248fc0a77e0a",
+  "source_row": 1389,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    110
+   ],
+   "zh": [
+    0,
+    97
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.72
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1389
+  },
+  "start": 29.5,
+  "end": 53.45,
+  "sentence": 6,
+  "idx": 6
+ },
+ {
+  "ru": "第２節小児の水俣病……（上野留夫）",
+  "zh": "第二节　儿童水俣病……（上野留夫）",
+  "parent_id": "p1392",
+  "cue_id": "e094fc6e8f235ca3a19c465ad0ee7ae8",
+  "source_row": 1392,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    17
+   ],
+   "zh": [
+    0,
+    17
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.696
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1392
+  },
+  "start": 53.45,
+  "end": 57.8,
+  "sentence": 7,
+  "idx": 7
+ },
+ {
+  "ru": "第２項臨床症状",
+  "zh": "第二项　临床症状",
+  "parent_id": "p1394",
+  "cue_id": "6e53773cb7e05652a08a91a8f5108274",
+  "source_row": 1394,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    7
+   ],
+   "zh": [
+    0,
+    8
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1394
+  },
+  "start": 57.8,
+  "end": 61.5,
+  "sentence": 8,
+  "idx": 8
+ },
+ {
+  "ru": "例２杉原ゆり女（No.4）",
+  "zh": "病例二　杉原由里，女（No.4）",
+  "parent_id": "p1395",
+  "cue_id": "1bb4cded1ea958929d73baf9da8088c0",
+  "source_row": 1395,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    13
+   ],
+   "zh": [
+    0,
+    16
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.923
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1395
+  },
+  "start": 61.5,
+  "end": 67.45,
+  "sentence": 9,
+  "idx": 9
+ },
+ {
+  "ru": "発病年齢５年７ヵ月",
+  "zh": "发病年龄　5岁7个月",
+  "parent_id": "p1396",
+  "cue_id": "c53159cddea6540699edf3703b7a8e90",
+  "source_row": 1396,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    9
+   ],
+   "zh": [
+    0,
+    10
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.882
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1396
+  },
+  "start": 67.45,
+  "end": 72.1,
+  "sentence": 10,
+  "idx": 10
+ },
+ {
+  "ru": "発病昭和31年６月８日",
+  "zh": "发病日期　昭和31年6月8日",
+  "parent_id": "p1397",
+  "cue_id": "f257d7f7fd8b555bbef94220249d3556",
+  "source_row": 1397,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    11
+   ],
+   "zh": [
+    0,
+    14
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1397
+  },
+  "start": 72.1,
+  "end": 77.6,
+  "sentence": 11,
+  "idx": 11
+ },
+ {
+  "ru": "漁業、姉も発病、本人もそれまではまったく健康",
+  "zh": "家业为渔业。姐姐亦发病。本人此前完全健康。",
+  "parent_id": "p1398",
+  "cue_id": "9e93042182e6572fa13e967fe4e8c649",
+  "source_row": 1398,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    22
+   ],
+   "zh": [
+    0,
+    21
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1398
+  },
+  "start": 77.6,
+  "end": 87.5,
+  "sentence": 12,
+  "idx": 12
+ },
+ {
+  "ru": "６月８日流涎著明",
+  "zh": "6月8日　流涎明显。",
+  "parent_id": "p1399",
+  "cue_id": "9b53a8efbdd055ab8717d56cf3cbb010",
+  "source_row": 1399,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    8
+   ],
+   "zh": [
+    0,
+    10
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.5
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1399
+  },
+  "start": 87.5,
+  "end": 92.95,
+  "sentence": 13,
+  "idx": 13
+ },
+ {
+  "ru": "６月15日上肢、手指の運動不円滑",
+  "zh": "6月15日　上肢、手指活动欠灵活。",
+  "parent_id": "p1400",
+  "cue_id": "8a7e4d7e3ae45102bffe8bcd2b877883",
+  "source_row": 1400,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    16
+   ],
+   "zh": [
+    0,
+    17
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.852
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1400
+  },
+  "start": 92.95,
+  "end": 99.0,
+  "sentence": 14,
+  "idx": 14
+ },
+ {
+  "ru": "６月18日手指震顫、歩行障碍",
+  "zh": "6月18日　手指震颤，步行障碍。",
+  "parent_id": "p1401",
+  "cue_id": "4975c82544495de4b3ffd30267480071",
+  "source_row": 1401,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    14
+   ],
+   "zh": [
+    0,
+    16
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.731
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1401
+  },
+  "start": 99.0,
+  "end": 104.4,
+  "sentence": 15,
+  "idx": 15
+ },
+ {
+  "ru": "６月20日発語不明瞭、新日窒工場付属病院入院",
+  "zh": "6月20日　言语不清，入住新日窒工厂附属医院。",
+  "parent_id": "p1402",
+  "cue_id": "b5c26c74ecee50a18aed977aaf3a1f0d",
+  "source_row": 1402,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    22
+   ],
+   "zh": [
+    0,
+    23
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.85
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1402
+  },
+  "start": 104.4,
+  "end": 111.5,
+  "sentence": 16,
+  "idx": 16
+ },
+ {
+  "ru": "７月３日歩行全く不能、頭部震顫出現",
+  "zh": "7月3日　完全不能行走，出现头部震颤。",
+  "parent_id": "p1403",
+  "cue_id": "5641dc1795b25f0183caf584d0e03e9a",
+  "source_row": 1403,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    17
+   ],
+   "zh": [
+    0,
+    19
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.862
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1403
+  },
+  "start": 111.5,
+  "end": 117.95,
+  "sentence": 17,
+  "idx": 17
+ },
+ {
+  "ru": "７月10日視力障害",
+  "zh": "7月10日　视力障碍。",
+  "parent_id": "p1404",
+  "cue_id": "b74d1a12edd45cc1bb58a0e056a95d09",
+  "source_row": 1404,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    9
+   ],
+   "zh": [
+    0,
+    11
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1404
+  },
+  "start": 117.95,
+  "end": 121.95,
+  "sentence": 18,
+  "idx": 18
+ },
+ {
+  "ru": "７月30日発語不能",
+  "zh": "7月30日　不能言语。",
+  "parent_id": "p1405",
+  "cue_id": "22e824c264145db093f5a83eefdb8e17",
+  "source_row": 1405,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    9
+   ],
+   "zh": [
+    0,
+    11
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.765
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1405
+  },
+  "start": 121.95,
+  "end": 125.4,
+  "sentence": 19,
+  "idx": 19
+ },
+ {
+  "ru": "８月30日当科入院、強直性麻痺、不眠狂燥状態、涕泣、視力全くなく、聴力、言語、意識障碍著明、寝返り、起立、歩行不能、嚥下障害（＋）、著明な腱反射亢進、足搦あり、屎尿失禁。",
+  "zh": "8月30日　收入本科。强直性麻痹，失眠，处于狂躁状态，啼哭，视力完全丧失，听力、语言、意识障碍明显，不能翻身、站立、行走，吞咽障碍（＋），腱反射显著亢进，有踝阵挛，大小便失禁。",
+  "parent_id": "p1406",
+  "cue_id": "dc8ffb89bc2f508abff7d94950e4ae1d",
+  "source_row": 1406,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    85
+   ],
+   "zh": [
+    0,
+    88
+   ]
+  },
+  "ruby": [
+   {
+    "start": 58,
+    "end": 60,
+    "form": "嚥下",
+    "reading": "えんげ",
+    "source": "epub"
+   },
+   {
+    "start": 80,
+    "end": 82,
+    "form": "屎尿",
+    "reading": "しによう",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.86
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1406
+  },
+  "start": 125.4,
+  "end": 160.28,
+  "sentence": 20,
+  "idx": 20
+ },
+ {
+  "ru": "　むざんにうつくしく生まれついた少女のことを、ジャーナリズムはかつて〝ミルクのみ人形〟と名づけた。",
+  "zh": "这生来美丽得令人心碎的少女，新闻界一度给她取了个名，叫作“吃奶娃娃”。",
+  "parent_id": "p1314",
+  "cue_id": "627234a6608b549cbd68bc9c2c9101b7",
+  "source_row": 1314,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    49
+   ],
+   "zh": [
+    0,
+    35
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1314
+  },
+  "start": 165.5,
+  "end": 180.16,
+  "sentence": 21,
+  "idx": 21
+ },
+ {
+  "ru": "現代医学は、彼女の緩慢な死、あるいはその生のさまを、規定しかねて、「植物的な生き方」ともいう。",
+  "zh": "现代医学也难以界定她这缓慢的死亡，或者说她这活着的模样，有时便称之为“植物式的活法”。",
+  "parent_id": "p1314",
+  "cue_id": "059c66f5b0c350b49c21c34fb651aaed",
+  "source_row": 1314,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    49,
+    96
+   ],
+   "zh": [
+    35,
+    78
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.925
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1314
+  },
+  "start": 180.16,
+  "end": 193.04,
+  "sentence": 22,
+  "idx": 22
+ },
+ {
+  "ru": "　黒くてながいまつ毛。",
+  "zh": "又黑又长的睫毛。",
+  "parent_id": "p1315",
+  "cue_id": "da4950b7131b57b0a3ab6be1f1e32a4b",
+  "source_row": 1315,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    11
+   ],
+   "zh": [
+    0,
+    8
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.9
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1315
+  },
+  "start": 193.04,
+  "end": 195.73,
+  "sentence": 23,
+  "idx": 23
+ },
+ {
+  "ru": "切れの長いまなじりは昼の光線のただなかで茫漠たる不審にむけてみひらき、その頭蓋の底の大脳皮質や小脳顆粒細胞の〝荒廃〟やあるいは〝脱落〟や〝消失〟に耐えている。",
+  "zh": "眼梢修长的一双眼睛，在白昼的光线正中，向着一片茫无边际的疑惑睁得大大的，忍受着那头颅深处的大脑皮层和小脑颗粒细胞的“荒废”，或是“脱落”，或是“消失”。",
+  "parent_id": "p1315",
+  "cue_id": "69bd4faf193b544fbb613a1ac71a0870",
+  "source_row": 1315,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    11,
+    90
+   ],
+   "zh": [
+    8,
+    84
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.804
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1315
+  },
+  "start": 195.73,
+  "end": 214.93,
+  "sentence": 24,
+  "idx": 24
+ },
+ {
+  "ru": "メチル水銀化合物アルキール水銀基の侵蝕に。",
+  "zh": "忍受着甲基汞化合物的烷基汞基团的侵蚀。",
+  "parent_id": "p1315",
+  "cue_id": "267a4e3f3118591c90fecdb857a24c91",
+  "source_row": 1315,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    90,
+    111
+   ],
+   "zh": [
+    84,
+    103
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.793
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1315
+  },
+  "start": 214.93,
+  "end": 224.11,
+  "sentence": 25,
+  "idx": 25
+ },
+ {
+  "ru": "　──ゆりちゃんかい。",
+  "zh": "——是由里吗？",
+  "parent_id": "p1316",
+  "cue_id": "d71cb9e47efb56e0aea0d0610b5a278b",
+  "source_row": 1316,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    11
+   ],
+   "zh": [
+    0,
+    7
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1316
+  },
+  "start": 224.11,
+  "end": 227.43,
+  "sentence": 26,
+  "idx": 26
+ },
+ {
+  "ru": "　母親はいつもたしかめるようにそうよびかける。",
+  "zh": "母亲总像是要确认一下似的，这么唤她。",
+  "parent_id": "p1317",
+  "cue_id": "cce5c39c50cc5a56a55d8ec25fa6d1db",
+  "source_row": 1317,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    23
+   ],
+   "zh": [
+    0,
+    18
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1317
+  },
+  "start": 227.43,
+  "end": 233.74,
+  "sentence": 27,
+  "idx": 27
+ },
+ {
+  "ru": "　──ごはんは、うまかったかい。",
+  "zh": "——饭吃得香不香呀？",
+  "parent_id": "p1318",
+  "cue_id": "6ca6365356f8585ab3091fabcffa8c1d",
+  "source_row": 1318,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    16
+   ],
+   "zh": [
+    0,
+    10
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.818
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1318
+  },
+  "start": 233.74,
+  "end": 236.16,
+  "sentence": 28,
+  "idx": 28
+ },
+ {
+  "ru": "　と。",
+  "zh": "又说。",
+  "parent_id": "p1319",
+  "cue_id": "3d2732d4975a5f1486959269991dbde1",
+  "source_row": 1319,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    3
+   ],
+   "zh": [
+    0,
+    3
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 236.16,
+  "end": 238.36,
+  "sentence": 29,
+  "idx": 29
+ },
+ {
+  "ru": "──どれどれおしめば替えてやろかいねえと、十七歳の娘にむかって呼びかける。",
+  "zh": "——来来，给你换块尿布吧。她朝十七岁的女儿这么招呼着。",
+  "parent_id": "p1319",
+  "cue_id": "493778f73c4359598a9f81f3dc1ca984",
+  "source_row": 1319,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    3,
+    40
+   ],
+   "zh": [
+    3,
+    30
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.974
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 238.36,
+  "end": 248.1,
+  "sentence": 30,
+  "idx": 30
+ },
+ {
+  "ru": "〝奇病〟にとりつかれた六歳のときから、白浜の避病院でも、熊大の学用患者のときにも、水俣市立病院の奇病病棟でも、湯の児リハビリ病院でも、ずっと今までそうやって母親はきたのだ。",
+  "zh": "自从六岁那年叫“怪病”缠上，在白滨的隔离医院也好，在熊大当教学研究病例的时候也好，在水俣市立医院的怪病病房也好，在汤之儿康复医院也好，母亲一直到今天都是这么过来的。",
+  "parent_id": "p1319",
+  "cue_id": "bcebb3eb89f0599ca1b020706ca373f2",
+  "source_row": 1319,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    40,
+    126
+   ],
+   "zh": [
+    30,
+    112
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.936
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 248.1,
+  "end": 268.6,
+  "sentence": 31,
+  "idx": 31
+ },
+ {
+  "ru": "姉娘は〝軽症〟だから入院できないから、家におかねばならない。",
+  "zh": "大女儿因为是“轻症”，住不进医院，只好留在家里。",
+  "parent_id": "p1319",
+  "cue_id": "db9ead9ce1af59e1b7c6cbd2b2d2044d",
+  "source_row": 1319,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    126,
+    156
+   ],
+   "zh": [
+    112,
+    136
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 268.6,
+  "end": 275.23,
+  "sentence": 32,
+  "idx": 32
+ },
+ {
+  "ru": "夫は専業漁師をやめて失対人夫にゆく。",
+  "zh": "丈夫不再专门打鱼，去做救济失业者的临时工。",
+  "parent_id": "p1319",
+  "cue_id": "c2815f891f45505ea247009b47448e20",
+  "source_row": 1319,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    156,
+    174
+   ],
+   "zh": [
+    136,
+    157
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.741
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 275.23,
+  "end": 280.08,
+  "sentence": 33,
+  "idx": 33
+ },
+ {
+  "ru": "だから母親は毎日は病院に来てやれない。",
+  "zh": "所以，母亲没法天天上医院来看她。",
+  "parent_id": "p1319",
+  "cue_id": "3b1ac646066258edb67c7459730306d1",
+  "source_row": 1319,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    174,
+    193
+   ],
+   "zh": [
+    157,
+    173
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 280.08,
+  "end": 285.45,
+  "sentence": 34,
+  "idx": 34
+ },
+ {
+  "ru": "冬は、夫婦とも手がしびれる。",
+  "zh": "到了冬天，两口子的手都发麻。",
+  "parent_id": "p1319",
+  "cue_id": "8b83b17f082a5593ac0a463f138f2b82",
+  "source_row": 1319,
+  "source_part": 7,
+  "source_range": {
+   "ja": [
+    193,
+    207
+   ],
+   "zh": [
+    173,
+    187
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.929
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 285.45,
+  "end": 289.06,
+  "sentence": 35,
+  "idx": 35
+ },
+ {
+  "ru": "唇のまわりも。",
+  "zh": "嘴唇周围也麻。",
+  "parent_id": "p1319",
+  "cue_id": "18725f7551e75f108c7400c81750f8e0",
+  "source_row": 1319,
+  "source_part": 8,
+  "source_range": {
+   "ja": [
+    207,
+    214
+   ],
+   "zh": [
+    187,
+    194
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.778
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 289.06,
+  "end": 291.78,
+  "sentence": 36,
+  "idx": 36
+ },
+ {
+  "ru": "母親はかすかな笑みを浮かべていう。",
+  "zh": "母亲带着一丝微笑说。",
+  "parent_id": "p1319",
+  "cue_id": "244adfe0e93b50e7bf99c441fca49739",
+  "source_row": 1319,
+  "source_part": 9,
+  "source_range": {
+   "ja": [
+    214,
+    231
+   ],
+   "zh": [
+    194,
+    204
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 291.78,
+  "end": 296.02,
+  "sentence": 37,
+  "idx": 37
+ },
+ {
+  "ru": "──わたしどんも水俣病ばい。",
+  "zh": "——我们也是水俣病呀。",
+  "parent_id": "p1319",
+  "cue_id": "706cd34073f45da59c0a72a7282a75d7",
+  "source_row": 1319,
+  "source_part": 10,
+  "source_range": {
+   "ja": [
+    231,
+    245
+   ],
+   "zh": [
+    204,
+    215
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.867
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 296.02,
+  "end": 299.03,
+  "sentence": 38,
+  "idx": 38
+ },
+ {
+  "ru": "箸ばおっことしよったもね。",
+  "zh": "筷子老掉哩。",
+  "parent_id": "p1319",
+  "cue_id": "ffe677c072e95c0798b69e101787737d",
+  "source_row": 1319,
+  "source_part": 11,
+  "source_range": {
+   "ja": [
+    245,
+    258
+   ],
+   "zh": [
+    215,
+    221
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.769
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 299.03,
+  "end": 302.33,
+  "sentence": 39,
+  "idx": 39
+ },
+ {
+  "ru": "このへんの者は誰でん、しびれよったばいあのころ。",
+  "zh": "这一带的人，那时候谁不发麻呀。",
+  "parent_id": "p1319",
+  "cue_id": "13455d0ac8f3592285fc05f0d71c7047",
+  "source_row": 1319,
+  "source_part": 12,
+  "source_range": {
+   "ja": [
+    258,
+    282
+   ],
+   "zh": [
+    221,
+    236
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.792
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 302.33,
+  "end": 308.96,
+  "sentence": 40,
+  "idx": 40
+ },
+ {
+  "ru": "しかしこの夫婦は名のり出ない。",
+  "zh": "可是，这对夫妻并不站出来申报。",
+  "parent_id": "p1319",
+  "cue_id": "c6b5131ae8155788a00778234c108509",
+  "source_row": 1319,
+  "source_part": 13,
+  "source_range": {
+   "ja": [
+    282,
+    297
+   ],
+   "zh": [
+    236,
+    251
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.812
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 308.96,
+  "end": 312.96,
+  "sentence": 41,
+  "idx": 41
+ },
+ {
+  "ru": "〝このへんの者〟たち同様に。",
+  "zh": "跟“这一带的人”一样。",
+  "parent_id": "p1319",
+  "cue_id": "3a1bdd67087651138712262ab1a09e6e",
+  "source_row": 1319,
+  "source_part": 14,
+  "source_range": {
+   "ja": [
+    297,
+    311
+   ],
+   "zh": [
+    251,
+    262
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.929
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1319
+  },
+  "start": 312.96,
+  "end": 319.09,
+  "sentence": 42,
+  "idx": 42
+ },
+ {
+  "ru": "カラスナゼナクノ",
+  "zh": "乌鸦呀你为什么叫",
+  "parent_id": "p1320",
+  "cue_id": "b82eb8936a04593584b517ea8a8bff9f",
+  "source_row": 1320,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    8
+   ],
+   "zh": [
+    0,
+    8
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1320
+  },
+  "start": 319.09,
+  "end": 323.94,
+  "sentence": 43,
+  "idx": 43
+ },
+ {
+  "ru": "カラスハヤマニ",
+  "zh": "因为乌鸦在山里",
+  "parent_id": "p1321",
+  "cue_id": "08bcdecc5d8859ef9e27ceb04401ab92",
+  "source_row": 1321,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    7
+   ],
+   "zh": [
+    0,
+    7
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1321
+  },
+  "start": 323.94,
+  "end": 328.57,
+  "sentence": 44,
+  "idx": 44
+ },
+ {
+  "ru": "カアイナナツノ",
+  "zh": "有七只惹人爱的",
+  "parent_id": "p1322",
+  "cue_id": "572cdc2c63195fa09f498801eec3aa60",
+  "source_row": 1322,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    7
+   ],
+   "zh": [
+    0,
+    7
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.857
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1322
+  },
+  "start": 328.57,
+  "end": 333.4,
+  "sentence": 45,
+  "idx": 45
+ },
+ {
+  "ru": "コガアルカラヨ",
+  "zh": "小宝宝呀",
+  "parent_id": "p1323",
+  "cue_id": "58daccb6f90e5350a040c8d7f26aa9a3",
+  "source_row": 1323,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    7
+   ],
+   "zh": [
+    0,
+    4
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1323
+  },
+  "start": 333.4,
+  "end": 339.39,
+  "sentence": 46,
+  "idx": 46
+ },
+ {
+  "ru": "　娘はそううたっていた。",
+  "zh": "女儿从前这么唱过。",
+  "parent_id": "p1324",
+  "cue_id": "c9d4967231a15d789dbf80b9b4ef33cc",
+  "source_row": 1324,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    12
+   ],
+   "zh": [
+    0,
+    9
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1324
+  },
+  "start": 339.39,
+  "end": 341.99,
+  "sentence": 47,
+  "idx": 47
+ },
+ {
+  "ru": "四歳の頃。",
+  "zh": "四岁光景。",
+  "parent_id": "p1324",
+  "cue_id": "cd553f2093ab53c9913cc3112f8eba72",
+  "source_row": 1324,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    12,
+    17
+   ],
+   "zh": [
+    9,
+    14
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.857
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1324
+  },
+  "start": 341.99,
+  "end": 345.01,
+  "sentence": 48,
+  "idx": 48
+ },
+ {
+  "ru": "カラスナゼナクノと母親は胸の中で唄う。",
+  "zh": "乌鸦呀你为什么叫，母亲在心里唱。",
+  "parent_id": "p1324",
+  "cue_id": "e52bfac0ddea552a9d7414abe332c54a",
+  "source_row": 1324,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    17,
+    36
+   ],
+   "zh": [
+    14,
+    30
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.957
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1324
+  },
+  "start": 345.01,
+  "end": 354.03,
+  "sentence": 49,
+  "idx": 49
+ },
+ {
+  "ru": "「とうちゃん、ゆりは達者になるじゃろか」",
+  "zh": "“孩子他爹，由里还能好起来吗？”",
+  "parent_id": "p1325",
+  "cue_id": "edc97116909853d98e54a5a37bd0fa06",
+  "source_row": 1325,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    20
+   ],
+   "zh": [
+    0,
+    16
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.789
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1325
+  },
+  "start": 354.03,
+  "end": 361.82,
+  "sentence": 50,
+  "idx": 50
+ },
+ {
+  "ru": "「まさか達者にゃなるめえなあ」",
+  "zh": "“怕是再也好不起来了吧。”",
+  "parent_id": "p1327",
+  "cue_id": "e3b0b064f8a758d589ef06fe330695b7",
+  "source_row": 1327,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    15
+   ],
+   "zh": [
+    0,
+    13
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.733
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1327
+  },
+  "start": 361.82,
+  "end": 366.02,
+  "sentence": 51,
+  "idx": 51
+ },
+ {
+  "ru": "「──さあ、なあ」",
+  "zh": "“——谁，知道呢。”",
+  "parent_id": "p1328",
+  "cue_id": "97e3556e687d5faa8a8ad9da6b45e6ec",
+  "source_row": 1328,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    9
+   ],
+   "zh": [
+    0,
+    10
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.75
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1328
+  },
+  "start": 366.02,
+  "end": 368.89,
+  "sentence": 52,
+  "idx": 52
+ },
+ {
+  "ru": "「ゆりは入院した頃からすればいくらか太うなったごつもあるばい、あんたそげんおもわんや？」",
+  "zh": "“由里比起刚住院那阵子，像是长大了些哟，你不觉得吗？”",
+  "parent_id": "p1329",
+  "cue_id": "7d1e0c9a960e5c858d6c1e4638bb56aa",
+  "source_row": 1329,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    44
+   ],
+   "zh": [
+    0,
+    27
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.932
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1329
+  },
+  "start": 368.89,
+  "end": 378.48,
+  "sentence": 53,
+  "idx": 53
+ },
+ {
+  "ru": "「ん、ちっとは太うなったごたる」",
+  "zh": "“嗯，像是长大了点儿。”",
+  "parent_id": "p1330",
+  "cue_id": "7889e57620f15db9a3b209a88370336d",
+  "source_row": 1330,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    16
+   ],
+   "zh": [
+    0,
+    12
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.692
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1330
+  },
+  "start": 378.48,
+  "end": 384.02,
+  "sentence": 54,
+  "idx": 54
+ },
+ {
+  "ru": "「とうちゃん、ゆりは、とかげの子のごたる手つきしとるばい。",
+  "zh": "“孩子他爹，由里那手的样子，像小蜥蜴哟。",
+  "parent_id": "p1331",
+  "cue_id": "536fb4a11bed5be2a2eb9ca54890606d",
+  "source_row": 1331,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    29
+   ],
+   "zh": [
+    0,
+    20
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.8
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1331
+  },
+  "start": 384.02,
+  "end": 389.94,
+  "sentence": 55,
+  "idx": 55
+ },
+ {
+  "ru": "死んで干あがった、とかげのごたる。",
+  "zh": "像死了，晒干了的蜥蜴。",
+  "parent_id": "p1331",
+  "cue_id": "0cbd262b8c0d5d57b6f375390993555a",
+  "source_row": 1331,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    29,
+    46
+   ],
+   "zh": [
+    20,
+    31
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.688
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1331
+  },
+  "start": 389.94,
+  "end": 393.15,
+  "sentence": 56,
+  "idx": 56
+ },
+ {
+  "ru": "そして鳥のごたるよ。",
+  "zh": "又像只鸟。",
+  "parent_id": "p1331",
+  "cue_id": "c1420ed06d655c7080117131a2fdb8b8",
+  "source_row": 1331,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    46,
+    56
+   ],
+   "zh": [
+    31,
+    36
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.8
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1331
+  },
+  "start": 393.15,
+  "end": 395.54,
+  "sentence": 57,
+  "idx": 57
+ },
+ {
+  "ru": "目あけて首のだらりとするけん」",
+  "zh": "眼睛睁着，脖子软塌塌地垂下来。”",
+  "parent_id": "p1331",
+  "cue_id": "ad3a9f65d204568897b70e21e75159fa",
+  "source_row": 1331,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    56,
+    71
+   ],
+   "zh": [
+    36,
+    52
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.867
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1331
+  },
+  "start": 395.54,
+  "end": 399.44,
+  "sentence": 58,
+  "idx": 58
+ },
+ {
+  "ru": "「馬鹿いうな」",
+  "zh": "“别说傻话。”",
+  "parent_id": "p1332",
+  "cue_id": "5c72dc4cf016503c8c2b5a2bc16c6b7a",
+  "source_row": 1332,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    7
+   ],
+   "zh": [
+    0,
+    7
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.8
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1332
+  },
+  "start": 399.44,
+  "end": 402.35,
+  "sentence": 59,
+  "idx": 59
+ },
+ {
+  "ru": "「うちはときどきおとろしゅうなる。",
+  "zh": "“我有时候害怕起来。",
+  "parent_id": "p1333",
+  "cue_id": "bcb4773de8ce5a898a6cd8dc3fe3f628",
+  "source_row": 1333,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    17
+   ],
+   "zh": [
+    0,
+    10
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.933
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1333
+  },
+  "start": 402.35,
+  "end": 405.17,
+  "sentence": 60,
+  "idx": 60
+ },
+ {
+  "ru": "おとろしか。",
+  "zh": "怕得很。",
+  "parent_id": "p1333",
+  "cue_id": "41555221d4375725ba8c20aa21031895",
+  "source_row": 1333,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    17,
+    23
+   ],
+   "zh": [
+    10,
+    14
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.8
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1333
+  },
+  "start": 405.17,
+  "end": 407.07,
+  "sentence": 61,
+  "idx": 61
+ },
+ {
+  "ru": "夢にみるもん、よう（よく）。",
+  "zh": "我做梦梦见呀，常常梦见。",
+  "parent_id": "p1333",
+  "cue_id": "05f938e37ce1510e952336a943ee1ea0",
+  "source_row": 1333,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    23,
+    37
+   ],
+   "zh": [
+    14,
+    26
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.727
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1333
+  },
+  "start": 407.07,
+  "end": 409.99,
+  "sentence": 62,
+  "idx": 62
+ },
+ {
+  "ru": "磯の岩っぴらの上じゃのに、鳥の子が空からおちて死んどるじゃろうがな。",
+  "zh": "明明是在海边的岩石坡上头嘛，有只雏鸟打天上掉下来，摔死了。",
+  "parent_id": "p1333",
+  "cue_id": "65042150ace3551996ab1fbddce30745",
+  "source_row": 1333,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    37,
+    71
+   ],
+   "zh": [
+    26,
+    55
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.75
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1333
+  },
+  "start": 409.99,
+  "end": 416.2,
+  "sentence": 63,
+  "idx": 63
+ },
+ {
+  "ru": "胸の上に手足ば曲げてのせて、口から茶色か血ば出して。",
+  "zh": "手脚弯着搁在胸脯上，嘴里淌着褐色的血。",
+  "parent_id": "p1333",
+  "cue_id": "aaedb8c85a6d5f71adc79d3f1fc240a9",
+  "source_row": 1333,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    71,
+    97
+   ],
+   "zh": [
+    55,
+    74
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.967
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1333
+  },
+  "start": 416.2,
+  "end": 422.78,
+  "sentence": 64,
+  "idx": 64
+ },
+ {
+  "ru": "その鳥の子はうちのゆりじゃったよ。",
+  "zh": "那只雏鸟，就是咱们家由里呀。",
+  "parent_id": "p1333",
+  "cue_id": "6b81918ba0b55eaa8d6970e57c2174b0",
+  "source_row": 1333,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    97,
+    114
+   ],
+   "zh": [
+    74,
+    88
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.941
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1333
+  },
+  "start": 422.78,
+  "end": 427.99,
+  "sentence": 65,
+  "idx": 65
+ },
+ {
+  "ru": "　うちはかがんで、そのゆりにいいよったばい。",
+  "zh": "我蹲下身来，冲着那个由里说。",
+  "parent_id": "p1334",
+  "cue_id": "073065b7c9615d018400e4f1b820e61e",
+  "source_row": 1334,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    22
+   ],
+   "zh": [
+    0,
+    14
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.842
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1334
+  },
+  "start": 427.99,
+  "end": 432.94,
+  "sentence": 66,
+  "idx": 66
+ },
+ {
+  "ru": "何の因果でこういう姿になってしもうたかねえ。",
+  "zh": "什么因果，叫你成了这副模样儿呢？",
+  "parent_id": "p1334",
+  "cue_id": "364720f05a85598d95eada1f71a6c934",
+  "source_row": 1334,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    22,
+    44
+   ],
+   "zh": [
+    14,
+    30
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.92
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1334
+  },
+  "start": 432.94,
+  "end": 439.26,
+  "sentence": 67,
+  "idx": 67
+ },
+ {
+  "ru": "生まれ子のときは、どうぞ、手の指足の指いっぽんも、欠けることなしに生まれてきてくれい、きりょうは十人並みでよか。",
+  "zh": "你要落草那阵子，求求你，手指头脚指头一根也别缺，齐齐全全生下来呀，模样长得跟大伙儿差不多就成。",
+  "parent_id": "p1334",
+  "cue_id": "f9f176586b4f5a32a9a9e975955c3410",
+  "source_row": 1334,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    44,
+    100
+   ],
+   "zh": [
+    30,
+    77
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.912
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1334
+  },
+  "start": 439.26,
+  "end": 448.54,
+  "sentence": 68,
+  "idx": 68
+ },
+ {
+  "ru": "どうぞ三本指にはなってくれるな……。",
+  "zh": "求求你可别只长三根指头呀……。",
+  "parent_id": "p1334",
+  "cue_id": "d66c0c36add3568caba1a89a69484c0a",
+  "source_row": 1334,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    100,
+    118
+   ],
+   "zh": [
+    77,
+    92
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.889
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1334
+  },
+  "start": 448.54,
+  "end": 452.74,
+  "sentence": 69,
+  "idx": 69
+ },
+ {
+  "ru": "　人並みの子に生まれてくれいちゅうてかあちゃんも、ねごうたよ。",
+  "zh": "求你生下来，跟旁人的娃娃一个样儿吧，娘也这么求过哟。",
+  "parent_id": "p1335",
+  "cue_id": "d0ed61016ab957ccba6ba91b90b2caaf",
+  "source_row": 1335,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    31
+   ],
+   "zh": [
+    0,
+    26
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.733
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1335
+  },
+  "start": 452.74,
+  "end": 458.74,
+  "sentence": 70,
+  "idx": 70
+ },
+ {
+  "ru": "赤子のときは当たりまえの子に生まれたがねえ。",
+  "zh": "小婴孩儿那阵子，生下来分明是个寻寻常常的娃娃呀。",
+  "parent_id": "p1335",
+  "cue_id": "d7e39898cb72536da1073b257f95eb27",
+  "source_row": 1335,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    31,
+    53
+   ],
+   "zh": [
+    26,
+    50
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.818
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1335
+  },
+  "start": 458.74,
+  "end": 464.11,
+  "sentence": 71,
+  "idx": 71
+ },
+ {
+  "ru": "何でこういう姿になったかねえ。",
+  "zh": "怎么就成了这副模样儿呢？",
+  "parent_id": "p1335",
+  "cue_id": "535413504be35158ae9f3b31ddee0c72",
+  "source_row": 1335,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    53,
+    68
+   ],
+   "zh": [
+    50,
+    62
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.941
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1335
+  },
+  "start": 464.11,
+  "end": 468.6,
+  "sentence": 72,
+  "idx": 72
+ },
+ {
+  "ru": "手の指も足の指もいっぽんも欠けることなしに生まれたものを、なして、この手がだんだん干こけて、曲がるかねえ。",
+  "zh": "手指头、脚指头，一根也没少带到世上来，怎么这双手一天天干瘪了，弯起来了呢？",
+  "parent_id": "p1335",
+  "cue_id": "2248401470c5587698b0973cdf34ac47",
+  "source_row": 1335,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    68,
+    121
+   ],
+   "zh": [
+    62,
+    99
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.925
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1335
+  },
+  "start": 468.6,
+  "end": 478.4,
+  "sentence": 73,
+  "idx": 73
+ },
+ {
+  "ru": "悪かことをしたもんのように、曲がるかねえ。",
+  "zh": "怎么跟干了坏事的人似的，弯起来了呢？",
+  "parent_id": "p1335",
+  "cue_id": "64497a29e9af5967a6a3afb371aa10cd",
+  "source_row": 1335,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    121,
+    142
+   ],
+   "zh": [
+    99,
+    117
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.9
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1335
+  },
+  "start": 478.4,
+  "end": 484.43,
+  "sentence": 74,
+  "idx": 74
+ },
+ {
+  "ru": "　親の目には、なして、顔だけは干こけも曲がりも壊えもせずに、かえってうつくしゅうなってゆくごと、見ゆるとじゃろ、これはどういう神さんのこころじゃろ。",
+  "zh": "怎么在爹娘眼里，独独这张脸也不干瘪，也不歪斜，也不破损，倒像是一天比一天俊起来了呢？神仙这到底是什么心意呀？",
+  "parent_id": "p1336",
+  "cue_id": "6c961679252456f785570184f5041144",
+  "source_row": 1336,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    74
+   ],
+   "zh": [
+    0,
+    54
+   ]
+  },
+  "ruby": [
+   {
+    "start": 23,
+    "end": 24,
+    "form": "壊",
+    "reading": "く",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1336
+  },
+  "start": 484.43,
+  "end": 501.24,
+  "sentence": 75,
+  "idx": 75
+ },
+ {
+  "ru": "人よりもおろよかかあちゃんから生まれてきたくせに、このような眸ば、神さんからもろうてきて。",
+  "zh": "明明是从个比旁人还不济的娘肚子里生出来的，偏从神仙那里讨来这么一双眼睛。",
+  "parent_id": "p1336",
+  "cue_id": "d47a33c7dec655b98b16c0dee999c628",
+  "source_row": 1336,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    74,
+    119
+   ],
+   "zh": [
+    54,
+    90
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.8
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1336
+  },
+  "start": 501.24,
+  "end": 512.23,
+  "sentence": 76,
+  "idx": 76
+ },
+ {
+  "ru": "　なして目をあけたまんまで眠っとるかい。",
+  "zh": "怎么睁着眼睛睡觉呢？",
+  "parent_id": "p1337",
+  "cue_id": "bc30a6100ef55373a633de882a9f6442",
+  "source_row": 1337,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    20
+   ],
+   "zh": [
+    0,
+    10
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.895
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1337
+  },
+  "start": 512.23,
+  "end": 515.99,
+  "sentence": 77,
+  "idx": 77
+ },
+ {
+  "ru": "ゆり、ほら、蝿の来たよ、蝿の来てとまったよ、眸に。",
+  "zh": "由里，瞧，苍蝇来了哟，苍蝇飞来落下了哟，落在你眼珠儿上了。",
+  "parent_id": "p1337",
+  "cue_id": "95426357dc1e5b4580add6f6b274e7fa",
+  "source_row": 1337,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    20,
+    45
+   ],
+   "zh": [
+    10,
+    39
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.609
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1337
+  },
+  "start": 515.99,
+  "end": 526.54,
+  "sentence": 78,
+  "idx": 78
+ },
+ {
+  "ru": "　まばたきもしきらんかねえ、蝿の来てとまっても、ゆり。",
+  "zh": "眼皮儿都眨不动了吗，苍蝇飞来落下了也眨不动吗，由里？",
+  "parent_id": "p1338",
+  "cue_id": "d6eb4b5d06bd5b99a416df4b0134f6af",
+  "source_row": 1338,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    27
+   ],
+   "zh": [
+    0,
+    26
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1338
+  },
+  "start": 526.54,
+  "end": 534.91,
+  "sentence": 79,
+  "idx": 79
+ },
+ {
+  "ru": "　ゆりよ、おまや赤子のときはほこほことした赤子で、昔の人のいわすごと、這うたと思えば立ち、立ったと思えば歩み、歩うだと思うたらもう磯に下りて遊びよったが、三つ子の頃から海に漬かり、海に漬ければ喜うで、四つや五つのおなごの子が、ちゃんと浮くみちをおぼえて、髪の切り下げたのをひらひらさせて波にひろげて。",
+  "zh": "由里呀，你做奶娃娃的时候，是个热乎乎、软绵绵的奶娃娃，就像老辈人说的，才觉着会爬了，就站起来了，才觉着会站了，就迈步了，才觉着会走了，已经跑下海滩玩去了。打三岁起就泡在海水里，一放进海里就欢喜。四五岁的小丫头，竟学会了好好儿浮在水上的法子，齐齐剪短的头发轻轻飘着，在浪头上散开。",
+  "parent_id": "p1339",
+  "cue_id": "95f1ad6ed35652ab8efa09201dc425f0",
+  "source_row": 1339,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    150
+   ],
+   "zh": [
+    0,
+    139
+   ]
+  },
+  "ruby": [
+   {
+    "start": 86,
+    "end": 87,
+    "form": "漬",
+    "reading": "つ",
+    "source": "epub"
+   },
+   {
+    "start": 92,
+    "end": 93,
+    "form": "漬",
+    "reading": "つ",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.803
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1339
+  },
+  "start": 534.91,
+  "end": 566.58,
+  "sentence": 80,
+  "idx": 80
+ },
+ {
+  "ru": "手足を動かせばそのまま泳げて。",
+  "zh": "手脚一动，就那么游起来了。",
+  "parent_id": "p1339",
+  "cue_id": "3166e665be4457abb1083d313f0e88d9",
+  "source_row": 1339,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    150,
+    165
+   ],
+   "zh": [
+    139,
+    152
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1339
+  },
+  "start": 566.58,
+  "end": 570.3,
+  "sentence": 81,
+  "idx": 81
+ },
+ {
+  "ru": "まあだ舌もころばぬ先から網曳くときの調子をおぼえて、舟にのせればかあちゃんが網曳くときは、いっしょに体をゆり動かして、加勢しよったばいねえ。",
+  "zh": "舌头还转不利索，就学会了拉网的调子，抱你上了船，娘一拉网，你也跟着一块儿摇晃身子，给娘帮忙来着呀。",
+  "parent_id": "p1339",
+  "cue_id": "d287368cf65b5e188a999519a21fbe87",
+  "source_row": 1339,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    165,
+    235
+   ],
+   "zh": [
+    152,
+    201
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.883
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1339
+  },
+  "start": 570.3,
+  "end": 584.84,
+  "sentence": 82,
+  "idx": 82
+ },
+ {
+  "ru": "　ままんご遊びをしだしたら、もう潮の満ち干を心得て、潮のあいまに手籠さげて、ままんご遊びに、ビナじゃの貝じゃの採ってきて、汁の実のひと菜ぐらいは採ってきてくれよったよね。",
+  "zh": "等玩起过家家来，潮涨潮落你已经摸透了，趁着潮水的空儿，提个小手篮，说是玩过家家，捡来海螺呀贝壳呀，捡回来的还够给娘做个汤菜哩。",
+  "parent_id": "p1340",
+  "cue_id": "5a8e14802a0f5c8f8dd94e63a4bcd488",
+  "source_row": 1340,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    85
+   ],
+   "zh": [
+    0,
+    63
+   ]
+  },
+  "ruby": [
+   {
+    "start": 32,
+    "end": 34,
+    "form": "手籠",
+    "reading": "てご",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.818
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1340
+  },
+  "start": 584.84,
+  "end": 602.76,
+  "sentence": 83,
+  "idx": 83
+ },
+ {
+  "ru": "　片っぽの手には貝の手籠、片っぽの手には椿の花の輪ば下げて。",
+  "zh": "一只手提着装贝壳的小篮，另一只手上吊着山茶花编的花环。",
+  "parent_id": "p1341",
+  "cue_id": "a9b29dfef2345d368480ce54156d0dd2",
+  "source_row": 1341,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    30
+   ],
+   "zh": [
+    0,
+    27
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.912
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1341
+  },
+  "start": 602.76,
+  "end": 613.07,
+  "sentence": 84,
+  "idx": 84
+ },
+ {
+  "ru": "ゆりちゃんもう花も摘まんとかい、唄もうたわんとかい。",
+  "zh": "小由里，再也不摘花了吗？歌儿也不唱了吗？",
+  "parent_id": "p1341",
+  "cue_id": "a0339e3af0525b4bb49edebcdb426594",
+  "source_row": 1341,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    30,
+    56
+   ],
+   "zh": [
+    27,
+    47
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.923
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1341
+  },
+  "start": 613.07,
+  "end": 622.68,
+  "sentence": 85,
+  "idx": 85
+ },
+ {
+  "ru": "　一年生にあがるちゅうて喜んで、まあだ帳面いっちょ、本いっちょ、入っとらん空のランドセルば背負うて石垣道ばぴょんぴょん飛んでおりて、そこら近辺みせびらかしてまわりよったが──。",
+  "zh": "说是要上一年级了，欢喜得呀，背起个连个本子、一本书都没装的空书包，一蹦一跳地跑下石堤路，挨着四邻八舍显摆去了——。",
+  "parent_id": "p1342",
+  "cue_id": "c07ffe8cd02e5f8f86b19eb806215216",
+  "source_row": 1342,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    88
+   ],
+   "zh": [
+    0,
+    57
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.781
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1342
+  },
+  "start": 622.68,
+  "end": 638.8,
+  "sentence": 86,
+  "idx": 86
+ },
+ {
+  "ru": "ガッコにも上がらんうちに、おっとろしか病気にとかまってしもうた。",
+  "zh": "还没进得学校的门，就给吓死人的病捉住了。",
+  "parent_id": "p1342",
+  "cue_id": "eff894c53ecd5d2aa6148c4603d50872",
+  "source_row": 1342,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    88,
+    120
+   ],
+   "zh": [
+    57,
+    77
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.781
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1342
+  },
+  "start": 638.8,
+  "end": 646.95,
+  "sentence": 87,
+  "idx": 87
+ },
+ {
+  "ru": "こげん姿になってしもうて、とかげの子のごたるが。",
+  "zh": "成了这么副模样，像只小蜥蜴。",
+  "parent_id": "p1342",
+  "cue_id": "da4f228bdd1352d197f0715c0bf87701",
+  "source_row": 1342,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    120,
+    144
+   ],
+   "zh": [
+    77,
+    91
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.75
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1342
+  },
+  "start": 646.95,
+  "end": 652.16,
+  "sentence": 88,
+  "idx": 88
+ },
+ {
+  "ru": "干からびてしもうてなさけなかよ。",
+  "zh": "都干枯了，瞧着好凄惨哪。",
+  "parent_id": "p1342",
+  "cue_id": "f76854e865ae50f98e47b034d52ab15f",
+  "source_row": 1342,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    144,
+    160
+   ],
+   "zh": [
+    91,
+    103
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.688
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1342
+  },
+  "start": 652.16,
+  "end": 659.27,
+  "sentence": 89,
+  "idx": 89
+ },
+ {
+  "ru": "ゆりはいったいだれから生まれてきた子かい。",
+  "zh": "由里到底是谁生下来的孩子呀？",
+  "parent_id": "p1342",
+  "cue_id": "31328e2ac7645411be36b40d7029b2a8",
+  "source_row": 1342,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    160,
+    181
+   ],
+   "zh": [
+    103,
+    117
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.9
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1342
+  },
+  "start": 659.27,
+  "end": 663.57,
+  "sentence": 90,
+  "idx": 90
+ },
+ {
+  "ru": "ゆりがそげんした姿しとれば、母ちゃんが前世で悪人じゃったごたるよ。",
+  "zh": "由里你这副模样，倒像是娘前世是个恶人哟。",
+  "parent_id": "p1342",
+  "cue_id": "befd0cb54d785781ae8b2df0a2d3e9c9",
+  "source_row": 1342,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    181,
+    214
+   ],
+   "zh": [
+    117,
+    137
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.73
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1342
+  },
+  "start": 663.57,
+  "end": 672.32,
+  "sentence": 91,
+  "idx": 91
+ },
+ {
+  "ru": "　悪人じゃったかもしれん母ちゃんは。",
+  "zh": "兴许娘真是个恶人。",
+  "parent_id": "p1343",
+  "cue_id": "1774c3791a3f5632bd91d66e5aadc53b",
+  "source_row": 1343,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    18
+   ],
+   "zh": [
+    0,
+    9
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.947
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1343
+  },
+  "start": 672.32,
+  "end": 675.84,
+  "sentence": 92,
+  "idx": 92
+ },
+ {
+  "ru": "おなごはどこに業を負うとるかもわからんちゅうけん、母ちゃんが業ば、おまえが負うて生まれてきたかもしれん。",
+  "zh": "都说女人呀，不知道哪儿就背上了孽债，兴许你是背着娘的孽债生到这世上来的。",
+  "parent_id": "p1343",
+  "cue_id": "6c51a3eddb5b5f858723e3ad7ea23fdf",
+  "source_row": 1343,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    18,
+    70
+   ],
+   "zh": [
+    9,
+    45
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.778
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1343
+  },
+  "start": 675.84,
+  "end": 688.45,
+  "sentence": 93,
+  "idx": 93
+ },
+ {
+  "ru": "　ゆり、あんまりものいわんとめめずになるぞこんどはめめずに。",
+  "zh": "由里，你再这么老不说话，下回要变蚯蚓喽，变蚯蚓。",
+  "parent_id": "p1344",
+  "cue_id": "6bc24c14a5e45c2ea6df6e84276cdd71",
+  "source_row": 1344,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    30
+   ],
+   "zh": [
+    0,
+    24
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1344
+  },
+  "start": 688.45,
+  "end": 700.34,
+  "sentence": 94,
+  "idx": 94
+ },
+ {
+  "ru": "　とうちゃん、うちは磯の岩の上にかがんで、鳥の子のゆりば責めよる夢みるばい。",
+  "zh": "孩子他爹，我梦见自个儿蹲在海边的岩石上，数落变成雏鸟的由里哟。",
+  "parent_id": "p1345",
+  "cue_id": "168dec666bbd57939120b2a9eeeaa377",
+  "source_row": 1345,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    38
+   ],
+   "zh": [
+    0,
+    31
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.769
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1345
+  },
+  "start": 700.34,
+  "end": 709.81,
+  "sentence": 95,
+  "idx": 95
+ },
+ {
+  "ru": "あの子ば責めてはならんとに。",
+  "zh": "明明不该数落那孩子的呀。",
+  "parent_id": "p1345",
+  "cue_id": "337f8ed3a2a35462875ea404f5a9596b",
+  "source_row": 1345,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    38,
+    52
+   ],
+   "zh": [
+    31,
+    43
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.923
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1345
+  },
+  "start": 709.81,
+  "end": 714.16,
+  "sentence": 96,
+  "idx": 96
+ },
+ {
+  "ru": "　あんたとうちゃん、ゆりが魂はもう、ゆりが体から放れとると思うかな」",
+  "zh": "你说，孩子他爹，你觉得由里的魂，已经离了由里的身子了吗？”",
+  "parent_id": "p1346",
+  "cue_id": "0fdd9a39c8565a43954095b75079dcb3",
+  "source_row": 1346,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    34
+   ],
+   "zh": [
+    0,
+    29
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.865
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1346
+  },
+  "start": 714.16,
+  "end": 723.53,
+  "sentence": 97,
+  "idx": 97
+ },
+ {
+  "ru": "「神さんにきくごたるようなことばきくな」",
+  "zh": "“该问神仙的话，别来问我。”",
+  "parent_id": "p1347",
+  "cue_id": "608acfd5d06b5583a05419f0184a87ec",
+  "source_row": 1347,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    20
+   ],
+   "zh": [
+    0,
+    14
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.789
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1347
+  },
+  "start": 723.53,
+  "end": 727.65,
+  "sentence": 98,
+  "idx": 98
+ },
+ {
+  "ru": "「神さんじゃなか、親のあんたはどげんおもうや。",
+  "zh": "“我问的是你这做爹的怎么想。",
+  "parent_id": "p1348",
+  "cue_id": "45e765373a245ac69dbca32a0d2aabaf",
+  "source_row": 1348,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    23
+   ],
+   "zh": [
+    0,
+    14
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.727
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1348
+  },
+  "start": 727.65,
+  "end": 732.59,
+  "sentence": 99,
+  "idx": 99
+ },
+ {
+  "ru": "生きとるうちに魂ののうなって、木か草のごつなるちゅうとは、どういうことか、とうちゃんあんたにゃわかるかな」",
+  "zh": "人还活着，魂却没了，变得像棵树呀一棵草，这到底是怎么回事，孩子他爹，你懂吗？”",
+  "parent_id": "p1348",
+  "cue_id": "758cf161591a5bc087c8ee130227224c",
+  "source_row": 1348,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    23,
+    76
+   ],
+   "zh": [
+    14,
+    53
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.849
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1348
+  },
+  "start": 732.59,
+  "end": 743.47,
+  "sentence": 100,
+  "idx": 100
+ },
+ {
+  "ru": "「木にも草にも、魂はあるとうちは思うとに。",
+  "zh": "“可我想着，树也是有魂的，草也是有魂的呀。",
+  "parent_id": "p1350",
+  "cue_id": "bb55ff677a555360856eda1851b66d71",
+  "source_row": 1350,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    21
+   ],
+   "zh": [
+    0,
+    21
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1350
+  },
+  "start": 743.47,
+  "end": 749.24,
+  "sentence": 101,
+  "idx": 101
+ },
+ {
+  "ru": "魚にもめめずにも魂はあると思うとに。",
+  "zh": "鱼和蚯蚓，我也觉得都是有魂的呀。",
+  "parent_id": "p1350",
+  "cue_id": "c93b4c716a1559e890e816db1b9f43ef",
+  "source_row": 1350,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    21,
+    39
+   ],
+   "zh": [
+    21,
+    37
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1350
+  },
+  "start": 749.24,
+  "end": 753.38,
+  "sentence": 102,
+  "idx": 102
+ },
+ {
+  "ru": "うちげのゆりにはそれがなかとはどういうことな」",
+  "zh": "偏偏咱们家由里没有，这算怎么回事呀？”",
+  "parent_id": "p1350",
+  "cue_id": "8f7945bcf47e50439777169b588d2316",
+  "source_row": 1350,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    39,
+    62
+   ],
+   "zh": [
+    37,
+    56
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.909
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1350
+  },
+  "start": 753.38,
+  "end": 757.53,
+  "sentence": 103,
+  "idx": 103
+ },
+ {
+  "ru": "「さあなあ、世界ではじめての病気ちゅうけん」",
+  "zh": "“这个嘛……都说是世上头一回有的病。”",
+  "parent_id": "p1351",
+  "cue_id": "d865fa58e3aa52d7bfb803738d345992",
+  "source_row": 1351,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    22
+   ],
+   "zh": [
+    0,
+    19
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.955
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1351
+  },
+  "start": 757.53,
+  "end": 761.363,
+  "sentence": 104,
+  "idx": 104
+ },
+ {
+  "ru": "「病気とはちがうばい。",
+  "zh": "“这跟生病两样啊。",
+  "parent_id": "p1352",
+  "cue_id": "b97a38696a0850e7b7ca08a49a8d495d",
+  "source_row": 1352,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    11
+   ],
+   "zh": [
+    0,
+    9
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1352
+  },
+  "start": 761.363,
+  "end": 763.35,
+  "sentence": 105,
+  "idx": 105
+ },
+ {
+  "ru": "五つや六つの可愛い盛りに、知らぬあいだに魂をおっ奪られて。",
+  "zh": "才五六岁，正招人疼的时候，不知不觉就叫人把魂给夺了去。",
+  "parent_id": "p1352",
+  "cue_id": "ebfc1b19dd7d57d1a0a884792ca0b412",
+  "source_row": 1352,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    11,
+    40
+   ],
+   "zh": [
+    9,
+    36
+   ]
+  },
+  "ruby": [
+   {
+    "start": 24,
+    "end": 25,
+    "form": "奪",
+    "reading": "と",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.688
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1352
+  },
+  "start": 763.35,
+  "end": 768.81,
+  "sentence": 106,
+  "idx": 106
+ },
+ {
+  "ru": "あんたなあ、尻の巣をがわっぱにとらるる話はきくばってん、大事な魂ば元からおっ奪られた話はきいたこともなかよ」",
+  "zh": "孩子他爹呀，我听过河童掏人屁眼儿的事儿，可好端端的一条魂，叫人连根儿夺了去，这我可听都没听过呀。”",
+  "parent_id": "p1352",
+  "cue_id": "6525584780cc5df798b277697375fe44",
+  "source_row": 1352,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    40,
+    94
+   ],
+   "zh": [
+    36,
+    85
+   ]
+  },
+  "ruby": [
+   {
+    "start": 33,
+    "end": 34,
+    "form": "元",
+    "reading": "がん",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.758
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1352
+  },
+  "start": 768.81,
+  "end": 780.04,
+  "sentence": 107,
+  "idx": 107
+ },
+ {
+  "ru": "「あんまり考ゆるな、さと」",
+  "zh": "“阿里，别想那么多了。”",
+  "parent_id": "p1353",
+  "cue_id": "3a9cb9ead92255a0a6144710b783f439",
+  "source_row": 1353,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    13
+   ],
+   "zh": [
+    0,
+    12
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.727
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1353
+  },
+  "start": 780.04,
+  "end": 783.67,
+  "sentence": 108,
+  "idx": 108
+ },
+ {
+  "ru": "「魂もなか人形じゃと、新聞にも書いてあったげなが……、大学の先生方もそげんいうて、あきらめたほうがよかといいなはる。",
+  "zh": "“说是个没魂儿的娃娃，听说报上也这么写了……大学里那些先生也这么说，劝我还是死了这条心的好。",
+  "parent_id": "p1354",
+  "cue_id": "cca6d542975854d596ed9d3fc7b0a6e1",
+  "source_row": 1354,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    58
+   ],
+   "zh": [
+    0,
+    46
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.938
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1354
+  },
+  "start": 783.67,
+  "end": 794.75,
+  "sentence": 109,
+  "idx": 109
+ },
+ {
+  "ru": "親ちゅうもんはなあ、あきらめられんよなあ。",
+  "zh": "做爹娘的，哪儿死得了这条心呀。",
+  "parent_id": "p1354",
+  "cue_id": "159e7a57596b58399c1c33235b46bfd9",
+  "source_row": 1354,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    58,
+    79
+   ],
+   "zh": [
+    46,
+    61
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.8
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1354
+  },
+  "start": 794.75,
+  "end": 800.12,
+  "sentence": 110,
+  "idx": 110
+ },
+ {
+  "ru": "大学の先生方もわが子ばそうされれば諦めつかすじゃろうか。",
+  "zh": "要是自家的孩子叫人弄成这样，大学里的先生们就死得了心吗？",
+  "parent_id": "p1354",
+  "cue_id": "2da45a5a22655a29a7426d2aadd26a8a",
+  "source_row": 1354,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    79,
+    107
+   ],
+   "zh": [
+    61,
+    89
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.882
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1354
+  },
+  "start": 800.12,
+  "end": 805.64,
+  "sentence": 111,
+  "idx": 111
+ },
+ {
+  "ru": "まして会社のえらか衆の子どんがそげんなれば、その子の親は。",
+  "zh": "更别说公司里那些大人物了，他们的孩子要成了这样，做爹娘的又会怎么样呢？",
+  "parent_id": "p1354",
+  "cue_id": "cf37b2280f7356fc8e29593b4e34b2e8",
+  "source_row": 1354,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    107,
+    136
+   ],
+   "zh": [
+    89,
+    124
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.844
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1354
+  },
+  "start": 805.64,
+  "end": 811.54,
+  "sentence": 112,
+  "idx": 112
+ },
+ {
+  "ru": "おかゆを流し込んでやればひっかかりながらも咽喉はすべりこむ。",
+  "zh": "给她灌点儿粥，噎是噎，好歹也顺着喉咙下去了。",
+  "parent_id": "p1354",
+  "cue_id": "35e29c63a7925f0aac928bd6fea20e96",
+  "source_row": 1354,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    136,
+    166
+   ],
+   "zh": [
+    124,
+    146
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.781
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1354
+  },
+  "start": 811.54,
+  "end": 817.18,
+  "sentence": 113,
+  "idx": 113
+ },
+ {
+  "ru": "ちゃんとゆりは食べ物は腹におさめよる。",
+  "zh": "东西吃下去，由里那肚子好好地受着呢。",
+  "parent_id": "p1354",
+  "cue_id": "65817e95016e5cd399db2e46de722b26",
+  "source_row": 1354,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    166,
+    185
+   ],
+   "zh": [
+    146,
+    164
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.85
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1354
+  },
+  "start": 817.18,
+  "end": 822.06,
+  "sentence": 114,
+  "idx": 114
+ },
+ {
+  "ru": "便もおシッコも人間のものを出しよるもね。",
+  "zh": "拉的屎，撒的尿，也都是人的呀。",
+  "parent_id": "p1354",
+  "cue_id": "415bdbf162fe5e04b6c82cbb356d443b",
+  "source_row": 1354,
+  "source_part": 7,
+  "source_range": {
+   "ja": [
+    185,
+    205
+   ],
+   "zh": [
+    164,
+    179
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1354
+  },
+  "start": 822.06,
+  "end": 826.5,
+  "sentence": 115,
+  "idx": 115
+ },
+ {
+  "ru": "手足こそ鳥の子のようにやせ干こけるが、顔はだんだん娘らしゅうなってゆきよるよ。",
+  "zh": "就说手脚吧，瘦得跟只雏鸟似的，可那张脸，却是一天比一天有大姑娘的样儿了。",
+  "parent_id": "p1354",
+  "cue_id": "4db3c98502275993bbfb8aec6dc7ed87",
+  "source_row": 1354,
+  "source_part": 8,
+  "source_range": {
+   "ja": [
+    205,
+    244
+   ],
+   "zh": [
+    179,
+    215
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.86
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1354
+  },
+  "start": 826.5,
+  "end": 834.46,
+  "sentence": 116,
+  "idx": 116
+ },
+ {
+  "ru": "あんたにはそういうふうには見えんかな」",
+  "zh": "她爹，你瞧着不像吗？”",
+  "parent_id": "p1354",
+  "cue_id": "40771dc86a6358bcbc4aeb019610036f",
+  "source_row": 1354,
+  "source_part": 9,
+  "source_range": {
+   "ja": [
+    244,
+    263
+   ],
+   "zh": [
+    215,
+    226
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.722
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1354
+  },
+  "start": 834.46,
+  "end": 838.02,
+  "sentence": 117,
+  "idx": 117
+ },
+ {
+  "ru": "「そうじゃなあ」",
+  "zh": "“是啊。”",
+  "parent_id": "p1355",
+  "cue_id": "6b4f73d308635e2c8a4379b272968ced",
+  "source_row": 1355,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    8
+   ],
+   "zh": [
+    0,
+    5
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1355
+  },
+  "start": 838.02,
+  "end": 841.03,
+  "sentence": 118,
+  "idx": 118
+ },
+ {
+  "ru": "「ゆりはもうぬけがらじゃと、魂はもう残っとらん人間じゃと、新聞記者さんの書いとらすげな。",
+  "zh": "“听说报馆的记者先生写道，由里已是一具空壳，是个身上一丝魂也不剩的人了。",
+  "parent_id": "p1356",
+  "cue_id": "d720d18f16075c1b9d152727e6158751",
+  "source_row": 1356,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    44
+   ],
+   "zh": [
+    0,
+    36
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.816
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1356
+  },
+  "start": 841.03,
+  "end": 849.68,
+  "sentence": 119,
+  "idx": 119
+ },
+ {
+  "ru": "大学の先生の診立てじゃろかいなあ。",
+  "zh": "是大学里的先生给瞧出来的吗？",
+  "parent_id": "p1356",
+  "cue_id": "87240ff5df4a5ecd90730a2f576e5228",
+  "source_row": 1356,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    44,
+    61
+   ],
+   "zh": [
+    36,
+    50
+   ]
+  },
+  "ruby": [
+   {
+    "start": 6,
+    "end": 8,
+    "form": "診立",
+    "reading": "みた",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.81
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1356
+  },
+  "start": 849.68,
+  "end": 855.01,
+  "sentence": 120,
+  "idx": 120
+ },
+ {
+  "ru": "　そんならとうちゃん、ゆりが吐きよる息は何の息じゃろか──。",
+  "zh": "“那么，她爹，由里呼出的气息，又是什么气息呢——",
+  "parent_id": "p1357",
+  "cue_id": "5bafaae51455536bb62e57fadfb8b2ae",
+  "source_row": 1357,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    30
+   ],
+   "zh": [
+    0,
+    24
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.893
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1357
+  },
+  "start": 855.01,
+  "end": 863.07,
+  "sentence": 121,
+  "idx": 121
+ },
+ {
+  "ru": "草の吐きよる息じゃろか。",
+  "zh": "是草呼出的气息吗？",
+  "parent_id": "p1357",
+  "cue_id": "b900a355eae055e1b5f0886f35e23916",
+  "source_row": 1357,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    30,
+    42
+   ],
+   "zh": [
+    24,
+    33
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1357
+  },
+  "start": 863.07,
+  "end": 867.54,
+  "sentence": 122,
+  "idx": 122
+ },
+ {
+  "ru": "　うちは不思議で、ようくゆりば嗅いでみる。",
+  "zh": "“我总觉得不可思议，便凑近去闻由里。",
+  "parent_id": "p1358",
+  "cue_id": "36e2d27bec68533dad8e2c9443f80681",
+  "source_row": 1358,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    21
+   ],
+   "zh": [
+    0,
+    18
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.75
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1358
+  },
+  "start": 867.54,
+  "end": 872.3,
+  "sentence": 123,
+  "idx": 123
+ },
+ {
+  "ru": "やっぱりゆりの匂いのするもね。",
+  "zh": "果然还是有由里的味道啊。",
+  "parent_id": "p1358",
+  "cue_id": "84080f73a4c8521dbf47e6bc3ac8f6e9",
+  "source_row": 1358,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    21,
+    36
+   ],
+   "zh": [
+    18,
+    30
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1358
+  },
+  "start": 872.3,
+  "end": 876.68,
+  "sentence": 124,
+  "idx": 124
+ },
+ {
+  "ru": "ゆりの汗じゃの、息の匂いのするもね。",
+  "zh": "有由里的汗味和呼吸的气味。",
+  "parent_id": "p1358",
+  "cue_id": "d6f2131762db5a238ef49a1bdabe8fdb",
+  "source_row": 1358,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    36,
+    54
+   ],
+   "zh": [
+    30,
+    43
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1358
+  },
+  "start": 876.68,
+  "end": 881.62,
+  "sentence": 125,
+  "idx": 125
+ },
+ {
+  "ru": "体ばきれいに拭いてやったときには、赤子のときとはまた違う、肌のふくいくしたよか匂いのするもね。",
+  "zh": "给她把身子擦洗干净了，皮肤上有股子浓浓的好闻的香气，跟吃奶那时候的又两样。",
+  "parent_id": "p1358",
+  "cue_id": "60addaa9e675598fb08d0be1baba4eb1",
+  "source_row": 1358,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    54,
+    101
+   ],
+   "zh": [
+    43,
+    80
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.922
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1358
+  },
+  "start": 881.62,
+  "end": 891.44,
+  "sentence": 126,
+  "idx": 126
+ },
+ {
+  "ru": "娘のこの匂いじゃとうちは思うがな。",
+  "zh": "我想，这是姑娘家的香气呀。",
+  "parent_id": "p1358",
+  "cue_id": "7a841435e42450a28dad89d6e35019e7",
+  "source_row": 1358,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    101,
+    118
+   ],
+   "zh": [
+    80,
+    93
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1358
+  },
+  "start": 891.44,
+  "end": 896.15,
+  "sentence": 127,
+  "idx": 127
+ },
+ {
+  "ru": "思うて悪かろか……。",
+  "zh": "我这么想，不成吗……",
+  "parent_id": "p1358",
+  "cue_id": "28b712089faf5edb8a22308a1905ce2a",
+  "source_row": 1358,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    118,
+    128
+   ],
+   "zh": [
+    93,
+    103
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.889
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1358
+  },
+  "start": 896.15,
+  "end": 901.21,
+  "sentence": 128,
+  "idx": 128
+ },
+ {
+  "ru": "　ゆりが魂の無かはずはなか。",
+  "zh": "“由里不可能没有灵魂啊。",
+  "parent_id": "p1359",
+  "cue_id": "20a10b8f37e757c0b70b60a04a4b2154",
+  "source_row": 1359,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    14
+   ],
+   "zh": [
+    0,
+    12
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.6
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1359
+  },
+  "start": 901.21,
+  "end": 904.45,
+  "sentence": 129,
+  "idx": 129
+ },
+ {
+  "ru": "そげんした話はきいたこともなか。",
+  "zh": "这样的事我听都没听过。",
+  "parent_id": "p1359",
+  "cue_id": "e11937bedaf55a5fa83c9483cd2e1fc0",
+  "source_row": 1359,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    14,
+    30
+   ],
+   "zh": [
+    12,
+    23
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.882
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1359
+  },
+  "start": 904.45,
+  "end": 909.16,
+  "sentence": 130,
+  "idx": 130
+ },
+ {
+  "ru": "木や草と同じになって生きとるならば、その木や草にあるほどの魂ならば、ゆりにも宿っておりそうなもんじゃ、なあとうちゃん」",
+  "zh": "要说她活着跟草木一个样，那么，草木有多少灵魂，也应该有那么多灵魂宿在由里身上才对呀。你说呢，她爹？”",
+  "parent_id": "p1359",
+  "cue_id": "acbd391920595fdcba99f989ebbe7b6d",
+  "source_row": 1359,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    30,
+    89
+   ],
+   "zh": [
+    23,
+    73
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.968
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1359
+  },
+  "start": 909.16,
+  "end": 920.15,
+  "sentence": 131,
+  "idx": 131
+ },
+ {
+  "ru": "「いうな、さと」",
+  "zh": "“别说了，阿里。”",
+  "parent_id": "p1360",
+  "cue_id": "d0667002a0ba5cbf819abf74770e5bed",
+  "source_row": 1360,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    8
+   ],
+   "zh": [
+    0,
+    9
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1360
+  },
+  "start": 920.15,
+  "end": 923.25,
+  "sentence": 132,
+  "idx": 132
+ },
+ {
+  "ru": "「いうみゃいうみゃ。",
+  "zh": "“不说了，不说了。",
+  "parent_id": "p1361",
+  "cue_id": "cc3bce891c4359d28ce49796b09f0394",
+  "source_row": 1361,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    10
+   ],
+   "zh": [
+    0,
+    9
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1361
+  },
+  "start": 923.25,
+  "end": 931.43,
+  "sentence": 133,
+  "idx": 133
+ },
+ {
+  "ru": "──魂のなかごつなった子なれば、ゆりはなんしに、この世に生まれてきた子じゃいよ」",
+  "zh": "——要是落得做个没魂儿的孩子，由里她，究竟是上这世间干什么来了呀？”",
+  "parent_id": "p1361",
+  "cue_id": "fcaf8ad525865b478c8bd41580bbd5d8",
+  "source_row": 1361,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    10,
+    50
+   ],
+   "zh": [
+    9,
+    43
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.974
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1361
+  },
+  "start": 931.43,
+  "end": 940.7,
+  "sentence": 134,
+  "idx": 134
+ },
+ {
+  "ru": "「あんた、しゅんじゅん（しみじみ）と考えてみてはいよ。",
+  "zh": "“孩子他爹，求你沉下心来，细细地想一想。",
+  "parent_id": "p1363",
+  "cue_id": "33432f10a29c5a229220752c7171f597",
+  "source_row": 1363,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    27
+   ],
+   "zh": [
+    0,
+    20
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.792
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1363
+  },
+  "start": 940.7,
+  "end": 945.88,
+  "sentence": 135,
+  "idx": 135
+ },
+ {
+  "ru": "草よりも木よりもゆりが魂はきつかばい。",
+  "zh": "由里那条魂，可比草木受的苦深哪。",
+  "parent_id": "p1363",
+  "cue_id": "ca19209006fa5b93b3100932138a8983",
+  "source_row": 1363,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    27,
+    46
+   ],
+   "zh": [
+    20,
+    36
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.955
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1363
+  },
+  "start": 945.88,
+  "end": 951.18,
+  "sentence": 136,
+  "idx": 136
+ },
+ {
+  "ru": "草や木とおなじ性になったものならば、なして、ゆりはあげんしたふうな声で泣くとじゃろ。",
+  "zh": "要说她跟草木是一个性子了，那由里为什么会拿那么个声气儿哭呢？",
+  "parent_id": "p1363",
+  "cue_id": "80f29c86e58d5ffa9672f00503799958",
+  "source_row": 1363,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    46,
+    88
+   ],
+   "zh": [
+    36,
+    66
+   ]
+  },
+  "ruby": [
+   {
+    "start": 7,
+    "end": 8,
+    "form": "性",
+    "reading": "しよう",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.881
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1363
+  },
+  "start": 951.18,
+  "end": 960.18,
+  "sentence": 137,
+  "idx": 137
+ },
+ {
+  "ru": "　どのように生まれたての赤子でも、この世に生まれたという顔をして生まれ出る。",
+  "zh": "“哪怕是个才出娘胎的娃娃，生下来也是带着一张‘我出世了’的脸的。",
+  "parent_id": "p1364",
+  "cue_id": "6bacd999c2035c799edf5a5f5b4b9d9e",
+  "source_row": 1364,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    38
+   ],
+   "zh": [
+    0,
+    32
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.919
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1364
+  },
+  "start": 960.18,
+  "end": 966.56,
+  "sentence": 138,
+  "idx": 138
+ },
+ {
+  "ru": "あくびのなんのして。",
+  "zh": "又是打哈欠，又是怎么的。",
+  "parent_id": "p1364",
+  "cue_id": "4d2f6c73fcdd508c939567cc35d23e4a",
+  "source_row": 1364,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    38,
+    48
+   ],
+   "zh": [
+    32,
+    44
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1364
+  },
+  "start": 966.56,
+  "end": 968.59,
+  "sentence": 139,
+  "idx": 139
+ },
+ {
+  "ru": "この世に生まれればもう、眠っとる間もひょいと悲しかったり、おかしさに笑うてみたりするもんじゃ、赤子は。",
+  "zh": "一到了这世上，连睡着了也会冷不防地伤起心来，或是觉着什么好玩儿，笑上一笑，娃娃就是这样的。",
+  "parent_id": "p1364",
+  "cue_id": "29e135c0648a58eab9947624c79355c0",
+  "source_row": 1364,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    48,
+    99
+   ],
+   "zh": [
+    44,
+    89
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.808
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1364
+  },
+  "start": 968.59,
+  "end": 978.92,
+  "sentence": 140,
+  "idx": 140
+ },
+ {
+  "ru": "ゆりがあげんふうに泣きよるのはやっぱり魂が泣きよるにちがいなか」",
+  "zh": "由里那样哭，准是她的魂在哭，错不了的。”",
+  "parent_id": "p1364",
+  "cue_id": "794d9241e5295992a9b21d2b0e554238",
+  "source_row": 1364,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    99,
+    131
+   ],
+   "zh": [
+    89,
+    109
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.853
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1364
+  },
+  "start": 978.92,
+  "end": 988.28,
+  "sentence": 141,
+  "idx": 141
+ },
+ {
+  "ru": "「しかし、いくら養生してもあん子が精根は元に戻らん。",
+  "zh": "“可怎么将养，那孩子也回不过神来了。",
+  "parent_id": "p1365",
+  "cue_id": "f5fe3be09dde5cd6a0627f50a2dd8793",
+  "source_row": 1365,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    26
+   ],
+   "zh": [
+    0,
+    18
+   ]
+  },
+  "ruby": [
+   {
+    "start": 17,
+    "end": 19,
+    "form": "精根",
+    "reading": "しようね",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.867
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1365
+  },
+  "start": 988.28,
+  "end": 995.11,
+  "sentence": 142,
+  "idx": 142
+ },
+ {
+  "ru": "目も全然みえん、耳もきこえん。",
+  "zh": "眼睛一点儿也看不见，耳朵也听不着。",
+  "parent_id": "p1365",
+  "cue_id": "b43eb814f0af5671bcbe914833bf16a9",
+  "source_row": 1365,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    26,
+    41
+   ],
+   "zh": [
+    18,
+    35
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.812
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1365
+  },
+  "start": 995.11,
+  "end": 999.25,
+  "sentence": 143,
+  "idx": 143
+ },
+ {
+  "ru": "大学病院まで入れてもろて、えらか先生方に何十人も手がけてもろても治らんもんを、もうもうたいがいあきらめた方がよか」",
+  "zh": "连大学医院都住进去了，经了几十位了不得的先生的手，都治不来的病，差不多也该死心了。”",
+  "parent_id": "p1365",
+  "cue_id": "b166a0b5f39658b4808ff050199b19cb",
+  "source_row": 1365,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    41,
+    98
+   ],
+   "zh": [
+    35,
+    77
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.794
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1365
+  },
+  "start": 999.25,
+  "end": 1011.29,
+  "sentence": 144,
+  "idx": 144
+ },
+ {
+  "ru": "「あきらめとる、あきらめとる。",
+  "zh": "“死心了，死心了。",
+  "parent_id": "p1366",
+  "cue_id": "ef469729e62a5fc3a46e804dc1dfaf0a",
+  "source_row": 1366,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    15
+   ],
+   "zh": [
+    0,
+    9
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.417
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1366
+  },
+  "start": 1011.29,
+  "end": 1013.272,
+  "sentence": 145,
+  "idx": 145
+ },
+ {
+  "ru": "大学の先生方にも病院にもあきらめとる。",
+  "zh": "对大学里的先生，对医院，我都死心了。",
+  "parent_id": "p1366",
+  "cue_id": "eb2331be1fa15c06bf815e60d0fff5c0",
+  "source_row": 1366,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    15,
+    34
+   ],
+   "zh": [
+    9,
+    27
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.885
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1366
+  },
+  "start": 1013.272,
+  "end": 1017.35,
+  "sentence": 146,
+  "idx": 146
+ },
+ {
+  "ru": "　まいっちょ、自分の心にきけば、自分の心があきらめきらん。",
+  "zh": "“可再回过头来问问自个儿的心，这颗心就怎么也死不了。",
+  "parent_id": "p1367",
+  "cue_id": "7038a5a16479521bb48b277ab56af683",
+  "source_row": 1367,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    29
+   ],
+   "zh": [
+    0,
+    26
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.935
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1367
+  },
+  "start": 1017.35,
+  "end": 1022.21,
+  "sentence": 147,
+  "idx": 147
+ },
+ {
+  "ru": "あんたなあ、ゆりに精根が無かならば、そんならうちは、いったいなんの親じゃろか。",
+  "zh": "她爹呀，要说由里没了心神，那我究竟是个什么东西的娘呢？",
+  "parent_id": "p1367",
+  "cue_id": "996a9cda3c8257feaf99e9b0c1b91039",
+  "source_row": 1367,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    29,
+    68
+   ],
+   "zh": [
+    26,
+    53
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.868
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1367
+  },
+  "start": 1022.21,
+  "end": 1029.9,
+  "sentence": 148,
+  "idx": 148
+ },
+ {
+  "ru": "うちはやっぱり、人間の親じゃあろうかな」",
+  "zh": "我还算得是个人的娘吗？”",
+  "parent_id": "p1367",
+  "cue_id": "d8dd8d111d465deebb1ee25be4fd5cd9",
+  "source_row": 1367,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    68,
+    88
+   ],
+   "zh": [
+    53,
+    65
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1367
+  },
+  "start": 1029.9,
+  "end": 1033.62,
+  "sentence": 149,
+  "idx": 149
+ },
+ {
+  "ru": "「妙なことをいうな、さと」",
+  "zh": "“别说怪话了，阿里。”",
+  "parent_id": "p1368",
+  "cue_id": "ec10727e10a351559e27db0148a4947a",
+  "source_row": 1368,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    13
+   ],
+   "zh": [
+    0,
+    11
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.917
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1368
+  },
+  "start": 1033.62,
+  "end": 1036.12,
+  "sentence": 150,
+  "idx": 150
+ },
+ {
+  "ru": "「ゆりは水子でもなし、ぶどう子でもなし、うちが産んだ人間の子じゃった。",
+  "zh": "“由里又不是个落了胎的，也不是个葡萄胎，是我生下来的、活生生的人的孩子。",
+  "parent_id": "p1369",
+  "cue_id": "2fc41717208a5f9f9a2bb3bb4f73d521",
+  "source_row": 1369,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    35
+   ],
+   "zh": [
+    0,
+    36
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.912
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1369
+  },
+  "start": 1036.12,
+  "end": 1042.97,
+  "sentence": 151,
+  "idx": 151
+ },
+ {
+  "ru": "生きとる途中でゆくえ不明のごつなった魂は、どけ行ったち思うな、とうちゃん」",
+  "zh": "活到半道上，那条魂就跟失了踪似的，你想它是上哪儿去了呢，她爹？”",
+  "parent_id": "p1369",
+  "cue_id": "2699ef2dd89b5c70b10d433ee46cb594",
+  "source_row": 1369,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    35,
+    72
+   ],
+   "zh": [
+    36,
+    68
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.805
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1369
+  },
+  "start": 1042.97,
+  "end": 1049.61,
+  "sentence": 152,
+  "idx": 152
+ },
+ {
+  "ru": "「おれにわかろうかい、神さんにきいてくれい」",
+  "zh": "“我哪儿晓得呀。你问神去吧。”",
+  "parent_id": "p1370",
+  "cue_id": "76fc677b08495d0f8ed8cbedc8e0988d",
+  "source_row": 1370,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    22
+   ],
+   "zh": [
+    0,
+    15
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.8
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1370
+  },
+  "start": 1049.61,
+  "end": 1053.3,
+  "sentence": 153,
+  "idx": 153
+ },
+ {
+  "ru": "「神さんも当てにはならんばい。",
+  "zh": "“神也靠不住呀。",
+  "parent_id": "p1371",
+  "cue_id": "ce3f06a264ed5a3e8b31be456f190411",
+  "source_row": 1371,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    15
+   ],
+   "zh": [
+    0,
+    8
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.786
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1371
+  },
+  "start": 1053.3,
+  "end": 1055.9,
+  "sentence": 154,
+  "idx": 154
+ },
+ {
+  "ru": "この世は神さんの創ってくれらした世の中ちゅうが、人間は神さんの創りものちゅうが、会社やユーキスイギンちゅうもんは、神さんの創りもんじゃあるめ。",
+  "zh": "都说这世道是神给造的，都说人是神造的，可公司呀、有机水银呀这些个东西，总不会也是神造的吧。",
+  "parent_id": "p1371",
+  "cue_id": "b96852807b1a5987bbeb0c56c703417d",
+  "source_row": 1371,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    15,
+    86
+   ],
+   "zh": [
+    8,
+    53
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.87
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1371
+  },
+  "start": 1055.9,
+  "end": 1068.61,
+  "sentence": 155,
+  "idx": 155
+ },
+ {
+  "ru": "まさか神さんの心で創らしたものではあるめ」",
+  "zh": "怎么也不会是神有心造出来的吧。”",
+  "parent_id": "p1371",
+  "cue_id": "3d6eb6d205815439882b7fe52468bb98",
+  "source_row": 1371,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    86,
+    107
+   ],
+   "zh": [
+    53,
+    69
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.958
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1371
+  },
+  "start": 1068.61,
+  "end": 1073.74,
+  "sentence": 156,
+  "idx": 156
+ },
+ {
+  "ru": "「おまえも水俣病の気のあるとじゃけん、頭のくたびれとっとじゃ、ねむらんかい、ねむらんかい」",
+  "zh": "“你自个儿也有点儿水俣病的苗头，怕是脑子累着了。睡吧，睡吧。”",
+  "parent_id": "p1372",
+  "cue_id": "4eee9a6f2aca588eb39b346d283d1698",
+  "source_row": 1372,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    45
+   ],
+   "zh": [
+    0,
+    31
+   ]
+  },
+  "ruby": [
+   {
+    "start": 9,
+    "end": 10,
+    "form": "気",
+    "reading": "け",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.932
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1372
+  },
+  "start": 1073.74,
+  "end": 1083.31,
+  "sentence": 157,
+  "idx": 157
+ },
+ {
+  "ru": "「ねむろねむろ。",
+  "zh": "“睡吧，睡吧。",
+  "parent_id": "p1373",
+  "cue_id": "0b52661220b55eb9b447367e5f40a45a",
+  "source_row": 1373,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    8
+   ],
+   "zh": [
+    0,
+    7
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.333
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1373
+  },
+  "start": 1083.31,
+  "end": 1087.94,
+  "sentence": 158,
+  "idx": 158
+ },
+ {
+  "ru": "うちはなあとうちゃん、ゆりはああして寝とるばっかり、もう死んどる者じゃ、草や木と同じに息しとるばっかり、そげんおもう。",
+  "zh": "我想啊，她爹，由里就那么一味地躺着，其实已是个死了的人，跟草木一样，光剩一口气儿。",
+  "parent_id": "p1373",
+  "cue_id": "61f2a0a199d651889362ebbdc61543b9",
+  "source_row": 1373,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    8,
+    67
+   ],
+   "zh": [
+    7,
+    48
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.845
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1373
+  },
+  "start": 1087.94,
+  "end": 1106.52,
+  "sentence": 159,
+  "idx": 159
+ },
+ {
+  "ru": "ゆりが草木ならば、うちは草木の親じゃ。",
+  "zh": "由里要是草木，我就是草木的娘。",
+  "parent_id": "p1373",
+  "cue_id": "f3386b33123a5d5b95205d440171d58a",
+  "source_row": 1373,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    67,
+    86
+   ],
+   "zh": [
+    48,
+    63
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.636
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1373
+  },
+  "start": 1106.52,
+  "end": 1114.08,
+  "sentence": 160,
+  "idx": 160
+ },
+ {
+  "ru": "ゆりがとかげの子ならばとかげの親、鳥の子ならば鳥の親、めめずの子ならばめめずの親──」",
+  "zh": "她要是条小蜥蜴，我就是蜥蜴的娘，是只小鸟，我就是鸟的娘，是条小蚯蚓，我就是蚯蚓的娘——”",
+  "parent_id": "p1373",
+  "cue_id": "c238bad2874955d89c135b6469f91b60",
+  "source_row": 1373,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    86,
+    129
+   ],
+   "zh": [
+    63,
+    107
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.907
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1373
+  },
+  "start": 1114.08,
+  "end": 1123.0,
+  "sentence": 161,
+  "idx": 161
+ },
+ {
+  "ru": "「やめんかい、さと」",
+  "zh": "“阿里，打住吧！”",
+  "parent_id": "p1374",
+  "cue_id": "2ce7dca89d54510b868d9f1128550c82",
+  "source_row": 1374,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    10
+   ],
+   "zh": [
+    0,
+    9
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1374
+  },
+  "start": 1123.0,
+  "end": 1125.22,
+  "sentence": 162,
+  "idx": 162
+ },
+ {
+  "ru": "「やめようやめよう。",
+  "zh": "“打住，打住。",
+  "parent_id": "p1375",
+  "cue_id": "b567e6fc9f7155c4bb3ca63442f4e5d1",
+  "source_row": 1375,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    10
+   ],
+   "zh": [
+    0,
+    7
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1375
+  },
+  "start": 1125.22,
+  "end": 1128.25,
+  "sentence": 163,
+  "idx": 163
+ },
+ {
+  "ru": "なんの親でもよかたいなあ。",
+  "zh": "当什么的娘都好呀。",
+  "parent_id": "p1375",
+  "cue_id": "971781d89cfd541fa26c40dde14f65a9",
+  "source_row": 1375,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    10,
+    23
+   ],
+   "zh": [
+    7,
+    16
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.923
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1375
+  },
+  "start": 1128.25,
+  "end": 1131.59,
+  "sentence": 164,
+  "idx": 164
+ },
+ {
+  "ru": "鳥じゃろと草じゃろと。",
+  "zh": "鸟也好，草也好。",
+  "parent_id": "p1375",
+  "cue_id": "705b8eb462e05948a27fb82fbb108bdf",
+  "source_row": 1375,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    23,
+    34
+   ],
+   "zh": [
+    16,
+    24
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.917
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1375
+  },
+  "start": 1131.59,
+  "end": 1134.49,
+  "sentence": 165,
+  "idx": 165
+ },
+ {
+  "ru": "うちはゆりの親でさえあれば、なんの親にでもなってよか。",
+  "zh": "只要能当由里的娘，我给什么当娘都成。",
+  "parent_id": "p1375",
+  "cue_id": "9d8b6f1ed5c154f1bd9e79c42aa0a6bc",
+  "source_row": 1375,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    34,
+    61
+   ],
+   "zh": [
+    24,
+    42
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.889
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1375
+  },
+  "start": 1134.49,
+  "end": 1143.93,
+  "sentence": 166,
+  "idx": 166
+ },
+ {
+  "ru": "なあとうちゃん、さっきあんた神さんのことをいうたばってん、神さんはこの世に邪魔になる人間ば創んなったろか。",
+  "zh": "她爹呀，方才你提到神，神会造出个在世上碍事的人来吗？",
+  "parent_id": "p1375",
+  "cue_id": "5d66e582af15572ea10cdb14379370ee",
+  "source_row": 1375,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    61,
+    114
+   ],
+   "zh": [
+    42,
+    68
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.875
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1375
+  },
+  "start": 1143.93,
+  "end": 1160.17,
+  "sentence": 167,
+  "idx": 167
+ },
+ {
+  "ru": "ゆりはもしかしてこの世の邪魔になっとる人間じゃなかろうか」",
+  "zh": "由里会不会就是个在这世上碍事的人呢？”",
+  "parent_id": "p1375",
+  "cue_id": "830a8f6acf0b5577a02dea251a183ae9",
+  "source_row": 1375,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    114,
+    143
+   ],
+   "zh": [
+    68,
+    87
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.903
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1375
+  },
+  "start": 1160.17,
+  "end": 1166.15,
+  "sentence": 168,
+  "idx": 168
+ },
+ {
+  "ru": "「そげんばかなことがあるか。",
+  "zh": "“上哪儿找这种混账话去！",
+  "parent_id": "p1376",
+  "cue_id": "4c262e2f51b65b6cb8584da388106edd",
+  "source_row": 1376,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    14
+   ],
+   "zh": [
+    0,
+    12
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.667
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1376
+  },
+  "start": 1166.15,
+  "end": 1168.29,
+  "sentence": 169,
+  "idx": 169
+ },
+ {
+  "ru": "自分が好んで水俣病にゃならじゃったぞ」",
+  "zh": "又不是她自个儿乐意得水俣病的。”",
+  "parent_id": "p1376",
+  "cue_id": "a60ed77d48a357b8a14765d7a367d525",
+  "source_row": 1376,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    14,
+    33
+   ],
+   "zh": [
+    12,
+    28
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.909
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1376
+  },
+  "start": 1168.29,
+  "end": 1174.25,
+  "sentence": 170,
+  "idx": 170
+ },
+ {
+  "ru": "「神さんに心のあるならば、あの衆たちもみいんな水俣病にならっせばよかもねな」",
+  "zh": "“神要是有心肝，叫那一帮人也个个都得上水俣病，才好呢。”",
+  "parent_id": "p1377",
+  "cue_id": "41a009d8049551cbaa527617c01a9bbf",
+  "source_row": 1377,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    38
+   ],
+   "zh": [
+    0,
+    28
+   ]
+  },
+  "ruby": [
+   {
+    "start": 15,
+    "end": 16,
+    "form": "衆",
+    "reading": "し",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.881
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1377
+  },
+  "start": 1174.25,
+  "end": 1185.98,
+  "sentence": 171,
+  "idx": 171
+ },
+ {
+  "ru": "「あの衆たちはいいよらす。",
+  "zh": "“那帮人是这么说的。",
+  "parent_id": "p1379",
+  "cue_id": "7a3ed5eefd7d5c78ad1ae1c564617746",
+  "source_row": 1379,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    13
+   ],
+   "zh": [
+    0,
+    10
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.769
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1379
+  },
+  "start": 1185.98,
+  "end": 1190.43,
+  "sentence": 172,
+  "idx": 172
+ },
+ {
+  "ru": "　──ゆりちゃん、まあ、やっぱりわからんかい。",
+  "zh": "“——由里呀，哎哟，还是不晓得事吗？",
+  "parent_id": "p1380",
+  "cue_id": "4c9e34dd0d0452e1923e6f3a38d738b5",
+  "source_row": 1380,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    23
+   ],
+   "zh": [
+    0,
+    18
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.882
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1380
+  },
+  "start": 1190.43,
+  "end": 1195.73,
+  "sentence": 173,
+  "idx": 173
+ },
+ {
+  "ru": "ほうほう、美しか眸はあけたまんま。",
+  "zh": "瞧瞧，这么好看的一双眼睛，就那么睁着。",
+  "parent_id": "p1380",
+  "cue_id": "880abd482bde5400a672ed19ea400588",
+  "source_row": 1380,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    23,
+    40
+   ],
+   "zh": [
+    18,
+    37
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1380
+  },
+  "start": 1195.73,
+  "end": 1200.27,
+  "sentence": 174,
+  "idx": 174
+ },
+ {
+  "ru": "ゆりちゃん何年ねむっとるかいねえもう。",
+  "zh": "由里，你这一觉睡了几年了呀？",
+  "parent_id": "p1380",
+  "cue_id": "466355d5ffff5a8c90ae2c1f7c6be7be",
+  "source_row": 1380,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    40,
+    59
+   ],
+   "zh": [
+    37,
+    51
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.75
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1380
+  },
+  "start": 1200.27,
+  "end": 1204.24,
+  "sentence": 175,
+  "idx": 175
+ },
+ {
+  "ru": "あんたあんきでよかねえ。",
+  "zh": "你倒好，落得清闲。",
+  "parent_id": "p1380",
+  "cue_id": "c099d462be2a502281950d75b0cb6662",
+  "source_row": 1380,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    59,
+    71
+   ],
+   "zh": [
+    51,
+    60
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.909
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1380
+  },
+  "start": 1204.24,
+  "end": 1207.03,
+  "sentence": 176,
+  "idx": 176
+ },
+ {
+  "ru": "娑婆のことはなあんも知らんずく。",
+  "zh": "阳世上的事一桩也不晓得。",
+  "parent_id": "p1380",
+  "cue_id": "4d2dd682bfad56b3b8bb81df0f290a4e",
+  "source_row": 1380,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    71,
+    87
+   ],
+   "zh": [
+    60,
+    72
+   ]
+  },
+  "ruby": [
+   {
+    "start": 0,
+    "end": 2,
+    "form": "娑婆",
+    "reading": "しやば",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.938
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1380
+  },
+  "start": 1207.03,
+  "end": 1210.23,
+  "sentence": 177,
+  "idx": 177
+ },
+ {
+  "ru": "ねむったまんまでよか娘にきゃあなって、ほんにほんにこのひとの器量のよさ。",
+  "zh": "睡着睡着就长成个俊姑娘了，瞧这人儿生的，可真俊，真俊。",
+  "parent_id": "p1380",
+  "cue_id": "bf958ee2229852bf9cee4a25936cdab6",
+  "source_row": 1380,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    87,
+    123
+   ],
+   "zh": [
+    72,
+    99
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.737
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1380
+  },
+  "start": 1210.23,
+  "end": 1219.33,
+  "sentence": 178,
+  "idx": 178
+ },
+ {
+  "ru": "精のなか所がかえって美しか。",
+  "zh": "倒是那没魂儿的样子好看。",
+  "parent_id": "p1380",
+  "cue_id": "db8f0a60150a54cda498688cf48444de",
+  "source_row": 1380,
+  "source_part": 7,
+  "source_range": {
+   "ja": [
+    123,
+    137
+   ],
+   "zh": [
+    99,
+    111
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.611
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1380
+  },
+  "start": 1219.33,
+  "end": 1223.82,
+  "sentence": 179,
+  "idx": 179
+ },
+ {
+  "ru": "おなごは器量で銭をとるちゅうて、昔のひとのいわしたが、ほんにこのひとは寝えとって、器量で銭とらす。",
+  "zh": "老辈人说，女人凭脸蛋儿挣钱，瞧这位，还真是躺着靠脸蛋儿挣钱呢。",
+  "parent_id": "p1380",
+  "cue_id": "57d77aaec289586db58af5ea7ee31e55",
+  "source_row": 1380,
+  "source_part": 8,
+  "source_range": {
+   "ja": [
+    137,
+    186
+   ],
+   "zh": [
+    111,
+    142
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.566
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1380
+  },
+  "start": 1223.82,
+  "end": 1234.45,
+  "sentence": 180,
+  "idx": 180
+ },
+ {
+  "ru": "　いつも新聞雑誌にのせてもろうてスターよな。",
+  "zh": "“成天又是上报又是上杂志，是个明星哪。",
+  "parent_id": "p1381",
+  "cue_id": "56e24563eff05227a2b5919fec461251",
+  "source_row": 1381,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    22
+   ],
+   "zh": [
+    0,
+    19
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.818
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1381
+  },
+  "start": 1234.45,
+  "end": 1238.04,
+  "sentence": 181,
+  "idx": 181
+ },
+ {
+  "ru": "親孝行者ばい、全国各地から供え物の来て。",
+  "zh": "真是爹娘的孝顺孩子，全国各地都有人送供品来。",
+  "parent_id": "p1381",
+  "cue_id": "ac9e8c28158057d3998803f1f37cacbc",
+  "source_row": 1381,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    22,
+    42
+   ],
+   "zh": [
+    19,
+    41
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.704
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1381
+  },
+  "start": 1238.04,
+  "end": 1242.582,
+  "sentence": 182,
+  "idx": 182
+ },
+ {
+  "ru": "千羽鶴のなんの来て。",
+  "zh": "又是千纸鹤，又是这呀那的。",
+  "parent_id": "p1381",
+  "cue_id": "9e648bba1817537bb33005b53c7dc27a",
+  "source_row": 1381,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    42,
+    52
+   ],
+   "zh": [
+    41,
+    54
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.818
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1381
+  },
+  "start": 1242.582,
+  "end": 1245.18,
+  "sentence": 183,
+  "idx": 183
+ },
+ {
+  "ru": "弁天さまじゃなあ、ゆりちゃん。",
+  "zh": "由里呀，你是位辩才天女呀。",
+  "parent_id": "p1381",
+  "cue_id": "86c88fa904b15e1fadae143355b2c065",
+  "source_row": 1381,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    52,
+    67
+   ],
+   "zh": [
+    54,
+    67
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.933
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1381
+  },
+  "start": 1245.18,
+  "end": 1248.09,
+  "sentence": 184,
+  "idx": 184
+ },
+ {
+  "ru": "ゆりちゃん家はほんによか倉の立つよ──。",
+  "zh": "由里家这回可真能盖起座像样的仓房喽——",
+  "parent_id": "p1381",
+  "cue_id": "34c2bf66a1545ef98f0d0be62c7ace5c",
+  "source_row": 1381,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    67,
+    87
+   ],
+   "zh": [
+    67,
+    86
+   ]
+  },
+  "ruby": [
+   {
+    "start": 5,
+    "end": 6,
+    "form": "家",
+    "reading": "げ",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.895
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1381
+  },
+  "start": 1248.09,
+  "end": 1251.452,
+  "sentence": 185,
+  "idx": 185
+ },
+ {
+  "ru": "　そういう風にいいよらす。",
+  "zh": "“那帮人就是这么说的。",
+  "parent_id": "p1382",
+  "cue_id": "5aac923a12a95b7189bc9dd43f3e444c",
+  "source_row": 1382,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    13
+   ],
+   "zh": [
+    0,
+    11
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1382
+  },
+  "start": 1251.452,
+  "end": 1253.82,
+  "sentence": 186,
+  "idx": 186
+ },
+ {
+  "ru": "あの衆たちも、みいんな水俣病になってしまや、よかろうばい」",
+  "zh": "叫他们也一个不落地得上水俣病，才好呢。”",
+  "parent_id": "p1382",
+  "cue_id": "8a14e6751af752a7bb8f9640d0c7e0a4",
+  "source_row": 1382,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    13,
+    42
+   ],
+   "zh": [
+    11,
+    31
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.767
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1382
+  },
+  "start": 1253.82,
+  "end": 1259.1,
+  "sentence": 187,
+  "idx": 187
+ },
+ {
+  "ru": "「人を呪わば穴二つちゅうたもんぞ」",
+  "zh": "“老话说，咒人死，得挖两个坑哪。”",
+  "parent_id": "p1383",
+  "cue_id": "667704f738175d4d868a269f3787f28e",
+  "source_row": 1383,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    17
+   ],
+   "zh": [
+    0,
+    17
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.632
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1383
+  },
+  "start": 1259.1,
+  "end": 1261.964,
+  "sentence": 188,
+  "idx": 188
+ },
+ {
+  "ru": "「ほんにほんに。",
+  "zh": "“可不是，可不是。",
+  "parent_id": "p1384",
+  "cue_id": "f41381fe8bc150f787787976670525fa",
+  "source_row": 1384,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    8
+   ],
+   "zh": [
+    0,
+    9
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.667
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1384
+  },
+  "start": 1261.964,
+  "end": 1263.1,
+  "sentence": 189,
+  "idx": 189
+ },
+ {
+  "ru": "ひとを呪わば穴二つじゃ。",
+  "zh": "咒人死，得挖两个坑。",
+  "parent_id": "p1384",
+  "cue_id": "2950bcb3bd7e5979aaeacb5e7023df70",
+  "source_row": 1384,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    8,
+    20
+   ],
+   "zh": [
+    9,
+    19
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.571
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1384
+  },
+  "start": 1263.1,
+  "end": 1265.606,
+  "sentence": 190,
+  "idx": 190
+ },
+ {
+  "ru": "自分の穴とひとの墓穴と。",
+  "zh": "一个是自个儿的坑，一个是人家的坟坑。",
+  "parent_id": "p1384",
+  "cue_id": "3fb5b4f781135014bc5b3fe828504d51",
+  "source_row": 1384,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    20,
+    32
+   ],
+   "zh": [
+    19,
+    37
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.643
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1384
+  },
+  "start": 1265.606,
+  "end": 1268.52,
+  "sentence": 191,
+  "idx": 191
+ },
+ {
+  "ru": "うちは四つでん五つでんひとの後に穴掘るばい。",
+  "zh": "我跟在人家后头，四个坑五个坑我都挖呀。",
+  "parent_id": "p1384",
+  "cue_id": "6b7c740795fb5b58b6d0c8641bf1decc",
+  "source_row": 1384,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    32,
+    54
+   ],
+   "zh": [
+    37,
+    56
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.667
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1384
+  },
+  "start": 1268.52,
+  "end": 1272.3,
+  "sentence": 192,
+  "idx": 192
+ },
+ {
+  "ru": "わが穴もゆりが穴も。",
+  "zh": "我自个儿的坑，由里的坑。",
+  "parent_id": "p1384",
+  "cue_id": "f8513d419f315e17bdf300fd297ae42a",
+  "source_row": 1384,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    54,
+    64
+   ],
+   "zh": [
+    56,
+    68
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.909
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1384
+  },
+  "start": 1272.3,
+  "end": 1274.062,
+  "sentence": 193,
+  "idx": 193
+ },
+ {
+  "ru": "だれの穴でも掘ってやろうばい。",
+  "zh": "谁的坑我都给他挖。",
+  "parent_id": "p1384",
+  "cue_id": "fdbacb600e4555bf8cbd3b589ad38b10",
+  "source_row": 1384,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    64,
+    79
+   ],
+   "zh": [
+    68,
+    77
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.933
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1384
+  },
+  "start": 1274.062,
+  "end": 1277.38,
+  "sentence": 194,
+  "idx": 194
+ },
+ {
+  "ru": "ただの病気で、寿命で死ぬものならば、魂は仏さんの引きとってやらすというけれど、ユーキ水銀で溶けてしもうた魂ちゅうもんは、誰が引きとってくるるもんじゃろか。",
+  "zh": "要是得个寻常的病，到了阳寿死的，都说有佛来接他的魂，可叫有机水银给化掉了的魂，有谁来接呢？",
+  "parent_id": "p1384",
+  "cue_id": "dfd0d5ce15fe5d6a83e48f6772a127d3",
+  "source_row": 1384,
+  "source_part": 7,
+  "source_range": {
+   "ja": [
+    79,
+    156
+   ],
+   "zh": [
+    77,
+    122
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.759
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1384
+  },
+  "start": 1277.38,
+  "end": 1294.77,
+  "sentence": 195,
+  "idx": 195
+ },
+ {
+  "ru": "会社が引きとってくれたもんじゃろか？」",
+  "zh": "公司给接去了不成？”",
+  "parent_id": "p1384",
+  "cue_id": "063087eac40e5b51b398197eeeb844f2",
+  "source_row": 1384,
+  "source_part": 8,
+  "source_range": {
+   "ja": [
+    156,
+    175
+   ],
+   "zh": [
+    122,
+    132
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.842
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1384
+  },
+  "start": 1294.77,
+  "end": 1299.24,
+  "sentence": 196,
+  "idx": 196
+ },
+ {
+  "ru": "「ゆりからみれば、この世もあの世も闇にちがいなか。",
+  "zh": "“在由里眼里，这世上，那个世上，准都是黑的。",
+  "parent_id": "p1386",
+  "cue_id": "065a1f819a3c52ba8f25551aa98e8e28",
+  "source_row": 1386,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    25
+   ],
+   "zh": [
+    0,
+    22
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1386
+  },
+  "start": 1299.24,
+  "end": 1305.24,
+  "sentence": 197,
+  "idx": 197
+ },
+ {
+  "ru": "ゆりには往って定まる所がなか。",
+  "zh": "由里没个去处，没个安身的地方。",
+  "parent_id": "p1386",
+  "cue_id": "deba9213270f5263b06d33f38a6ccb3c",
+  "source_row": 1386,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    25,
+    40
+   ],
+   "zh": [
+    22,
+    37
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.824
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1386
+  },
+  "start": 1305.24,
+  "end": 1308.3,
+  "sentence": 198,
+  "idx": 198
+ },
+ {
+  "ru": "うちは死んであの世に往たても、あの子に逢われんがな。",
+  "zh": "我就是死了，到了那头，也见不着那孩子呀。",
+  "parent_id": "p1386",
+  "cue_id": "c4b117961b52525e822e6878fe3d229f",
+  "source_row": 1386,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    40,
+    66
+   ],
+   "zh": [
+    37,
+    57
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.84
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1386
+  },
+  "start": 1308.3,
+  "end": 1313.86,
+  "sentence": 199,
+  "idx": 199
+ },
+ {
+  "ru": "とうちゃん、どこに在ると？",
+  "zh": "她爹，在哪儿呢？",
+  "parent_id": "p1386",
+  "cue_id": "f52c4c85531f55b1bb139b4a39cff17a",
+  "source_row": 1386,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    66,
+    79
+   ],
+   "zh": [
+    57,
+    65
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.727
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1386
+  },
+  "start": 1313.86,
+  "end": 1317.1,
+  "sentence": 200,
+  "idx": 200
+ },
+ {
+  "ru": "ゆりが魂は」",
+  "zh": "由里的魂？”",
+  "parent_id": "p1386",
+  "cue_id": "cf44654a0e8954dfb116fd02a8e6d6d0",
+  "source_row": 1386,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    79,
+    85
+   ],
+   "zh": [
+    65,
+    71
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1386
+  },
+  "start": 1317.1,
+  "end": 1320.61,
+  "sentence": 201,
+  "idx": 201
+ },
+ {
+  "ru": "「もうあきらめろあきらめろ、頭に悪かぞ」",
+  "zh": "“算了吧，死心吧，这么下去要伤脑子的。”",
+  "parent_id": "p1387",
+  "cue_id": "c85d8b1ca8915181aa9b27e79b816e83",
+  "source_row": 1387,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    20
+   ],
+   "zh": [
+    0,
+    20
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.85
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1387
+  },
+  "start": 1320.61,
+  "end": 1327.63,
+  "sentence": 202,
+  "idx": 202
+ },
+ {
+  "ru": "「あきらみゅうあきらみゅう。",
+  "zh": "“死心吧，死心吧。",
+  "parent_id": "p1388",
+  "cue_id": "0cd43c94187b5423852559506748da86",
+  "source_row": 1388,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    14
+   ],
+   "zh": [
+    0,
+    9
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.333
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1388
+  },
+  "start": 1327.63,
+  "end": 1331.86,
+  "sentence": 203,
+  "idx": 203
+ },
+ {
+  "ru": "ありゃなんの涙じゃろか、ゆりが涙は。",
+  "zh": "那是什么眼泪呀，由里的眼泪？",
+  "parent_id": "p1388",
+  "cue_id": "7c33b801126851a89002f77e92229810",
+  "source_row": 1388,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    14,
+    32
+   ],
+   "zh": [
+    9,
+    23
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.9
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1388
+  },
+  "start": 1331.86,
+  "end": 1337.46,
+  "sentence": 204,
+  "idx": 204
+ },
+ {
+  "ru": "心はなあんも思いよらんちゅうが、なんの涙じゃろか、ゆりがこぼす涙は、とうちゃん──」",
+  "zh": "都说她心里什么也不想，那是什么眼泪呀，由里掉下来的眼泪，她爹——”",
+  "parent_id": "p1388",
+  "cue_id": "8159bb7f52665cb48531e6b10fcf1c6f",
+  "source_row": 1388,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    32,
+    74
+   ],
+   "zh": [
+    23,
+    56
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.767
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1388
+  },
+  "start": 1337.46,
+  "end": 1348.14,
+  "sentence": 205,
+  "idx": 205
+ }
+]

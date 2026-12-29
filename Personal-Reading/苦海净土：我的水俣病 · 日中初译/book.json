@@ -1,0 +1,842 @@
+{
+ "id": "5ab8a3831c774bc48976bf5aac26f0c0",
+ "category": "personal",
+ "mode": "bilingual",
+ "media_kind": "audio",
+ "language": "ja",
+ "translation_language": "zh",
+ "title": "苦海净土：我的水俣病 · 日中初译",
+ "book": "苦海净土：我的水俣病 · 日中初译",
+ "author": "石牟礼道子",
+ "subtitle_proofreading_mode": "bilingual",
+ "import_order": "source-first",
+ "subtitle_order": "source-first",
+ "cover_path": "sources/cover.jpg",
+ "files": {
+  "audio": {
+   "name": "01 - 1-1  山中九平少年①.m4a",
+   "size": 15443062,
+   "path": "sources/audio/01.m4a",
+   "sha256": "9770e32cf406ca6671d22e320f93886bd6a5baa716ac3505db65649b8a05a04e",
+   "uploaded": true
+  },
+  "russian": {
+   "name": "苦海浄土 わが水俣病.epub",
+   "size": 254517,
+   "path": "sources/original.epub",
+   "sha256": "0728cbcabe1389bedcd1b1c08c773582172e6e141b5fdd208233aa15f488f33c",
+   "uploaded": true
+  }
+ },
+ "chapters": [
+  {
+   "folder": "chapters/0001",
+   "name": "01 · 1-1 山中九平少年①",
+   "track": 1,
+   "text_only": false,
+   "start": 10.58,
+   "end": 1024.53,
+   "audio_path": "sources/audio/01.m4a",
+   "duration": 1027.114667,
+   "order": 1
+  },
+  {
+   "folder": "chapters/0002",
+   "name": "02 · 1-1 山中九平少年②",
+   "track": 2,
+   "text_only": false,
+   "start": 7.87,
+   "end": 946.83,
+   "audio_path": "sources/audio/02.m4a",
+   "duration": 948.864,
+   "order": 2
+  },
+  {
+   "folder": "chapters/0003",
+   "name": "03 · 1-1 山中九平少年③",
+   "track": 3,
+   "text_only": false,
+   "start": 2.47,
+   "end": 1035.642,
+   "audio_path": "sources/audio/03.m4a",
+   "duration": 1037.226667,
+   "order": 3
+  },
+  {
+   "name": "无对应录音 · 第03轨补读 · 细川一博士报告书",
+   "text_only": true,
+   "order": 4,
+   "folder": "chapters/0058"
+  },
+  {
+   "folder": "chapters/0004",
+   "name": "04 · 1-2 四十四号患者",
+   "track": 4,
+   "text_only": false,
+   "start": 8.12,
+   "end": 589.93,
+   "audio_path": "sources/audio/04.m4a",
+   "duration": 589.972625,
+   "order": 5
+  },
+  {
+   "name": "无对应录音 · 第04轨补读 · 四十四号患者",
+   "text_only": true,
+   "order": 6,
+   "folder": "chapters/0059"
+  },
+  {
+   "folder": "chapters/0005",
+   "name": "05 · 1-3 死旗①",
+   "track": 5,
+   "text_only": false,
+   "start": 5.71,
+   "end": 1101.05,
+   "audio_path": "sources/audio/05.m4a",
+   "duration": 1103.667667,
+   "order": 7
+  },
+  {
+   "folder": "chapters/0006",
+   "name": "06 · 1-3 死旗②",
+   "track": 6,
+   "text_only": false,
+   "start": 2.87,
+   "end": 1106.95,
+   "audio_path": "sources/audio/06.m4a",
+   "duration": 1110.134438,
+   "order": 8
+  },
+  {
+   "folder": "chapters/0007",
+   "name": "07 · 1-3 死旗③",
+   "track": 7,
+   "text_only": false,
+   "start": 6.65,
+   "end": 865.372,
+   "audio_path": "sources/audio/07.m4a",
+   "duration": 867.439458,
+   "order": 9
+  },
+  {
+   "folder": "chapters/0008",
+   "name": "08 · 2-1 舟の墓場①",
+   "track": 8,
+   "text_only": false,
+   "start": 0.97,
+   "end": 636.37,
+   "audio_path": "sources/audio/08.m4a",
+   "duration": 641.973708,
+   "order": 10
+  },
+  {
+   "folder": "chapters/0009",
+   "name": "09 · 2-1 舟の墓場②",
+   "track": 9,
+   "text_only": false,
+   "start": 8.23,
+   "end": 614.93,
+   "audio_path": "sources/audio/09.m4a",
+   "duration": 619.136875,
+   "order": 11
+  },
+  {
+   "folder": "chapters/0010",
+   "name": "10 · 2-1 舟の墓場③",
+   "track": 10,
+   "text_only": false,
+   "start": 8.07,
+   "end": 611.96,
+   "audio_path": "sources/audio/10.m4a",
+   "duration": 612.008354,
+   "order": 12
+  },
+  {
+   "name": "无对应录音 · 第10轨补读 · 第二章 不知火海沿岸的渔民 / 船的坟场",
+   "text_only": true,
+   "order": 13,
+   "folder": "chapters/0060"
+  },
+  {
+   "folder": "chapters/0011",
+   "name": "11 · 2-1 舟の墓場④",
+   "track": 11,
+   "text_only": false,
+   "start": 8.1,
+   "end": 833.08,
+   "audio_path": "sources/audio/11.m4a",
+   "duration": 838.077833,
+   "order": 14
+  },
+  {
+   "folder": "chapters/0012",
+   "name": "12 · 2-2 昭和34年11月2日①",
+   "track": 12,
+   "text_only": false,
+   "start": 1.32,
+   "end": 665.65,
+   "audio_path": "sources/audio/12.m4a",
+   "duration": 669.605458,
+   "order": 15
+  },
+  {
+   "folder": "chapters/0013",
+   "name": "13 · 2-2 昭和34年11月2日②",
+   "track": 13,
+   "text_only": false,
+   "start": 9.44,
+   "end": 738.45,
+   "audio_path": "sources/audio/13.m4a",
+   "duration": 743.735167,
+   "order": 16
+  },
+  {
+   "folder": "chapters/0014",
+   "name": "14 · 2-2 昭和34年11月2日③",
+   "track": 14,
+   "text_only": false,
+   "start": 8.59,
+   "end": 655.38,
+   "audio_path": "sources/audio/14.m4a",
+   "duration": 660.87475,
+   "order": 17
+  },
+  {
+   "name": "无对应录音 · 第14轨补读 · 昭和三十四年十一月二日",
+   "text_only": true,
+   "order": 18,
+   "folder": "chapters/0061"
+  },
+  {
+   "folder": "chapters/0015",
+   "name": "15 · 2-3 空へ泥を投げるとき①",
+   "track": 15,
+   "text_only": false,
+   "start": 1.48,
+   "end": 625.488,
+   "audio_path": "sources/audio/15.m4a",
+   "duration": 630.375333,
+   "order": 19
+  },
+  {
+   "folder": "chapters/0016",
+   "name": "16 · 2-3 空へ泥を投げるとき②",
+   "track": 16,
+   "text_only": false,
+   "start": 8.13,
+   "end": 554.84,
+   "audio_path": "sources/audio/16.m4a",
+   "duration": 560.007271,
+   "order": 20
+  },
+  {
+   "folder": "chapters/0017",
+   "name": "17 · 2-3 空へ泥を投げるとき③",
+   "track": 17,
+   "text_only": false,
+   "start": 7.05,
+   "end": 559.98,
+   "audio_path": "sources/audio/17.m4a",
+   "duration": 564.442271,
+   "order": 21
+  },
+  {
+   "name": "无对应录音 · 第17轨补读 · 向天空投掷泥巴的时候",
+   "text_only": true,
+   "order": 22,
+   "folder": "chapters/0062"
+  },
+  {
+   "folder": "chapters/0018",
+   "name": "18 · 3-1 五月①",
+   "track": 18,
+   "text_only": false,
+   "start": 1.95,
+   "end": 591.876,
+   "audio_path": "sources/audio/18.m4a",
+   "duration": 597.008271,
+   "order": 23
+  },
+  {
+   "name": "无对应录音 · 第18轨补读 · 第三章 阿雪口述实录 / 五月",
+   "text_only": true,
+   "order": 24,
+   "folder": "chapters/0063"
+  },
+  {
+   "folder": "chapters/0019",
+   "name": "19 · 3-1 五月②",
+   "track": 19,
+   "text_only": false,
+   "start": 7.95,
+   "end": 512.18,
+   "audio_path": "sources/audio/19.m4a",
+   "duration": 515.900958,
+   "order": 25
+  },
+  {
+   "name": "无对应录音 · 第19轨补读 · 第三章 阿雪口述实录 / 五月",
+   "text_only": true,
+   "order": 26,
+   "folder": "chapters/0064"
+  },
+  {
+   "folder": "chapters/0020",
+   "name": "20 · 3-1 五月③",
+   "track": 20,
+   "text_only": false,
+   "start": 7.15,
+   "end": 482.21,
+   "audio_path": "sources/audio/20.m4a",
+   "duration": 485.935604,
+   "order": 27
+  },
+  {
+   "folder": "chapters/0021",
+   "name": "21 · 3-1 五月④",
+   "track": 21,
+   "text_only": false,
+   "start": 3.5,
+   "end": 406.025,
+   "audio_path": "sources/audio/21.m4a",
+   "duration": 410.168896,
+   "order": 28
+  },
+  {
+   "folder": "chapters/0022",
+   "name": "22 · 3-1 五月⑤",
+   "track": 22,
+   "text_only": false,
+   "start": 4.63,
+   "end": 446.25,
+   "audio_path": "sources/audio/22.m4a",
+   "duration": 449.944688,
+   "order": 29
+  },
+  {
+   "folder": "chapters/0023",
+   "name": "23 · 3-1 五月⑥",
+   "track": 23,
+   "text_only": false,
+   "start": 7.88,
+   "end": 248.31,
+   "audio_path": "sources/audio/23.m4a",
+   "duration": 253.434208,
+   "order": 30
+  },
+  {
+   "folder": "chapters/0024",
+   "name": "24 · 3-1 五月⑦",
+   "track": 24,
+   "text_only": false,
+   "start": 6.62,
+   "end": 479.257,
+   "audio_path": "sources/audio/24.m4a",
+   "duration": 480.200292,
+   "order": 31
+  },
+  {
+   "name": "无对应录音 · 第24轨补读 · 第三章 阿雪口述实录 / 五月",
+   "text_only": true,
+   "order": 32,
+   "folder": "chapters/0065"
+  },
+  {
+   "folder": "chapters/0025",
+   "name": "25 · 3-1 五月⑧",
+   "track": 25,
+   "text_only": false,
+   "start": 6.14,
+   "end": 434.21,
+   "audio_path": "sources/audio/25.m4a",
+   "duration": 434.375708,
+   "order": 33
+  },
+  {
+   "folder": "chapters/0026",
+   "name": "26 · 3-2 もう一ぺん人間に①",
+   "track": 26,
+   "text_only": false,
+   "start": 0.86,
+   "end": 542.2,
+   "audio_path": "sources/audio/26.m4a",
+   "duration": 542.244,
+   "order": 34
+  },
+  {
+   "folder": "chapters/0027",
+   "name": "27 · 3-2 もう一ぺん人間に②",
+   "track": 27,
+   "text_only": false,
+   "start": 5.7,
+   "end": 364.03,
+   "audio_path": "sources/audio/27.m4a",
+   "duration": 364.077292,
+   "order": 35
+  },
+  {
+   "folder": "chapters/0028",
+   "name": "28 · 3-2 もう一ぺん人間に③",
+   "track": 28,
+   "text_only": false,
+   "start": 6.74,
+   "end": 433.559,
+   "audio_path": "sources/audio/28.m4a",
+   "duration": 434.201563,
+   "order": 36
+  },
+  {
+   "folder": "chapters/0029",
+   "name": "29 · 3-2 もう一ぺん人間に④",
+   "track": 29,
+   "text_only": false,
+   "start": 5.62,
+   "end": 422.843,
+   "audio_path": "sources/audio/29.m4a",
+   "duration": 423.701333,
+   "order": 37
+  },
+  {
+   "name": "无对应录音 · 第29轨补读 · 再做一回人",
+   "text_only": true,
+   "order": 38,
+   "folder": "chapters/0066"
+  },
+  {
+   "folder": "chapters/0030",
+   "name": "30 · 3-2 もう一ぺん人間に⑤",
+   "track": 30,
+   "text_only": false,
+   "start": 7.22,
+   "end": 445.783,
+   "audio_path": "sources/audio/30.m4a",
+   "duration": 446.473292,
+   "order": 39
+  },
+  {
+   "name": "无对应录音 · 第30轨补读 · 第四章 天上的鱼 / 九龙权现大人",
+   "text_only": true,
+   "order": 40,
+   "folder": "chapters/0067"
+  },
+  {
+   "folder": "chapters/0031",
+   "name": "31 · 4-1 九竜権現さま①",
+   "track": 31,
+   "text_only": false,
+   "start": 0.52,
+   "end": 467.475,
+   "audio_path": "sources/audio/31.m4a",
+   "duration": 471.608896,
+   "order": 41
+  },
+  {
+   "folder": "chapters/0032",
+   "name": "32 · 4-1 九竜権現さま②",
+   "track": 32,
+   "text_only": false,
+   "start": 4.98,
+   "end": 397.181,
+   "audio_path": "sources/audio/32.m4a",
+   "duration": 399.603813,
+   "order": 42
+  },
+  {
+   "folder": "chapters/0033",
+   "name": "33 · 4-1 九竜権現さま③",
+   "track": 33,
+   "text_only": false,
+   "start": 6.85,
+   "end": 546.92,
+   "audio_path": "sources/audio/33.m4a",
+   "duration": 546.969271,
+   "order": 43
+  },
+  {
+   "name": "无对应录音 · 第33轨补读 · 第四章 天上的鱼 / 九龙权现大人",
+   "text_only": true,
+   "order": 44,
+   "folder": "chapters/0068"
+  },
+  {
+   "folder": "chapters/0034",
+   "name": "34 · 4-1 九竜権現さま④",
+   "track": 34,
+   "text_only": false,
+   "start": 6.07,
+   "end": 536.42,
+   "audio_path": "sources/audio/34.m4a",
+   "duration": 539.237021,
+   "order": 45
+  },
+  {
+   "name": "无对应录音 · 第34轨补读 · 第四章 天上的鱼 / 九龙权现大人",
+   "text_only": true,
+   "order": 46,
+   "folder": "chapters/0069"
+  },
+  {
+   "folder": "chapters/0035",
+   "name": "35 · 4-1 九竜権現さま⑥",
+   "track": 35,
+   "text_only": false,
+   "start": 6.66,
+   "end": 401.29,
+   "audio_path": "sources/audio/35.m4a",
+   "duration": 404.839917,
+   "order": 47
+  },
+  {
+   "folder": "chapters/0036",
+   "name": "36 · 4-1 九竜権現さま⑦",
+   "track": 36,
+   "text_only": false,
+   "start": 6.97,
+   "end": 529.59,
+   "audio_path": "sources/audio/36.m4a",
+   "duration": 532.967625,
+   "order": 48
+  },
+  {
+   "folder": "chapters/0037",
+   "name": "37 · 4-2 海石①",
+   "track": 37,
+   "text_only": false,
+   "start": 2.45,
+   "end": 451.66,
+   "audio_path": "sources/audio/37.m4a",
+   "duration": 453.369625,
+   "order": 49
+  },
+  {
+   "folder": "chapters/0038",
+   "name": "38 · 4-2 海石②",
+   "track": 38,
+   "text_only": false,
+   "start": 6.03,
+   "end": 459.2,
+   "audio_path": "sources/audio/38.m4a",
+   "duration": 459.244271,
+   "order": 50
+  },
+  {
+   "name": "无对应录音 · 第38轨补读 · 海石",
+   "text_only": true,
+   "order": 51,
+   "folder": "chapters/0070"
+  },
+  {
+   "folder": "chapters/0039",
+   "name": "39 · 4-2 海石④",
+   "track": 39,
+   "text_only": false,
+   "start": 5.56,
+   "end": 473.95,
+   "audio_path": "sources/audio/39.m4a",
+   "duration": 476.868229,
+   "order": 52
+  },
+  {
+   "name": "无对应录音 · 第39轨补读 · 海石",
+   "text_only": true,
+   "order": 53,
+   "folder": "chapters/0071"
+  },
+  {
+   "folder": "chapters/0040",
+   "name": "40 · 5-1 潮を吸う岬①",
+   "track": 40,
+   "text_only": false,
+   "start": 0.51,
+   "end": 444.31,
+   "audio_path": "sources/audio/40.m4a",
+   "duration": 446.473292,
+   "order": 54
+  },
+  {
+   "folder": "chapters/0041",
+   "name": "41 · 5-1 潮を吸う岬②",
+   "track": 41,
+   "text_only": false,
+   "start": 5.12,
+   "end": 446.842,
+   "audio_path": "sources/audio/41.m4a",
+   "duration": 448.702417,
+   "order": 55
+  },
+  {
+   "name": "无对应录音 · 第41轨补读 · 第五章 地上的鱼 / 吮吸潮水的海岬",
+   "text_only": true,
+   "order": 56,
+   "folder": "chapters/0072"
+  },
+  {
+   "folder": "chapters/0042",
+   "name": "42 · 5-1 潮を吸う岬③",
+   "track": 42,
+   "text_only": false,
+   "start": 6.75,
+   "end": 442.41,
+   "audio_path": "sources/audio/42.m4a",
+   "duration": 445.103313,
+   "order": 57
+  },
+  {
+   "folder": "chapters/0043",
+   "name": "43 · 5-2 さまよいの旗",
+   "track": 43,
+   "text_only": false,
+   "start": 0.88,
+   "end": 400.29,
+   "audio_path": "sources/audio/43.m4a",
+   "duration": 403.504771,
+   "order": 58
+  },
+  {
+   "name": "无对应录音 · 第43轨补读 · 彷徨的旗帜",
+   "text_only": true,
+   "order": 59,
+   "folder": "chapters/0073"
+  },
+  {
+   "folder": "chapters/0044",
+   "name": "44 · 5-3 草の親",
+   "track": 44,
+   "text_only": false,
+   "start": 1.28,
+   "end": 1348.14,
+   "audio_path": "sources/audio/44.m4a",
+   "duration": 1350.971792,
+   "order": 60
+  },
+  {
+   "name": "无对应录音 · 第44轨补读 · 草的双亲",
+   "text_only": true,
+   "order": 61,
+   "folder": "chapters/0074"
+  },
+  {
+   "folder": "chapters/0045",
+   "name": "45 · 6-1 春①",
+   "track": 45,
+   "text_only": false,
+   "start": 0.97,
+   "end": 449.6,
+   "audio_path": "sources/audio/45.m4a",
+   "duration": 449.642813,
+   "order": 62
+  },
+  {
+   "folder": "chapters/0046",
+   "name": "46 · 6-1 春②",
+   "track": 46,
+   "text_only": false,
+   "start": 5.86,
+   "end": 352.34,
+   "audio_path": "sources/audio/46.m4a",
+   "duration": 354.510667,
+   "order": 63
+  },
+  {
+   "folder": "chapters/0047",
+   "name": "47 · 6-2 わが故郷と『会社』の歴史①",
+   "track": 47,
+   "text_only": false,
+   "start": 0.67,
+   "end": 377.95,
+   "audio_path": "sources/audio/47.m4a",
+   "duration": 379.704313,
+   "order": 64
+  },
+  {
+   "name": "无对应录音 · 第47轨补读 · 我的故乡与“公司”的历史",
+   "text_only": true,
+   "order": 65,
+   "folder": "chapters/0075"
+  },
+  {
+   "folder": "chapters/0048",
+   "name": "48 · 6-2 わが故郷と『会社』の歴史②",
+   "track": 48,
+   "text_only": false,
+   "start": 6.6,
+   "end": 485.88,
+   "audio_path": "sources/audio/48.m4a",
+   "duration": 487.839646,
+   "order": 66
+  },
+  {
+   "name": "无对应录音 · 第48轨补读 · 第七章 昭和四十三年 / 水俣病对策市民会议",
+   "text_only": true,
+   "order": 67,
+   "folder": "chapters/0076"
+  },
+  {
+   "folder": "chapters/0049",
+   "name": "49 · 7-1 水俣病対策市民会議①",
+   "track": 49,
+   "text_only": false,
+   "start": 1.11,
+   "end": 477.59,
+   "audio_path": "sources/audio/49.m4a",
+   "duration": 479.167,
+   "order": 68
+  },
+  {
+   "folder": "chapters/0050",
+   "name": "50 · 7-1 水俣病対策市民会議②",
+   "track": 50,
+   "text_only": false,
+   "start": 5.29,
+   "end": 514.22,
+   "audio_path": "sources/audio/50.m4a",
+   "duration": 516.168,
+   "order": 69
+  },
+  {
+   "folder": "chapters/0051",
+   "name": "51 · 7-1 水俣病対策市民会議③",
+   "track": 51,
+   "text_only": false,
+   "start": 6.58,
+   "end": 547.23,
+   "audio_path": "sources/audio/51.m4a",
+   "duration": 548.374063,
+   "order": 70
+  },
+  {
+   "name": "无对应录音 · 第51轨补读 · 第七章 昭和四十三年 / 水俣病对策市民会议",
+   "text_only": true,
+   "order": 71,
+   "folder": "chapters/0077"
+  },
+  {
+   "folder": "chapters/0052",
+   "name": "52 · 7-2 いのちの契約書①",
+   "track": 52,
+   "text_only": false,
+   "start": 0.57,
+   "end": 520.75,
+   "audio_path": "sources/audio/52.m4a",
+   "duration": 522.100688,
+   "order": 72
+  },
+  {
+   "folder": "chapters/0053",
+   "name": "53 · 7-2 いのちの契約書②",
+   "track": 53,
+   "text_only": false,
+   "start": 2.15,
+   "end": 535.15,
+   "audio_path": "sources/audio/53.m4a",
+   "duration": 537.170438,
+   "order": 73
+  },
+  {
+   "name": "无对应录音 · 第53轨补读 · 生命的契约书",
+   "text_only": true,
+   "order": 74,
+   "folder": "chapters/0078"
+  },
+  {
+   "folder": "chapters/0054",
+   "name": "54 · 7-2 いのちの契約書③",
+   "track": 54,
+   "text_only": false,
+   "start": 4.46,
+   "end": 634.43,
+   "audio_path": "sources/audio/54.m4a",
+   "duration": 636.273208,
+   "order": 75
+  },
+  {
+   "name": "无对应录音 · 第54轨补读 · 生命的契约书",
+   "text_only": true,
+   "order": 76,
+   "folder": "chapters/0079"
+  },
+  {
+   "folder": "chapters/0055",
+   "name": "55 · 7-3 てんのうへいかばんざい",
+   "track": 55,
+   "text_only": false,
+   "start": 0.68,
+   "end": 664.3,
+   "audio_path": "sources/audio/55.m4a",
+   "duration": 666.110854,
+   "order": 77
+  },
+  {
+   "name": "无对应录音 · 第55轨补读 · 天皇陛下万岁",
+   "text_only": true,
+   "order": 78,
+   "folder": "chapters/0080"
+  },
+  {
+   "folder": "chapters/0056",
+   "name": "56 · 7-4 満ち潮",
+   "track": 56,
+   "text_only": false,
+   "start": 0.59,
+   "end": 560.11,
+   "audio_path": "sources/audio/56.m4a",
+   "duration": 562.039021,
+   "order": 79
+  },
+  {
+   "name": "无对应录音 · 第56轨补读 · 涨潮",
+   "text_only": true,
+   "order": 80,
+   "folder": "chapters/0081"
+  },
+  {
+   "folder": "chapters/0057",
+   "name": "57 · 8 あとがき",
+   "track": 57,
+   "text_only": false,
+   "start": 0.45,
+   "end": 654.8,
+   "audio_path": "sources/audio/57.m4a",
+   "duration": 657.136333,
+   "order": 81
+  },
+  {
+   "name": "无对应录音 · 第57轨补读 · 后记",
+   "text_only": true,
+   "order": 82,
+   "folder": "chapters/0082"
+  },
+  {
+   "name": "无对应录音 · 第57轨补读 · 改稿之际",
+   "text_only": true,
+   "order": 83,
+   "folder": "chapters/0083"
+  },
+  {
+   "name": "无对应录音 · 第57轨补读 · 资料 · 契约书",
+   "text_only": true,
+   "order": 84,
+   "folder": "chapters/0084"
+  },
+  {
+   "name": "纯文字 · 原书目录",
+   "text_only": true,
+   "order": 85,
+   "folder": "chapters/0085"
+  }
+ ],
+ "duration": 33238.024,
+ "subtitle_count": 4327,
+ "status": "bilingual_ready",
+ "summary": {
+  "reading_parts": 85,
+  "audio_tracks": 57,
+  "russian_blocks": 1924,
+  "chinese_blocks": 1924,
+  "timed_cues": 3357,
+  "text_only_cues": 970,
+  "original_ruby": 458
+ },
+ "message": "AI 初译，待人工校对。录音自动对齐，未匹配文字另列。",
+ "draft_sha256": "5d3f22b9dad9d67765d5eac30be873a4c5440a514606eb6e0120e9d746fd276c"
+}

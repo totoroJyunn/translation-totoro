@@ -1,18 +1,27 @@
 # macOS
 .DS_Store
 
+# 工作台在每回旁保留的本机字幕备份
+.subtitle-backups/
+
 # 视频文件
-*.mp4
-*.MP4
-*.mov
-*.MOV
-*.mkv
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+*.[aA][vV][iI]
+*.[fF][lL][vV]
+*.[tT][sS]
 
 # 音频文件
-*.mp3
-*.m4a
-*.m4b
-*.wav
+*.[mM][pP]3
+*.[mM]4[aA]
+*.[mM]4[bB]
+*.[wW][aA][vV]
+*.[fF][lL][aA][cC]
+*.[aA][aA][cC]
+*.[oO][gG][gG]
+*.[oO][pP][uU][sS]
 
 # 电子书
 *.epub
@@ -21,3 +30,7 @@
 # Python
 .venv/
 __pycache__/
+
+# 校对版电子书，仅跟踪这两个成品
+!/Personal-Reading/阿依努神谣集/阿依努神谣集.epub
+!/Personal-Reading/阿依努神谣集/阿依努神谣集（中日对照）.epub

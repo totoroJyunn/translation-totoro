@@ -1,0 +1,639 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "name": "对照底稿.json",
+   "size": 1247801,
+   "path": "sources/对照底稿.json",
+   "sha256": "5d3f22b9dad9d67765d5eac30be873a4c5440a514606eb6e0120e9d746fd276c",
+   "role": "reference",
+   "language": "zh",
+   "id": "e3fed92c4be3584db0e008498e7ebf49",
+   "added_at": "2026-12-29T00:07:24.216928+00:00"
+  },
+  {
+   "name": "苦海浄土 わが水俣病.epub",
+   "size": 254517,
+   "path": "sources/original.epub",
+   "sha256": "0728cbcabe1389bedcd1b1c08c773582172e6e141b5fdd208233aa15f488f33c",
+   "role": "original",
+   "language": "ja",
+   "id": "f96bca1bb98b5c8f86cce354879b9eb2",
+   "added_at": "2026-12-29T00:07:24.224637+00:00"
+  },
+  {
+   "name": "01 - 1-1  山中九平少年①.m4a",
+   "size": 15512941,
+   "path": "sources/originals/01.m4a",
+   "sha256": "af5ed40e1854064e6409b8b4d35eb48e204d37d96964cf32553ebfaf2e551a83",
+   "role": "audio",
+   "language": "ja",
+   "id": "267835060ffe5676b404e96635a26745",
+   "added_at": "2026-12-29T00:07:24.255702+00:00"
+  },
+  {
+   "name": "第 01 轨（去尾部静音）.m4a",
+   "size": 15443062,
+   "path": "sources/audio/01.m4a",
+   "sha256": "9770e32cf406ca6671d22e320f93886bd6a5baa716ac3505db65649b8a05a04e",
+   "role": "audio",
+   "language": "ja",
+   "id": "e54000bbe2b357a1b5e936f71d81ae88",
+   "added_at": "2026-12-29T00:07:24.274861+00:00",
+   "derived_from": "sources/originals/01.m4a"
+  },
+  {
+   "name": "02 - 1-1  山中九平少年②.m4a",
+   "size": 14350628,
+   "path": "sources/originals/02.m4a",
+   "sha256": "675041511154f1b738c914edaee440d2128a9f7b08e3f652d256f614bc647cf9",
+   "role": "audio",
+   "language": "ja",
+   "id": "9a152f531c195e42a1d9b8e26743e2b3",
+   "added_at": "2026-12-29T00:07:24.317954+00:00"
+  },
+  {
+   "name": "第 02 轨（去尾部静音）.m4a",
+   "size": 14280719,
+   "path": "sources/audio/02.m4a",
+   "sha256": "dcc2ff083521fef5ff57d7beed8b7be7c71c20a5ab14760ff2ec67e00b6666d6",
+   "role": "audio",
+   "language": "ja",
+   "id": "85a00f043928569a8818f2482bb3952a",
+   "added_at": "2026-12-29T00:07:24.334075+00:00",
+   "derived_from": "sources/originals/02.m4a"
+  },
+  {
+   "name": "03 - 1-1  山中九平少年③.m4a",
+   "size": 15577540,
+   "path": "sources/originals/03.m4a",
+   "sha256": "2bc0c437a38736ebb257371af310cd406607e7ae695f10773ddead753cd05ad7",
+   "role": "audio",
+   "language": "ja",
+   "id": "ace2a3e9380954b9a17c9c01ce6648d3",
+   "added_at": "2026-12-29T00:07:24.377340+00:00"
+  },
+  {
+   "name": "第 03 轨（去尾部静音）.m4a",
+   "size": 15507554,
+   "path": "sources/audio/03.m4a",
+   "sha256": "f9626061c1b7c17c298b1e8a3ac8165e1dcbf3745f544714fc03e5fa50609dd9",
+   "role": "audio",
+   "language": "ja",
+   "id": "5db873b0253c5ccab3d63bedf14c8d34",
+   "added_at": "2026-12-29T00:07:24.395603+00:00",
+   "derived_from": "sources/originals/03.m4a"
+  },
+  {
+   "name": "04 - 1-2   四十四号患者.m4a",
+   "size": 8811303,
+   "path": "sources/audio/04.m4a",
+   "sha256": "01fa5abc2c65e9c7951c9c80151d4a19a7bbce8c7d5ce2618647fd8959bb365f",
+   "role": "audio",
+   "language": "ja",
+   "id": "993275f8414b574caa8b4566b0b63972",
+   "added_at": "2026-12-29T00:07:24.435605+00:00"
+  },
+  {
+   "name": "05 - 1-3  死旗①    (概要欄必読).m4a",
+   "size": 16586823,
+   "path": "sources/audio/05.m4a",
+   "sha256": "ba84fdffbffa0926ab58f5513561a3efe61066696e683f1108966749b30112b1",
+   "role": "audio",
+   "language": "ja",
+   "id": "8a04d55f4b545903babb0aec0e691c53",
+   "added_at": "2026-12-29T00:07:24.481494+00:00"
+  },
+  {
+   "name": "06 - 1-3  死旗②.m4a",
+   "size": 16636271,
+   "path": "sources/audio/06.m4a",
+   "sha256": "65a267b5a96ca5e50a663efbbcc79d86e5ea99e8cc84040fa13a60b9f0b1ef8d",
+   "role": "audio",
+   "language": "ja",
+   "id": "22230dc63b77591bb7e4034f3d11d177",
+   "added_at": "2026-12-29T00:07:24.529721+00:00"
+  },
+  {
+   "name": "07 - 1-3  死旗③.m4a",
+   "size": 12978550,
+   "path": "sources/audio/07.m4a",
+   "sha256": "2bcc3caf6976f7a51d135d5da4f4f103860ff3ce1c9f833bc78c81f1bb130189",
+   "role": "audio",
+   "language": "ja",
+   "id": "1f9c4bd36b485eaa87e635cdbee2254f",
+   "added_at": "2026-12-29T00:07:24.574923+00:00"
+  },
+  {
+   "name": "08 - 2-1  舟の墓場①.m4a",
+   "size": 9567290,
+   "path": "sources/audio/08.m4a",
+   "sha256": "93c603c5ac331013580e8dbcbfbe3d8c00fe142597d4c75966d8fe653b963eeb",
+   "role": "audio",
+   "language": "ja",
+   "id": "bfb8708dcc525d01bc9002cd19e29315",
+   "added_at": "2026-12-29T00:07:24.614927+00:00"
+  },
+  {
+   "name": "09 - 2-1  舟の墓場②.m4a",
+   "size": 9239461,
+   "path": "sources/audio/09.m4a",
+   "sha256": "60487ac94394d5c2c8b2398df42e418dd5f51e1006fa0a58360158cf7bfc7b28",
+   "role": "audio",
+   "language": "ja",
+   "id": "98f911a29deb5c548399b826309ad3bd",
+   "added_at": "2026-12-29T00:07:24.665069+00:00"
+  },
+  {
+   "name": "10 - 2-1 舟の墓場③.m4a",
+   "size": 9124145,
+   "path": "sources/audio/10.m4a",
+   "sha256": "0274cb2d36085fc7c6c5efea27ab625516fdc0ff10bccfa27815566dc031e086",
+   "role": "audio",
+   "language": "ja",
+   "id": "f4bf2ea6905b58ffb519e77342d80e65",
+   "added_at": "2026-12-29T00:07:24.708099+00:00"
+  },
+  {
+   "name": "11 - 2-1 舟の墓場④.m4a",
+   "size": 12526565,
+   "path": "sources/audio/11.m4a",
+   "sha256": "421d407b9237b3e4fd5ecd2d02cdfbfb3443b5dc00ab327a460400ff55b6130e",
+   "role": "audio",
+   "language": "ja",
+   "id": "f8a651d4ca0a5dd295f73a8c0b7076a6",
+   "added_at": "2026-12-29T00:07:24.750280+00:00"
+  },
+  {
+   "name": "12 - 2-2  昭和34年11月2日①.m4a",
+   "size": 10034926,
+   "path": "sources/audio/12.m4a",
+   "sha256": "bce23da7a5a38aee2f08734148c38ac0844f2f2d4e8730c20cc93ff1acc932f1",
+   "role": "audio",
+   "language": "ja",
+   "id": "66691c472f7f5e1a8e6e6fff49a7dbb6",
+   "added_at": "2026-12-29T00:07:24.790767+00:00"
+  },
+  {
+   "name": "13 - 2-2 昭和34年11月2日②.m4a",
+   "size": 11153014,
+   "path": "sources/audio/13.m4a",
+   "sha256": "c02bba343add5955b610a2e5117009f653f8c06d175ca5d680937364a0a4b699",
+   "role": "audio",
+   "language": "ja",
+   "id": "4e211a27597f5a69a946aa0dbe704c3a",
+   "added_at": "2026-12-29T00:07:24.833175+00:00"
+  },
+  {
+   "name": "14 - 2-2 昭和34年11月2日③.m4a",
+   "size": 9899162,
+   "path": "sources/audio/14.m4a",
+   "sha256": "127ba6e6ef030621afd2a50d4bfcc2f65f2f9e418359c551fba11b13542cc004",
+   "role": "audio",
+   "language": "ja",
+   "id": "29a494acce0b5f848184be203d3b245a",
+   "added_at": "2026-12-29T00:07:24.873343+00:00"
+  },
+  {
+   "name": "15 - 2-3 空へ泥を投げるとき①.m4a",
+   "size": 9447173,
+   "path": "sources/audio/15.m4a",
+   "sha256": "bf46aa354efbec8658a1ae8d451b07327b2895f26da07adf026d099f329613aa",
+   "role": "audio",
+   "language": "ja",
+   "id": "b584085f673f5f5a9c59f79b9a2fe45e",
+   "added_at": "2026-12-29T00:07:24.918826+00:00"
+  },
+  {
+   "name": "16 - 2-3 空へ泥を投げるとき②.m4a",
+   "size": 8375604,
+   "path": "sources/audio/16.m4a",
+   "sha256": "eced698dcf4e405152bada7a976bebdb87d9a943f5261589862d3df73312859b",
+   "role": "audio",
+   "language": "ja",
+   "id": "c342e29428a4580fa8d1e482ae5dfb39",
+   "added_at": "2026-12-29T00:07:24.957156+00:00"
+  },
+  {
+   "name": "17 - 2-3  空へ泥を投げるとき③.m4a",
+   "size": 8478107,
+   "path": "sources/audio/17.m4a",
+   "sha256": "bd0debba3fee3e057ed5fcdefc5dc1a132f4b6debb6cc677490b51cce547f367",
+   "role": "audio",
+   "language": "ja",
+   "id": "c91e40749db35783b3ffcadf2e1ee124",
+   "added_at": "2026-12-29T00:07:24.996266+00:00"
+  },
+  {
+   "name": "18 - 3-1  五月①.m4a",
+   "size": 8909147,
+   "path": "sources/audio/18.m4a",
+   "sha256": "e2a5fefe31160e6a8fb34cdef7602867d67bbcbb1021bbead4225b881b58a272",
+   "role": "audio",
+   "language": "ja",
+   "id": "16b88197c2725425bea20514ca9620d7",
+   "added_at": "2026-12-29T00:07:25.035484+00:00"
+  },
+  {
+   "name": "19 - 3-1 五月②.m4a",
+   "size": 7741741,
+   "path": "sources/audio/19.m4a",
+   "sha256": "7e0a9a13f5b2ade03e90f24d87a85262b67925a1b9044f70eb23eadb004d97c4",
+   "role": "audio",
+   "language": "ja",
+   "id": "3b0853996bd35569a7191f1085e134ea",
+   "added_at": "2026-12-29T00:07:25.072873+00:00"
+  },
+  {
+   "name": "20 - 3-1 五月③（概要欄必読）.m4a",
+   "size": 7242192,
+   "path": "sources/audio/20.m4a",
+   "sha256": "be5b4287eb52fc4ed862af113255a0b4428280f106361135c35cddf189b7cb7f",
+   "role": "audio",
+   "language": "ja",
+   "id": "cf18795d1b6655808c93e92a5501d77c",
+   "added_at": "2026-12-29T00:07:25.115686+00:00"
+  },
+  {
+   "name": "21 - 3-1 五月④.m4a",
+   "size": 6117041,
+   "path": "sources/audio/21.m4a",
+   "sha256": "978d030bdefe80c44dc5d04b5f694d0a8923a9c34d5516ecfc4f21c6855d65d3",
+   "role": "audio",
+   "language": "ja",
+   "id": "714bc1f2e445534cbcdab29ded250281",
+   "added_at": "2026-12-29T00:07:25.152379+00:00"
+  },
+  {
+   "name": "22 - 3-1 五月⑤.m4a",
+   "size": 6739728,
+   "path": "sources/audio/22.m4a",
+   "sha256": "0af085b1f72fc4bf6f8d185f70a2fb07ac9dc2bc7b14245e1d1febb7d8b42426",
+   "role": "audio",
+   "language": "ja",
+   "id": "14759ab06e815350aec479ef22577570",
+   "added_at": "2026-12-29T00:07:25.188915+00:00"
+  },
+  {
+   "name": "23 - 3-1  五月⑥.m4a",
+   "size": 3798721,
+   "path": "sources/audio/23.m4a",
+   "sha256": "aae5000a14ddf4ad891c29bfd513594eb31d5cf6e8d3c58acc7890a24b4043d7",
+   "role": "audio",
+   "language": "ja",
+   "id": "8dd89825843b52478316f0eebe8f158c",
+   "added_at": "2026-12-29T00:07:25.223131+00:00"
+  },
+  {
+   "name": "24 - 3-1  五月⑦.m4a",
+   "size": 7119065,
+   "path": "sources/audio/24.m4a",
+   "sha256": "b2b8751325f12ea04c3be9cbc7c160d9ade5414107f833c0d271a307500a1f5a",
+   "role": "audio",
+   "language": "ja",
+   "id": "d391630680465c2fa049c67b0ee98504",
+   "added_at": "2026-12-29T00:07:25.260482+00:00"
+  },
+  {
+   "name": "25 - 3-1 五月⑧.m4a",
+   "size": 6399509,
+   "path": "sources/audio/25.m4a",
+   "sha256": "4a31a22b469824c2ad7a9d76fe0e2f8ce17fa2e0e274646d5bb364fb164cf4b9",
+   "role": "audio",
+   "language": "ja",
+   "id": "5f8eb87803ef5afa9640ed583d9287b8",
+   "added_at": "2026-12-29T00:07:25.311184+00:00"
+  },
+  {
+   "name": "26 - 3-2  もう一ぺん人間に①.m4a",
+   "size": 8093708,
+   "path": "sources/audio/26.m4a",
+   "sha256": "ea7929bf23266660f7674816bbbcd75ac401c2231e9e7a442edada19f367f9fb",
+   "role": "audio",
+   "language": "ja",
+   "id": "ec96fae6136c5ecfa7be435be391a57c",
+   "added_at": "2026-12-29T00:07:25.350316+00:00"
+  },
+  {
+   "name": "27 - 3-2  もう一ぺん人間に②.m4a",
+   "size": 5460334,
+   "path": "sources/audio/27.m4a",
+   "sha256": "0e318398ad8e106a0cf53ef76cf8cd2dfc84c9f519aae7d0d241d6762a15af82",
+   "role": "audio",
+   "language": "ja",
+   "id": "a16d2914913756f1a97ca57b9bdf4a6d",
+   "added_at": "2026-12-29T00:07:25.384578+00:00"
+  },
+  {
+   "name": "28 - 3-2  もう一ぺん人間に③.m4a",
+   "size": 6501885,
+   "path": "sources/audio/28.m4a",
+   "sha256": "8692866f2a344b3d4a33658c7e3a4dbe044a169864b0fe154fbc4dc9416f6ac2",
+   "role": "audio",
+   "language": "ja",
+   "id": "b819eb71a7f15c9b8baaba3bd2e09c47",
+   "added_at": "2026-12-29T00:07:25.425210+00:00"
+  },
+  {
+   "name": "29 - 3-2  もう一ぺん人間に④.m4a",
+   "size": 6547039,
+   "path": "sources/originals/29.m4a",
+   "sha256": "ff7ca6a379d68fff365a02fd3690cb7b68415a73444e6d549fc5e0de01ec5b6c",
+   "role": "audio",
+   "language": "ja",
+   "id": "44534b76e61755eda759ecb3fe8f8f9c",
+   "added_at": "2026-12-29T00:07:25.460925+00:00"
+  },
+  {
+   "name": "第 29 轨（去尾部重复）.m4a",
+   "size": 6362582,
+   "path": "sources/audio/29.m4a",
+   "sha256": "d26dca259bf9e598568aee5247c8ee3ca76ba434c09e8d545680dd57617203c9",
+   "role": "audio",
+   "language": "ja",
+   "id": "bf948284182c5a2095b3add0b173e9e6",
+   "added_at": "2026-12-29T00:07:25.470424+00:00",
+   "derived_from": "sources/originals/29.m4a"
+  },
+  {
+   "name": "30 - 3-2  もう一ぺん人間に⑤.m4a",
+   "size": 6687069,
+   "path": "sources/audio/30.m4a",
+   "sha256": "1edb42fc67572aa97232d95eb72a2a5bbb67ff1b6d7f409b57748f7fe388835e",
+   "role": "audio",
+   "language": "ja",
+   "id": "9d807b5c30495738b6d3164f02f01ad3",
+   "added_at": "2026-12-29T00:07:25.507612+00:00"
+  },
+  {
+   "name": "31 - 4-1  九竜権現さま①   （撮影　桑原史成）.m4a",
+   "size": 7072544,
+   "path": "sources/audio/31.m4a",
+   "sha256": "a6e0e1f1b0c22759d4bf820d0299a18deefe342c9c4c043ebc6d5c16d241a98f",
+   "role": "audio",
+   "language": "ja",
+   "id": "862742f818665c71a77791b3b32a3c55",
+   "added_at": "2026-12-29T00:07:25.544301+00:00"
+  },
+  {
+   "name": "32 - 4-1  九竜権現さま② 　　（撮影　桑原史成）.m4a",
+   "size": 6008470,
+   "path": "sources/audio/32.m4a",
+   "sha256": "b94e9acea4bb300d051377da166e2cdae6528ba70b1603a694e71fbee90e0b9e",
+   "role": "audio",
+   "language": "ja",
+   "id": "5d82a9c25e5e5b16877c686e58fb0c73",
+   "added_at": "2026-12-29T00:07:25.579760+00:00"
+  },
+  {
+   "name": "33 - 4-1  九竜権現さま③ （撮影　桑原史成）.m4a",
+   "size": 8205768,
+   "path": "sources/audio/33.m4a",
+   "sha256": "d2abc1353ec8f2bb75caa56c480b3623f963ce70bdbb4353571c3c740bf032a6",
+   "role": "audio",
+   "language": "ja",
+   "id": "1e2fc78fd48154cbb3ea855d749b6b4d",
+   "added_at": "2026-12-29T00:07:25.618176+00:00"
+  },
+  {
+   "name": "34 - 4-1  九竜権現さま④ 　　（撮影　桑原史成）.m4a",
+   "size": 8060061,
+   "path": "sources/audio/34.m4a",
+   "sha256": "a1d9af442d152ad1e2c731e16b761a2cc9453f5a257329bd91215aeaf901ac5c",
+   "role": "audio",
+   "language": "ja",
+   "id": "706e33cd492a51c1b20b5c8854cb4522",
+   "added_at": "2026-12-29T00:07:25.655296+00:00"
+  },
+  {
+   "name": "35 - 4-1  九竜権現さま⑥ （撮影　　桑原史成）.m4a",
+   "size": 6053535,
+   "path": "sources/audio/35.m4a",
+   "sha256": "8574433e424b197e9ed6882587e34a03bb32dc2ce284f35e38f04960823df39d",
+   "role": "audio",
+   "language": "ja",
+   "id": "f8d802ec4d8e576c9eac8e4788df53ca",
+   "added_at": "2026-12-29T00:07:25.690490+00:00"
+  },
+  {
+   "name": "36 - 4-1  九竜権現さま⑦  （撮影　桑原史成）.m4a",
+   "size": 7971096,
+   "path": "sources/audio/36.m4a",
+   "sha256": "65f0015fba06a07b4d985a73e0946438727f94302fb3ed2e08205101339619c0",
+   "role": "audio",
+   "language": "ja",
+   "id": "27f5c72837085f5db69acf3609721d41",
+   "added_at": "2026-12-29T00:07:25.728344+00:00"
+  },
+  {
+   "name": "37 - 4-2  海石① （撮影　桑原史成）.m4a",
+   "size": 6822812,
+   "path": "sources/audio/37.m4a",
+   "sha256": "4c6a83bf6814c3c64ca8976b89186c7b6d15bc57417d0ed29f4c30782e2fb038",
+   "role": "audio",
+   "language": "ja",
+   "id": "81016d0933915cf2add968c02187ee77",
+   "added_at": "2026-12-29T00:07:25.764484+00:00"
+  },
+  {
+   "name": "38 - 4-2  海石②    （撮影　桑原史成）.m4a",
+   "size": 6888689,
+   "path": "sources/audio/38.m4a",
+   "sha256": "86e30cc65104dd3fb4a508cfebe4de1c5c9e9c6039f95ec5f1be56a7a9e3f89e",
+   "role": "audio",
+   "language": "ja",
+   "id": "033dfb797f6c5719a2e3e8f8850cfbee",
+   "added_at": "2026-12-29T00:07:25.798492+00:00"
+  },
+  {
+   "name": "39 - 4-2  海石④  （撮影　桑原史成）.m4a",
+   "size": 7077659,
+   "path": "sources/audio/39.m4a",
+   "sha256": "057b5d57dbe5d530d0609490b02f8d5c68ab91d443c8343952589c29938b249a",
+   "role": "audio",
+   "language": "ja",
+   "id": "89d58b5563765c179042c1a6512b57f9",
+   "added_at": "2026-12-29T00:07:25.832951+00:00"
+  },
+  {
+   "name": "40 - 5-1  潮を吸う岬① （撮影　桑原史成）.m4a",
+   "size": 6881446,
+   "path": "sources/audio/40.m4a",
+   "sha256": "82e35cad33a6d20a0bb088e464b04268c01fd7bbfc12aee1ecbfc7e3e2d1ca4d",
+   "role": "audio",
+   "language": "ja",
+   "id": "9cc50dcebeeb5e27b41582e17dcb16a7",
+   "added_at": "2026-12-29T00:07:25.866716+00:00"
+  },
+  {
+   "name": "41 - 5-1  潮を吸う岬② （撮影　桑原史成）.m4a",
+   "size": 6898003,
+   "path": "sources/audio/41.m4a",
+   "sha256": "77be5dfd998fe78761ad2f29d27d793a0f552a828b7854ef992d94a8e0a04993",
+   "role": "audio",
+   "language": "ja",
+   "id": "4c16f9f77b3b5fb1874257578fb26a4e",
+   "added_at": "2026-12-29T00:07:25.901345+00:00"
+  },
+  {
+   "name": "42 - 5-1  潮を吸う岬③  （撮影　桑原史成）.m4a",
+   "size": 6751478,
+   "path": "sources/audio/42.m4a",
+   "sha256": "e79dc6685616c469edd5a02e1937fda291072e92d75e3d862bba347a3c30948b",
+   "role": "audio",
+   "language": "ja",
+   "id": "f047972f019c59539be029890b357fef",
+   "added_at": "2026-12-29T00:07:25.935414+00:00"
+  },
+  {
+   "name": "43 - 5-2  さまよいの旗（撮影　桑原史成）.m4a",
+   "size": 6245819,
+   "path": "sources/audio/43.m4a",
+   "sha256": "cc9a2c31002a8a4ca518991c4ae4365562d8328407de95bb07b6816d8e129815",
+   "role": "audio",
+   "language": "ja",
+   "id": "6783d2b74cc35ecf817ada4bde2431e5",
+   "added_at": "2026-12-29T00:07:25.968362+00:00"
+  },
+  {
+   "name": "44 - 5-3  草の親　（撮影　桑原史成）.m4a",
+   "size": 20531034,
+   "path": "sources/audio/44.m4a",
+   "sha256": "bf19f20aae2ae7990a4ce92ef9821276cdf3c00c4921092c5de82b4b1a374371",
+   "role": "audio",
+   "language": "ja",
+   "id": "e12d3a3378bb53548f64b40a533552cf",
+   "added_at": "2026-12-29T00:07:26.015488+00:00"
+  },
+  {
+   "name": "45 - 6-1  春①.m4a",
+   "size": 6960480,
+   "path": "sources/audio/45.m4a",
+   "sha256": "87ef02fb4810c18245240f3cf0941c23c08713a577e33cdc12396577e51a1595",
+   "role": "audio",
+   "language": "ja",
+   "id": "672ce4c3a283533d847453be8e70fbc2",
+   "added_at": "2026-12-29T00:07:26.051647+00:00"
+  },
+  {
+   "name": "46 - 6-1  春②.m4a",
+   "size": 5479436,
+   "path": "sources/audio/46.m4a",
+   "sha256": "2196370aa05d47606075da01796ac1348f7e10b44c4b3e807f4cb3c00f9ba3ef",
+   "role": "audio",
+   "language": "ja",
+   "id": "12b381f147a9503db1842474a718e27c",
+   "added_at": "2026-12-29T00:07:26.084658+00:00"
+  },
+  {
+   "name": "47 - 6-2  わが故郷と『会社』の歴史①.m4a",
+   "size": 5897086,
+   "path": "sources/audio/47.m4a",
+   "sha256": "b36015882ed11ffcee55495716bf6daad6da39275f39ab738d195cd76008fe9c",
+   "role": "audio",
+   "language": "ja",
+   "id": "e9732682cb115d34b68b3904c5a8ec92",
+   "added_at": "2026-12-29T00:07:26.116977+00:00"
+  },
+  {
+   "name": "48 - 6-2   わが故郷と『会社』の歴史②.m4a",
+   "size": 7538248,
+   "path": "sources/audio/48.m4a",
+   "sha256": "341d66383d059b52e71a272c8dcacee1a491c5faf12863918e82db482f272cfc",
+   "role": "audio",
+   "language": "ja",
+   "id": "31f76de5b38458d89ea11ad12629e623",
+   "added_at": "2026-12-29T00:07:26.151960+00:00"
+  },
+  {
+   "name": "49 - 7-1  水俣病対策市民会議①.m4a",
+   "size": 7382028,
+   "path": "sources/audio/49.m4a",
+   "sha256": "939ce54138aab906479d67ea7a3968d96acdbee14c7b92b467b2c7a929b9123c",
+   "role": "audio",
+   "language": "ja",
+   "id": "8dd6ce184bab5b3b8653934c52a5833a",
+   "added_at": "2026-12-29T00:07:26.185845+00:00"
+  },
+  {
+   "name": "50 - 7-1 水俣病対策市民会議②.m4a",
+   "size": 7952134,
+   "path": "sources/audio/50.m4a",
+   "sha256": "82c923b5527d4a53773e8052787a7399090c5c8497f98c6c5090716d72b0fd62",
+   "role": "audio",
+   "language": "ja",
+   "id": "9093b780cd715cc0be343b401e929a0c",
+   "added_at": "2026-12-29T00:07:26.220660+00:00"
+  },
+  {
+   "name": "51 - 7-1  水俣病対策市民会議③.m4a",
+   "size": 8321241,
+   "path": "sources/audio/51.m4a",
+   "sha256": "ebbf16a3c43889e867796a9b96a65fb57ac180ed632d95628976c8e2d4397ac1",
+   "role": "audio",
+   "language": "ja",
+   "id": "d209892f2d3750a782c66ef9a13ca27d",
+   "added_at": "2026-12-29T00:07:26.256724+00:00"
+  },
+  {
+   "name": "52 - 7-2  いのちの契約書①.m4a",
+   "size": 7993851,
+   "path": "sources/audio/52.m4a",
+   "sha256": "6df9bc117776b8421672aae68e7bfd7f9dd9ef62668dfdb30d6813ec5bc7a293",
+   "role": "audio",
+   "language": "ja",
+   "id": "0c8fc53e4c3355e48967ca7d58e8b885",
+   "added_at": "2026-12-29T00:07:26.292637+00:00"
+  },
+  {
+   "name": "53 - 7-2  いのちの契約書②.m4a",
+   "size": 8202599,
+   "path": "sources/audio/53.m4a",
+   "sha256": "8fa442f85b9fdd76dfd88f3ee2520e002c3e692ff4a408c88adcfdb0ed744160",
+   "role": "audio",
+   "language": "ja",
+   "id": "8d277bcb454c5bcc84d2fb81ddb0748a",
+   "added_at": "2026-12-29T00:07:26.328349+00:00"
+  },
+  {
+   "name": "54 - 7-2  いのちの契約書③.m4a",
+   "size": 9731386,
+   "path": "sources/audio/54.m4a",
+   "sha256": "98c1dfbb279ceef807d0ea7c1c80279269a3985dbd6ff21a410dd9ef5bb3750a",
+   "role": "audio",
+   "language": "ja",
+   "id": "06ed6400d2ca5fb59733f5420c16cbef",
+   "added_at": "2026-12-29T00:07:26.365681+00:00"
+  },
+  {
+   "name": "55 - 7-3  てんのうへいかばんざい.m4a",
+   "size": 10190389,
+   "path": "sources/audio/55.m4a",
+   "sha256": "e1f526a999a2cd29d03cefe2aec062a2e3ac53317579509ebb54fd99f622c067",
+   "role": "audio",
+   "language": "ja",
+   "id": "05f3b4405b2b5046b8971a52ca254765",
+   "added_at": "2026-12-29T00:07:26.403331+00:00"
+  },
+  {
+   "name": "56 - 7-4  満ち潮.m4a",
+   "size": 8531802,
+   "path": "sources/audio/56.m4a",
+   "sha256": "c944861a971a5107c1e24c8ff2255b284ad704b3e3f4c88fe4e0b36c6883d5cf",
+   "role": "audio",
+   "language": "ja",
+   "id": "332f4abd8aa25d39816641cb89105a5f",
+   "added_at": "2026-12-29T00:07:26.440332+00:00"
+  },
+  {
+   "name": "57 - 8  あとがき　（サムネイル写真　桑原史成）.m4a",
+   "size": 9862582,
+   "path": "sources/audio/57.m4a",
+   "sha256": "0f3a91eb52b92159770fceda4b6a131eb9023efdf67a42e9433ff59e13879111",
+   "role": "audio",
+   "language": "ja",
+   "id": "3774cb588b435966a7cb6380d00a0277",
+   "added_at": "2026-12-29T00:07:26.478075+00:00"
+  }
+ ]
+}

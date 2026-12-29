@@ -1,0 +1,3529 @@
+[
+ {
+  "ru": "　山中九平少年はしかし、専用バスに乗って検診にゆくことをガンとして拒んでいるのだった。",
+  "zh": "可是少年山中九平，偏硬是不肯坐专车去体检。",
+  "parent_id": "p0103",
+  "cue_id": "a1d0f9cef4cf5667a07b9cced5ac7dbc",
+  "source_row": 103,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    43
+   ],
+   "zh": [
+    0,
+    21
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.808
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 103
+  },
+  "start": 2.47,
+  "end": 20.02,
+  "sentence": 0
+ },
+ {
+  "ru": "　山中九平、十六歳（昭和二十四年七月生）。",
+  "zh": "山中九平，十六岁，昭和二十四年七月生。",
+  "parent_id": "p0104",
+  "cue_id": "fae66cce82ee55f1be8f7371831fb25b",
+  "source_row": 104,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    21
+   ],
+   "zh": [
+    0,
+    19
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.625
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 104
+  },
+  "start": 20.02,
+  "end": 28.4,
+  "sentence": 1
+ },
+ {
+  "ru": "水俣市湯堂、父は代々の漁師であったが、三十五年にふとした風邪がもとで死亡。",
+  "zh": "家住水俣市汤堂。父亲家世代打鱼，三十五年因一场偶然的感冒去世。",
+  "parent_id": "p0104",
+  "cue_id": "442ca77d75635c07b7df501f65753187",
+  "source_row": 104,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    21,
+    58
+   ],
+   "zh": [
+    19,
+    50
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.915
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 104
+  },
+  "start": 28.4,
+  "end": 39.22,
+  "sentence": 2
+ },
+ {
+  "ru": "姉さつき（昭和二年生）三十一年七月、水俣病発病、同年九月二日、死亡。",
+  "zh": "姐姐皋月，昭和二年生，三十一年七月患水俣病，同年九月二日死亡。",
+  "parent_id": "p0104",
+  "cue_id": "fa4617b02fca55638309a3895bebb214",
+  "source_row": 104,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    58,
+    92
+   ],
+   "zh": [
+    50,
+    81
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.865
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 104
+  },
+  "start": 39.22,
+  "end": 56.36,
+  "sentence": 3
+ },
+ {
+  "ru": "　彼は姉さつきより一年早く三十年五月に発病、姉と共に水俣市白浜伝染病院に一時収容されたこともあったが、以後今日まで在宅患者として扱われている。",
+  "zh": "他比姐姐皋月早一年，于三十年五月发病，曾和姐姐一同被收进水俣市白滨传染病院住过一阵，从那以后至今，一直按在家休养的患者对待。",
+  "parent_id": "p0105",
+  "cue_id": "f01db481234250aabb85c6b4912244fe",
+  "source_row": 105,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    71
+   ],
+   "zh": [
+    0,
+    62
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.961
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 105
+  },
+  "start": 56.36,
+  "end": 78.11,
+  "sentence": 4
+ },
+ {
+  "ru": "患者番号十六である。",
+  "zh": "患者编号十六。",
+  "parent_id": "p0105",
+  "cue_id": "0b6c0f1fb20d5cf8a71ff7a8706251b4",
+  "source_row": 105,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    71,
+    81
+   ],
+   "zh": [
+    62,
+    69
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 105
+  },
+  "start": 78.11,
+  "end": 83.23,
+  "sentence": 5
+ },
+ {
+  "ru": "老いかけた母親千代（57歳）と二人で住んでいる。",
+  "zh": "同渐渐老去的母亲千代，五十七岁，两个人过活。",
+  "parent_id": "p0105",
+  "cue_id": "2ebe745cc2585a679c69a205cdb2b39b",
+  "source_row": 105,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    81,
+    105
+   ],
+   "zh": [
+    69,
+    91
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.931
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 105
+  },
+  "start": 83.23,
+  "end": 91.97,
+  "sentence": 6
+ },
+ {
+  "ru": "　少年は秋と冬と春さきには、たいがい黒い木綿の学生服を着ていて、冬にはその学生服の上に、大きな、チャンチャンコを着ていた。",
+  "zh": "秋冬和初春，少年大都穿着一身黑棉布学生装，冬天还要在学生装外头套一件大大的棉背心。",
+  "parent_id": "p0106",
+  "cue_id": "057ce04c50cb5f25b7172943646b5c72",
+  "source_row": 106,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    61
+   ],
+   "zh": [
+    0,
+    41
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.986
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 106
+  },
+  "start": 91.97,
+  "end": 110.86,
+  "sentence": 7
+ },
+ {
+  "ru": "　少年が着ている木綿の縦縞の、袖のないその綿入れは、古びて、厚くごつく、それは漁師の家の暮らしに、深く馴染んでいるものであった。",
+  "zh": "少年穿的那件直条纹棉布面子的无袖棉袄，陈旧了，又厚又硬，是渔家日子里再熟悉不过的一样东西。",
+  "parent_id": "p0107",
+  "cue_id": "a0816197f15b5c10badeb180221d2e9a",
+  "source_row": 107,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    64
+   ],
+   "zh": [
+    0,
+    45
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.904
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 107
+  },
+  "start": 110.86,
+  "end": 127.25,
+  "sentence": 8
+ },
+ {
+  "ru": "かつて、一家親族あげて、前庭を広げたような不知火の沖に漁に出ていたこの山中家では、もはや、魚を獲って暮らす生活の中身は、何ひとつ見あたらず、かし網や、魚籠や、柄のついた手網などを吊るしたり、干しならべていた前庭はただだだっぴろく、柿の古木が、ほうほうと丈高い幹の間に風を通し、唐黍の微かな葉鳴りを、その枝の下に抱いていた。",
+  "zh": "从前，山中这一家子，连亲带眷全都出海打鱼去，不知火海的洋面就像自家前院往外延展开去似的。如今，靠打鱼过活的那种日子，在这家里再也寻不见一件实在的东西了。往日挂着、摊晒着刺网、鱼篓和带把抄网的前院，如今只剩下空阔，老柿树高高的树干间呼呼地过着风，枝下搂着玉米叶子细微的窸窣声。",
+  "parent_id": "p0107",
+  "cue_id": "e77742e2505b563680c1ca165115cb9b",
+  "source_row": 107,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    64,
+    225
+   ],
+   "zh": [
+    45,
+    182
+   ]
+  },
+  "ruby": [
+   {
+    "start": 84,
+    "end": 86,
+    "form": "手網",
+    "reading": "たも",
+    "source": "epub"
+   },
+   {
+    "start": 138,
+    "end": 140,
+    "form": "唐黍",
+    "reading": "とうきび",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.784
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 107
+  },
+  "start": 127.25,
+  "end": 170.19,
+  "sentence": 9
+ },
+ {
+  "ru": "　少年の着ている大ぶりの、綿の厚く入れられたかたいチャンチャンコはしかし、潮風を含む暮らしの年月を滲ませており、この家の、十年前までの暮らしを物語っていた。",
+  "zh": "可少年穿在身上的那件宽大的、厚厚絮着棉花的硬挺棉背心，却浸透了含着咸腥海风的生活岁月，讲述着这家人十年前还过着的日子。",
+  "parent_id": "p0108",
+  "cue_id": "3193ccafd6a85e70ba29cf64cdeae014",
+  "source_row": 108,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    78
+   ],
+   "zh": [
+    0,
+    59
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.879
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 108
+  },
+  "start": 170.19,
+  "end": 187.09,
+  "sentence": 10
+ },
+ {
+  "ru": "舟の上で父が着、姉が着していた、ゆずり渡しの仕事着を、二人の働き手が死んでしまった今、少年の母は彼女のすったれ──末っ子──に着せているのだった。",
+  "zh": "父亲在船上穿过，姐姐也在船上穿过，一人传给一人的这件干活衣裳，如今两个劳力都死了，母亲把它穿在了她的老疙瘩——最小的儿子——身上。",
+  "parent_id": "p0108",
+  "cue_id": "ef544b67478c5bd5b7a5d768046ed8a8",
+  "source_row": 108,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    78,
+    151
+   ],
+   "zh": [
+    59,
+    124
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.88
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 108
+  },
+  "start": 187.09,
+  "end": 204.05,
+  "sentence": 11
+ },
+ {
+  "ru": "　野球のけいこを中断された少年は、そのときも綿入れを着ていて、うす暗い床の間にすえてあるラジオの前に坐っていた。",
+  "zh": "叫我打断了棒球练习的少年，那时也穿着这件棉袄，坐在昏暗的壁龛里那台收音机跟前。",
+  "parent_id": "p0109",
+  "cue_id": "b8cc81b5b92858a2934cbc2b90bd3e89",
+  "source_row": 109,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    56
+   ],
+   "zh": [
+    0,
+    39
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.785
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 109
+  },
+  "start": 204.05,
+  "end": 218.62,
+  "sentence": 12
+ },
+ {
+  "ru": "　よそから、水俣病患者を視察あるいは見舞いに来るものや、市立病院、熊大関係者や、市役所吏員たちや、そして私のようなえたいの知れぬ者たちがあらわれると、九平少年はラジオの前にガンと坐って振りむかない、ということを私はきいて知っていた。",
+  "zh": "我早听说过，但凡有外头来视察或慰问水俣病患者的人，市立医院和熊本大学的人，市政府的职员，以及像我这样不明来历的人露面，少年九平就往收音机前一坐，死活不回头。",
+  "parent_id": "p0110",
+  "cue_id": "e30519ac3dfc527798d66c23b3d577b8",
+  "source_row": 110,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    116
+   ],
+   "zh": [
+    0,
+    78
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.801
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 110
+  },
+  "start": 218.62,
+  "end": 244.71,
+  "sentence": 13
+ },
+ {
+  "ru": "そのときも、まるでずっと昔からそこにいたように、彼はラジオの前に坐っているのだった。",
+  "zh": "那一回也是，他坐在收音机跟前，仿佛从好久好久以前就坐在那儿了。",
+  "parent_id": "p0110",
+  "cue_id": "7e11b9ececb25a70a5aff5cfb8a86827",
+  "source_row": 110,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    116,
+    158
+   ],
+   "zh": [
+    78,
+    109
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.977
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 110
+  },
+  "start": 244.71,
+  "end": 254.46,
+  "sentence": 14
+ },
+ {
+  "ru": "私にうしろをむけて、坊主刈りの髪が、肩の張りかけた少年らしいうなじの上に伸び、背中を前にかがめていた。",
+  "zh": "他背朝着我，平头的短发长了，覆着一个肩头刚开始宽起来的少年特有的后颈，脊背朝前弓着。",
+  "parent_id": "p0110",
+  "cue_id": "d3c359fbc6b95b499a829dac17e4aee7",
+  "source_row": 110,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    158,
+    209
+   ],
+   "zh": [
+    109,
+    151
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.914
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 110
+  },
+  "start": 254.46,
+  "end": 266.62,
+  "sentence": 15
+ },
+ {
+  "ru": "そのようにして、ラジオのスイッチを、カチッ、カチッとまわすのだった。",
+  "zh": "就这么咔哒，咔哒，拧着收音机的开关。",
+  "parent_id": "p0110",
+  "cue_id": "13c0e39b7cf05144b525f9941e6a0788",
+  "source_row": 110,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    209,
+    243
+   ],
+   "zh": [
+    151,
+    169
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.933
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 110
+  },
+  "start": 266.62,
+  "end": 275.99,
+  "sentence": 16
+ },
+ {
+  "ru": "　そんなふうに曲げた背中は、引き絞られて撓んだ弓の柄のように、ただならぬ気迫にみちて構えられており、けれども、それは引き絞られるばかりで、ついに狙い定めた的にびゅうと放つことが、まだ一度もできないかなしみに撓んでいるようにもみえる。",
+  "zh": "那样弓着的背，如一张使劲拉满了的弓，弯曲的弓身蓄着一股异乎寻常的气势。可是又仿佛，那弓只一味被拉紧，朝着瞄准了的靶子嗖地放出一箭，竟连一次都还不曾做到过，弓身就是给这份悲哀压弯了的。",
+  "parent_id": "p0111",
+  "cue_id": "08d55b33fc025db6886d04cf7ddaa847",
+  "source_row": 111,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    116
+   ],
+   "zh": [
+    0,
+    91
+   ]
+  },
+  "ruby": [
+   {
+    "start": 20,
+    "end": 21,
+    "form": "撓",
+    "reading": "たわ",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.821
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 111
+  },
+  "start": 275.99,
+  "end": 299.61,
+  "sentence": 17
+ },
+ {
+  "ru": "スイッチやダイヤルを探している彼の左手は、いらだたしいように、小刻みに、ラジオを撫でたり離れたりして寸刻もやすまず、みえない大きなそのまなこは、斜めな空の上にいつも黒々とすえられていた。",
+  "zh": "他摸索着开关和调谐旋钮的左手，仿佛焦躁得很，急急地，一会儿抚上收音机，一会儿又离开，片刻不停。那双看不见的大眼睛，乌黑乌黑的，总是斜斜地定在半空中。",
+  "parent_id": "p0111",
+  "cue_id": "12a35ed8306f55329c13bfdadbfafbfa",
+  "source_row": 111,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    116,
+    209
+   ],
+   "zh": [
+    91,
+    165
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.91
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 111
+  },
+  "start": 299.61,
+  "end": 320.8,
+  "sentence": 18
+ },
+ {
+  "ru": "「九平くん」",
+  "zh": "“九平啊。”",
+  "parent_id": "p0112",
+  "cue_id": "3af70eff092956098c933aaaef155b99",
+  "source_row": 112,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    6
+   ],
+   "zh": [
+    0,
+    6
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.8
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 112
+  },
+  "start": 320.8,
+  "end": 322.58,
+  "sentence": 19
+ },
+ {
+  "ru": "　と市役所衛生課吏員蓬氏は声をかける。",
+  "zh": "市政府卫生课的职员蓬先生招呼道。",
+  "parent_id": "p0113",
+  "cue_id": "ca5d975727c455f78bdc9ad5c20b11b1",
+  "source_row": 113,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    19
+   ],
+   "zh": [
+    0,
+    16
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.76
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 113
+  },
+  "start": 322.58,
+  "end": 329.67,
+  "sentence": 20
+ },
+ {
+  "ru": "　振りむかない。",
+  "zh": "他不回头。",
+  "parent_id": "p0114",
+  "cue_id": "177c334b87f85730bc1041624222b359",
+  "source_row": 114,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    8
+   ],
+   "zh": [
+    0,
+    5
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 114
+  },
+  "start": 329.67,
+  "end": 333.06,
+  "sentence": 21
+ },
+ {
+  "ru": "　ガクッと体が揺れてダイヤルをまわす。",
+  "zh": "身子猛一晃，拧了一下旋钮。",
+  "parent_id": "p0115",
+  "cue_id": "15a194a934375e108b56df9f4aa45abf",
+  "source_row": 115,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    19
+   ],
+   "zh": [
+    0,
+    13
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.737
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 115
+  },
+  "start": 333.06,
+  "end": 336.55,
+  "sentence": 22
+ },
+ {
+  "ru": "ハシユキオが歌っている。",
+  "zh": "桥幸夫在唱歌。",
+  "parent_id": "p0115",
+  "cue_id": "d0b03952545255e2851dd15c3c356886",
+  "source_row": 115,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    19,
+    31
+   ],
+   "zh": [
+    13,
+    20
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 115
+  },
+  "start": 336.55,
+  "end": 341.02,
+  "sentence": 23
+ },
+ {
+  "ru": "「九平クン──、熊大のえらか先生の来とらすもんない。",
+  "zh": "“九平啊——，熊本大学了不起的大夫都来啦。",
+  "parent_id": "p0116",
+  "cue_id": "b309a54c08cf55ee968af1bd09b6a489",
+  "source_row": 116,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    26
+   ],
+   "zh": [
+    0,
+    21
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.808
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 116
+  },
+  "start": 341.02,
+  "end": 347.34,
+  "sentence": 24
+ },
+ {
+  "ru": "行こい、小父さんと」",
+  "zh": "走吧，跟叔叔一块儿去。”",
+  "parent_id": "p0116",
+  "cue_id": "b79a4388ce94526d9bb0d1741f29c8a5",
+  "source_row": 116,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    26,
+    36
+   ],
+   "zh": [
+    21,
+    33
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.875
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 116
+  },
+  "start": 347.34,
+  "end": 351.15,
+  "sentence": 25
+ },
+ {
+  "ru": "　母親が答えない息子にかわっていう。",
+  "zh": "母亲替不作声的儿子答话。",
+  "parent_id": "p0117",
+  "cue_id": "1e2d0b89af0c53afbd39557573962615",
+  "source_row": 117,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    18
+   ],
+   "zh": [
+    0,
+    12
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.85
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 117
+  },
+  "start": 351.15,
+  "end": 355.55,
+  "sentence": 26
+ },
+ {
+  "ru": "「ほんなこてすみません。",
+  "zh": "“真对不住您，",
+  "parent_id": "p0118",
+  "cue_id": "b5f516c2da8f544ba7b7d1348f98f607",
+  "source_row": 118,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    12
+   ],
+   "zh": [
+    0,
+    7
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.9
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 118
+  },
+  "start": 355.55,
+  "end": 358.46,
+  "sentence": 27
+ },
+ {
+  "ru": "何べんも来てもろうて」",
+  "zh": "劳您跑了好几趟。”",
+  "parent_id": "p0118",
+  "cue_id": "518974c7d41e5f1a88c165ab192437e5",
+  "source_row": 118,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    12,
+    23
+   ],
+   "zh": [
+    7,
+    16
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 118
+  },
+  "start": 358.46,
+  "end": 361.49,
+  "sentence": 28
+ },
+ {
+  "ru": "　そして息子の方をみる。",
+  "zh": "说着朝儿子那边望去。",
+  "parent_id": "p0119",
+  "cue_id": "ea092c3004c8580ca6cce12362966492",
+  "source_row": 119,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    12
+   ],
+   "zh": [
+    0,
+    10
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 119
+  },
+  "start": 361.49,
+  "end": 364.57,
+  "sentence": 29
+ },
+ {
+  "ru": "「この世でああた、ラジオいっちょが楽しみですけん」",
+  "zh": "“您瞧，他活在这世上，就只剩这台收音机是个乐子了。”",
+  "parent_id": "p0120",
+  "cue_id": "5fb8edae6ca55afe91aedd26689fe255",
+  "source_row": 120,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    25
+   ],
+   "zh": [
+    0,
+    26
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.913
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 120
+  },
+  "start": 364.57,
+  "end": 369.98,
+  "sentence": 30
+ },
+ {
+  "ru": "「はあ、そらそげんでっしょ、学校にも行かれんとですけん」",
+  "zh": "“是啊，那倒也是，连学都上不成嘛。”",
+  "parent_id": "p0121",
+  "cue_id": "832a2a8ce99c57879c6412870edae543",
+  "source_row": 121,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    28
+   ],
+   "zh": [
+    0,
+    18
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.923
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 121
+  },
+  "start": 369.98,
+  "end": 377.85,
+  "sentence": 31
+ },
+ {
+  "ru": "「九平、九平、市役所ン小父さんの、また来てくれらしたがネ、どげんするかい」",
+  "zh": "“九平，九平，市政府的叔叔又特地来接你啦，怎么办好哇？”",
+  "parent_id": "p0122",
+  "cue_id": "5139c77193cc5936967ce87f890dfb02",
+  "source_row": 122,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    37
+   ],
+   "zh": [
+    0,
+    28
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.743
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 122
+  },
+  "start": 377.85,
+  "end": 390.08,
+  "sentence": 32
+ },
+ {
+  "ru": "　少年は背中を向けたままガクッとダイヤルをまわす。",
+  "zh": "少年依旧背对着他们，猛一晃，拧动旋钮。",
+  "parent_id": "p0123",
+  "cue_id": "2c5e7014c8615050b3215744422884ce",
+  "source_row": 123,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    25
+   ],
+   "zh": [
+    0,
+    19
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.963
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 123
+  },
+  "start": 390.08,
+  "end": 394.84,
+  "sentence": 33
+ },
+ {
+  "ru": "野球が出る。",
+  "zh": "棒球赛出来了。",
+  "parent_id": "p0123",
+  "cue_id": "d1624738046c59159b58e628292f4d5e",
+  "source_row": 123,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    25,
+    31
+   ],
+   "zh": [
+    19,
+    26
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.571
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 123
+  },
+  "start": 394.84,
+  "end": 397.23,
+  "sentence": 34
+ },
+ {
+  "ru": "蓬氏は、少年のやり方を知っているので、のんびりと母親にむいて、大声で話す。",
+  "zh": "蓬先生知道少年这一套，便不慌不忙地转向母亲，扯开嗓门说话。",
+  "parent_id": "p0123",
+  "cue_id": "4638c3b14aae5487a71fc3e097f63ee7",
+  "source_row": 123,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    31,
+    68
+   ],
+   "zh": [
+    26,
+    55
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.909
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 123
+  },
+  "start": 397.23,
+  "end": 405.3,
+  "sentence": 35
+ },
+ {
+  "ru": "少年は耳はよくきこえるのである。",
+  "zh": "少年的耳朵可是好使得很。",
+  "parent_id": "p0123",
+  "cue_id": "8244834015f850499829ac43348667a0",
+  "source_row": 123,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    68,
+    84
+   ],
+   "zh": [
+    55,
+    67
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 123
+  },
+  "start": 405.3,
+  "end": 410.42,
+  "sentence": 36
+ },
+ {
+  "ru": "「今日の検診な受けといた方がよかですばい。",
+  "zh": "“今儿这回体检，还是去查一查的好。",
+  "parent_id": "p0124",
+  "cue_id": "15905904c1e75476b6ba5378a8cef4a0",
+  "source_row": 124,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    21
+   ],
+   "zh": [
+    0,
+    17
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.913
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 124
+  },
+  "start": 410.42,
+  "end": 415.58,
+  "sentence": 37
+ },
+ {
+  "ru": "あの、見舞金ですたいな、会社からきよるあれがちっと、雀の涙ンしこでっしょばってん、こんど上がるそうですたい。",
+  "zh": "就是那个，慰问金嘛，公司送来的那个，虽说少得还不够麻雀掉一滴泪的，这回听说要往上涨一点啦。",
+  "parent_id": "p0124",
+  "cue_id": "9a0f6b77e4ae507eb78d722678fa21b2",
+  "source_row": 124,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    21,
+    75
+   ],
+   "zh": [
+    17,
+    62
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.789
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 124
+  },
+  "start": 415.58,
+  "end": 427.42,
+  "sentence": 38
+ },
+ {
+  "ru": "それで、ほら、重症と軽症と、大人と子どもとにわけて来よるでっしょが。",
+  "zh": "您想，不是一直分重症、轻症，分大人、小孩给的吗？",
+  "parent_id": "p0124",
+  "cue_id": "21fc1db7ce7b55f5a696aa6a9ae1e923",
+  "source_row": 124,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    75,
+    109
+   ],
+   "zh": [
+    62,
+    86
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.842
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 124
+  },
+  "start": 427.42,
+  "end": 435.59,
+  "sentence": 39
+ },
+ {
+  "ru": "その重症と軽症ば診て、見舞金ば上げる基準にするそうですたい」",
+  "zh": "听说这回要查一查，谁是重症，谁是轻症，好拿它做涨慰问金的准儿。”",
+  "parent_id": "p0124",
+  "cue_id": "50bd4e5e2f215244889f14969a2c8d48",
+  "source_row": 124,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    109,
+    139
+   ],
+   "zh": [
+    86,
+    118
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.872
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 124
+  },
+  "start": 435.59,
+  "end": 442.81,
+  "sentence": 40
+ },
+ {
+  "ru": "「見舞金なあ、上ぐる話はきいとりますばってん」",
+  "zh": "“慰问金哪，要涨的事我倒也听说了……”",
+  "parent_id": "p0125",
+  "cue_id": "d9a3b94f639354c8a4f2c66b5b7429a0",
+  "source_row": 125,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    23
+   ],
+   "zh": [
+    0,
+    19
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.917
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 125
+  },
+  "start": 442.81,
+  "end": 450.01,
+  "sentence": 41
+ },
+ {
+  "ru": "　母親は何かあいまいに、ちょっと笑ってから息子の方を見て、",
+  "zh": "母亲含含糊糊地微微一笑，望了儿子一眼，",
+  "parent_id": "p0126",
+  "cue_id": "c0b5b43b4c8a5aada09d2927976a20da",
+  "source_row": 126,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    29
+   ],
+   "zh": [
+    0,
+    19
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.906
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 126
+  },
+  "start": 450.01,
+  "end": 457.1,
+  "sentence": 42
+ },
+ {
+  "ru": "「熊大の先生方も、よう続かすなあ」といって声を落とす。",
+  "zh": "“熊本大学那些大夫，也真难为他们能一直做下来呀。”说到这里，压低了声音。",
+  "parent_id": "p0127",
+  "cue_id": "1d997370ceff546a9f3cdd6187ad0a4d",
+  "source_row": 127,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    27
+   ],
+   "zh": [
+    0,
+    36
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.967
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 127
+  },
+  "start": 457.1,
+  "end": 466.73,
+  "sentence": 43
+ },
+ {
+  "ru": "「──、すぐにハッと行こうちゃせんとですたい。",
+  "zh": "“——叫他马上痛痛快快地去，他是不肯的。",
+  "parent_id": "p0128",
+  "cue_id": "7e291f1937ef549892c6820525c66ef8",
+  "source_row": 128,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    23
+   ],
+   "zh": [
+    0,
+    20
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 128
+  },
+  "start": 466.73,
+  "end": 470.64,
+  "sentence": 44
+ },
+ {
+  "ru": "病院ゆきがああた、いちばん好かんとですもん。",
+  "zh": "您不知道，他最恨的就是上医院。",
+  "parent_id": "p0128",
+  "cue_id": "bc41cf81c24856968ad5e20a858289d9",
+  "source_row": 128,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    23,
+    45
+   ],
+   "zh": [
+    20,
+    35
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.87
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 128
+  },
+  "start": 470.64,
+  "end": 476.41,
+  "sentence": 45
+ },
+ {
+  "ru": "何べんか通ううちにゃ、今日はちっと、具合がようなった、目でもぼやっと見ゆるごつなってきた、右手の指がちっとは動くごつなってきたちゅうことでもあれば、ガマ（せい）出して、診てもらおうちゅう気も起きるとですばってん。",
+  "zh": "去了几趟，要是哪一回觉着，今儿好受了点儿啦，眼睛也影影绰绰看得见一点儿啦，右手指头也能动上那么一动了，哪怕有这么一桩，也还提得起劲，想去叫大夫看看。",
+  "parent_id": "p0128",
+  "cue_id": "80b2414fefc85f929e926a10104d8c87",
+  "source_row": 128,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    45,
+    151
+   ],
+   "zh": [
+    35,
+    109
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.762
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 128
+  },
+  "start": 476.41,
+  "end": 497.12,
+  "sentence": 46
+ },
+ {
+  "ru": "　かかりはじめの三年間にゃ毎日通うたっですばい。",
+  "zh": "刚得病那三年，天天都去的呀。",
+  "parent_id": "p0129",
+  "cue_id": "a48c5e257def58b6ba96fc4ade927815",
+  "source_row": 129,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    24
+   ],
+   "zh": [
+    0,
+    14
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.852
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 129
+  },
+  "start": 497.12,
+  "end": 502.27,
+  "sentence": 47
+ },
+ {
+  "ru": "そんときゃ尾田病院に。",
+  "zh": "那阵子去的是尾田医院。",
+  "parent_id": "p0129",
+  "cue_id": "891ca959462e5f788795ff44290884d9",
+  "source_row": 129,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    24,
+    35
+   ],
+   "zh": [
+    14,
+    25
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.615
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 129
+  },
+  "start": 502.27,
+  "end": 506.36,
+  "sentence": 48
+ },
+ {
+  "ru": "熊大の先生方もよかしこ診てくれらしたですばってん。",
+  "zh": "熊本大学的大夫们也着实费心给瞧过了。",
+  "parent_id": "p0129",
+  "cue_id": "2928ac49e87f53b0ae926f31bc6e95aa",
+  "source_row": 129,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    35,
+    60
+   ],
+   "zh": [
+    25,
+    43
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.897
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 129
+  },
+  "start": 506.36,
+  "end": 511.42,
+  "sentence": 49
+ },
+ {
+  "ru": "薬も注射もいっちょも効きまっせんと。",
+  "zh": "吃药也好，打针也好，一丁点儿用都没有。",
+  "parent_id": "p0129",
+  "cue_id": "dfd9a32ec0355454aa3050c8d6ace5e1",
+  "source_row": 129,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    60,
+    78
+   ],
+   "zh": [
+    43,
+    62
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.636
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 129
+  },
+  "start": 511.42,
+  "end": 516.61,
+  "sentence": 50
+ },
+ {
+  "ru": "世界にもなかった病気そうですもん。",
+  "zh": "听说是全世界都没出过的病呢。",
+  "parent_id": "p0129",
+  "cue_id": "be9f9dc4a0ef5b0e87b21e9fb2ad7fa8",
+  "source_row": 129,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    78,
+    95
+   ],
+   "zh": [
+    62,
+    76
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.947
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 129
+  },
+  "start": 516.61,
+  "end": 519.76,
+  "sentence": 51
+ },
+ {
+  "ru": "こればなおしきる先生は、おらっさんそうですもんなあ。",
+  "zh": "听说能治好这病的大夫，压根儿就没有嘛。",
+  "parent_id": "p0129",
+  "cue_id": "c614641f869d5814a7f0fe321cfce6ff",
+  "source_row": 129,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    95,
+    121
+   ],
+   "zh": [
+    76,
+    95
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.962
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 129
+  },
+  "start": 519.76,
+  "end": 525.2,
+  "sentence": 52
+ },
+ {
+  "ru": "姉もあげんして死んでしもうたし……」",
+  "zh": "他姐姐也那么死了……”",
+  "parent_id": "p0129",
+  "cue_id": "445c3af28cbd517b977647fc1abca737",
+  "source_row": 129,
+  "source_part": 7,
+  "source_range": {
+   "ja": [
+    121,
+    139
+   ],
+   "zh": [
+    95,
+    106
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.875
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 129
+  },
+  "start": 525.2,
+  "end": 531.83,
+  "sentence": 53
+ },
+ {
+  "ru": "　ラジオの野球場が歓声をあげ、九平君が後をむいたまま何かを口ばしる。",
+  "zh": "收音机里的棒球场上爆发出一片欢呼声，九平背朝着我们，脱口说了句什么。",
+  "parent_id": "p0130",
+  "cue_id": "1a42255b425f5cbbbaeb89ac20ee89b3",
+  "source_row": 130,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    34
+   ],
+   "zh": [
+    0,
+    34
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.857
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 130
+  },
+  "start": 531.83,
+  "end": 540.12,
+  "sentence": 54
+ },
+ {
+  "ru": "私にはよくききとれない。",
+  "zh": "我听不大清。",
+  "parent_id": "p0130",
+  "cue_id": "218b993589f959b08c628eeb4312c5e4",
+  "source_row": 130,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    34,
+    46
+   ],
+   "zh": [
+    34,
+    40
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 130
+  },
+  "start": 540.12,
+  "end": 544.1,
+  "sentence": 55
+ },
+ {
+  "ru": "「柴田ちゅうのがおるそうですなあ、足の早かそうばい。",
+  "zh": "“听说有个叫柴田的，腿脚快得很哪。",
+  "parent_id": "p0131",
+  "cue_id": "7a7de1b82aed56a180503bff5d6e4d1d",
+  "source_row": 131,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    26
+   ],
+   "zh": [
+    0,
+    17
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.731
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 131
+  },
+  "start": 544.1,
+  "end": 550.29,
+  "sentence": 56
+ },
+ {
+  "ru": "柴田が走ったちゅうて、喜びよっとですがな、野球いっちょがたのしみで、ああた」",
+  "zh": "他这是说柴田跑起来啦，高兴着呢。您瞧，他就只剩棒球这一个乐子了。”",
+  "parent_id": "p0131",
+  "cue_id": "d843bc1fd7065c70aa144e797d42a9dc",
+  "source_row": 131,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    26,
+    64
+   ],
+   "zh": [
+    17,
+    50
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.675
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 131
+  },
+  "start": 550.29,
+  "end": 558.8,
+  "sentence": 57
+ },
+ {
+  "ru": "「はあ、柴田。",
+  "zh": "“啊，柴田。",
+  "parent_id": "p0132",
+  "cue_id": "ed4dcc43e9bd5dbe87174ef13faf511c",
+  "source_row": 132,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    7
+   ],
+   "zh": [
+    0,
+    6
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.8
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 132
+  },
+  "start": 558.8,
+  "end": 559.607,
+  "sentence": 58
+ },
+ {
+  "ru": "あいつは早かですもんなあ、鹿のごて走るそうですたい。",
+  "zh": "那小子跑得可真快呀，听说跑起来像头鹿哩。",
+  "parent_id": "p0132",
+  "cue_id": "8dfe810619475b43abb3493d307c74c0",
+  "source_row": 132,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    7,
+    33
+   ],
+   "zh": [
+    6,
+    26
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.852
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 132
+  },
+  "start": 559.607,
+  "end": 566.07,
+  "sentence": 59
+ },
+ {
+  "ru": "九平しゃん、長嶋はどうや」",
+  "zh": "九平小先生，长岛怎么样啊？”",
+  "parent_id": "p0132",
+  "cue_id": "25848c0beb6b5570949cc929a75ce7b6",
+  "source_row": 132,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    33,
+    46
+   ],
+   "zh": [
+    26,
+    40
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.857
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 132
+  },
+  "start": 566.07,
+  "end": 570.39,
+  "sentence": 60
+ },
+ {
+  "ru": "　ピーピーとラジオがいう。",
+  "zh": "收音机吱吱地响。",
+  "parent_id": "p0133",
+  "cue_id": "78b4b216ae765c99a0f32a8b85c9a9de",
+  "source_row": 133,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    13
+   ],
+   "zh": [
+    0,
+    8
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.778
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 133
+  },
+  "start": 570.39,
+  "end": 573.67,
+  "sentence": 61
+ },
+ {
+  "ru": "ラジオだけしかきこえないというふうに、少年はガクッと上体を揺って、ダイヤルを廻す。",
+  "zh": "仿佛耳朵里只听得见收音机，少年上身猛一晃，拧动旋钮。",
+  "parent_id": "p0133",
+  "cue_id": "1ff9c84391615c2985a015ec88fbc9a0",
+  "source_row": 133,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    13,
+    54
+   ],
+   "zh": [
+    8,
+    34
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.756
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 133
+  },
+  "start": 573.67,
+  "end": 582.19,
+  "sentence": 62
+ },
+ {
+  "ru": "また歌謡曲。",
+  "zh": "又是流行歌曲。",
+  "parent_id": "p0133",
+  "cue_id": "2f32190670d45c72a2469b139e743fad",
+  "source_row": 133,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    54,
+    60
+   ],
+   "zh": [
+    34,
+    41
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.875
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 133
+  },
+  "start": 582.19,
+  "end": 584.43,
+  "sentence": 63
+ },
+ {
+  "ru": "十人抜きのど自慢。",
+  "zh": "歌喉擂台赛，连闯十关。",
+  "parent_id": "p0133",
+  "cue_id": "a4a55ab3702052948d69b6a70f6de965",
+  "source_row": 133,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    60,
+    69
+   ],
+   "zh": [
+    41,
+    52
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.75
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 133
+  },
+  "start": 584.43,
+  "end": 588.76,
+  "sentence": 64
+ },
+ {
+  "ru": "　蓬氏はこんなふうにして、十人抜きにつきあう。",
+  "zh": "蓬先生就这么陪着他连闯十关。",
+  "parent_id": "p0134",
+  "cue_id": "3b972fee9d545d61b7ac5e66315ee8a5",
+  "source_row": 134,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    23
+   ],
+   "zh": [
+    0,
+    14
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.72
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 134
+  },
+  "start": 588.76,
+  "end": 595.19,
+  "sentence": 65
+ },
+ {
+  "ru": "終わる。",
+  "zh": "唱完了。",
+  "parent_id": "p0134",
+  "cue_id": "d52de4d926b55ed8bf6c409236a1c5d0",
+  "source_row": 134,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    23,
+    27
+   ],
+   "zh": [
+    14,
+    18
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 134
+  },
+  "start": 595.19,
+  "end": 596.83,
+  "sentence": 66
+ },
+ {
+  "ru": "　蓬吏員氏はサッとあがり框から腰をあげ、",
+  "zh": "职员蓬先生霍地从上屋的木台沿上站起身来，",
+  "parent_id": "p0135",
+  "cue_id": "34f88c4a1b2f5a948ab09ff62f96de52",
+  "source_row": 135,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    20
+   ],
+   "zh": [
+    0,
+    20
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.792
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 135
+  },
+  "start": 596.83,
+  "end": 600.88,
+  "sentence": 67
+ },
+ {
+  "ru": "「九平くん、行こうか、バスに乗って、小父さんと」",
+  "zh": "“九平，咱们走吧，坐巴士，跟叔叔一块儿。”",
+  "parent_id": "p0136",
+  "cue_id": "3366ad2ee8d955c3b09e725e0d0c4217",
+  "source_row": 136,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    24
+   ],
+   "zh": [
+    0,
+    21
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.85
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 136
+  },
+  "start": 600.88,
+  "end": 607.25,
+  "sentence": 68
+ },
+ {
+  "ru": "　少年はラジオに向かって手探りを止めず、振りむかず、また野球が出るのである。",
+  "zh": "少年对着收音机，手不停地摸索着，也不回头，棒球赛又出来了。",
+  "parent_id": "p0137",
+  "cue_id": "6e482b64c2ce5d28a05b2e39dccdf08f",
+  "source_row": 137,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    38
+   ],
+   "zh": [
+    0,
+    29
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.85
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 137
+  },
+  "start": 607.25,
+  "end": 615.31,
+  "sentence": 69
+ },
+ {
+  "ru": "　彼はたしかに野球にもきき入っていて、球場内のどよめきがきこえると、あぐらに坐ったズボンの中の細い太腿をばたばたさせたりするが、しかしその間も覚つかない右手と、幾分か動かせる左手でいつでもダイヤルがまわせるように、たえずラジオを撫でまわしているのだった。",
+  "zh": "他确实也把棒球赛听得入了迷，一听见球场上人声鼎沸，盘腿坐着的他，裤管里两条细瘦的大腿便扑腾起来。可就是这当儿，他那不听使唤的右手和还多少能动一动的左手，也一刻不停地在收音机上摸来摸去，好随时都能拧动旋钮。",
+  "parent_id": "p0138",
+  "cue_id": "772717af4cab50be8bfd95f3aac5d064",
+  "source_row": 138,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    127
+   ],
+   "zh": [
+    0,
+    102
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.894
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 138
+  },
+  "start": 615.31,
+  "end": 641.49,
+  "sentence": 70
+ },
+ {
+  "ru": "屈めたその背は、あきらかに闖入者にむけて、総身の力をこめて引き絞られた弓のように、前に撓んでおり、ダイヤルは彼の応答であり、意志表示針であり、ラジオは彼が抱いている撃鉄装置であり、そしてまた彼自身は細心で用心ぶかい嘘発見器そのものに化しているようにみえる。",
+  "zh": "他那弓着的背，分明是朝着闯进屋来的人，像一张用尽全身力气拉满了的弓，向前弯着。调谐盘便是他的应答，是表明他意志的指针，收音机是他怀里揣着的击发装置，而他自己，看上去简直已化作一台细密而警觉的测谎器。",
+  "parent_id": "p0138",
+  "cue_id": "cbed1943bbb457afbcd3f821cd6a6ef6",
+  "source_row": 138,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    127,
+    255
+   ],
+   "zh": [
+    102,
+    201
+   ]
+  },
+  "ruby": [
+   {
+    "start": 0,
+    "end": 1,
+    "form": "屈",
+    "reading": "かが",
+    "source": "epub"
+   },
+   {
+    "start": 13,
+    "end": 15,
+    "form": "闖入",
+    "reading": "ちんにゆう",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.881
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 138
+  },
+  "start": 641.49,
+  "end": 676.77,
+  "sentence": 71
+ },
+ {
+  "ru": "　老いたノロのような眸をした母親は、このような息子を見やりながら、決して咎めたりはしない。",
+  "zh": "母亲有一双老狍子似的眼睛，望着这样的儿子，绝不责怪一声。",
+  "parent_id": "p0139",
+  "cue_id": "9da72d9bdaa75c688214397710cc30ea",
+  "source_row": 139,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    45
+   ],
+   "zh": [
+    0,
+    28
+   ]
+  },
+  "ruby": [
+   {
+    "start": 36,
+    "end": 37,
+    "form": "咎",
+    "reading": "とが",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.83
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 139
+  },
+  "start": 676.77,
+  "end": 685.37,
+  "sentence": 72
+ },
+ {
+  "ru": "うなずくように、自分にいうように、おだやかにいうのである。",
+  "zh": "像在点头，又像在自言自语，平心静气地说道，",
+  "parent_id": "p0139",
+  "cue_id": "18e365f121de535cb16c45c0a0e0d50f",
+  "source_row": 139,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    45,
+    74
+   ],
+   "zh": [
+    28,
+    49
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.963
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 139
+  },
+  "start": 685.37,
+  "end": 693.54,
+  "sentence": 73
+ },
+ {
+  "ru": "「──見舞金の値上げですなあ、あれがなからんば食えもせんが、うちの九平は、ふつうであればもう一人前ばい。",
+  "zh": "“——慰问金要往上涨啦。没了那个，连饭也吃不上，可我们家九平，要是个平常孩子，早就能顶一个大人啦。",
+  "parent_id": "p0140",
+  "cue_id": "bc1e5b8a693b5c03971806f6c72712f5",
+  "source_row": 140,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    52
+   ],
+   "zh": [
+    0,
+    49
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.941
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 140
+  },
+  "start": 693.54,
+  "end": 706.71,
+  "sentence": 74
+ },
+ {
+  "ru": "中学あがればここらへんじゃ男ん子はちゃんとした漁師ですけん。",
+  "zh": "在我们这一带，男孩子念完初中，那就是个正经渔夫了。",
+  "parent_id": "p0140",
+  "cue_id": "39cf3b5b7b015f2e8318164c70f77b5e",
+  "source_row": 140,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    52,
+    82
+   ],
+   "zh": [
+    49,
+    74
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.778
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 140
+  },
+  "start": 706.71,
+  "end": 714.19,
+  "sentence": 75
+ },
+ {
+  "ru": "見舞金の方は子どもちゅうことでああた、年に三万円。",
+  "zh": "可领慰问金呢，您瞧，还算小孩子，一年三万日元。",
+  "parent_id": "p0140",
+  "cue_id": "ec3bda4f7fc151e7ade8b220d408be7e",
+  "source_row": 140,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    82,
+    107
+   ],
+   "zh": [
+    74,
+    97
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 140
+  },
+  "start": 714.19,
+  "end": 720.89,
+  "sentence": 76
+ },
+ {
+  "ru": "──すみません、野球がああた好きで、自分じゃでけんもんですけん、ああして聴いとるばっかり。",
+  "zh": "——真对不住您，他就是喜欢棒球呀，自己又打不成，光能像这样听听。",
+  "parent_id": "p0140",
+  "cue_id": "382cd8196c915a22a5ef4b9fd9c9b097",
+  "source_row": 140,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    107,
+    152
+   ],
+   "zh": [
+    97,
+    129
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 140
+  },
+  "start": 720.89,
+  "end": 729.69,
+  "sentence": 77
+ },
+ {
+  "ru": "ほんに、この世で、ラジオいっちょがたのしみですけん。",
+  "zh": "真的，活在这世上，就只剩这台收音机是个乐子了。",
+  "parent_id": "p0140",
+  "cue_id": "8a0afd6caae857ce8a67e11bf10613e6",
+  "source_row": 140,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    152,
+    178
+   ],
+   "zh": [
+    129,
+    152
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.913
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 140
+  },
+  "start": 729.69,
+  "end": 735.36,
+  "sentence": 78
+ },
+ {
+  "ru": "終われば行きますじゃろ。",
+  "zh": "听完了总会去的吧。",
+  "parent_id": "p0140",
+  "cue_id": "fd36564a109a5412a3bf20d46f71880b",
+  "source_row": 140,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    178,
+    190
+   ],
+   "zh": [
+    152,
+    161
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.909
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 140
+  },
+  "start": 735.36,
+  "end": 738.46,
+  "sentence": 79
+ },
+ {
+  "ru": "なあ九平」",
+  "zh": "是不是呀，九平？”",
+  "parent_id": "p0140",
+  "cue_id": "d19d63dde58b539eafc558b26cb752a0",
+  "source_row": 140,
+  "source_part": 7,
+  "source_range": {
+   "ja": [
+    190,
+    195
+   ],
+   "zh": [
+    161,
+    170
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.6
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 140
+  },
+  "start": 738.46,
+  "end": 742.58,
+  "sentence": 80
+ },
+ {
+  "ru": "　蓬氏は中腰のまま、俺の本来の衛生課吏員という職務は、ここらへんからそろそろ内部分裂を起こし、哲学的深化にむかいよるぞ、と思う。",
+  "zh": "蓬先生半起着身子，心想，我这卫生课职员原本的职责，到了这儿，也差不多该从里头分裂开来，往哲学的深处走了。",
+  "parent_id": "p0141",
+  "cue_id": "378264eafedb5672a91a7bbbf342fd44",
+  "source_row": 141,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    64
+   ],
+   "zh": [
+    0,
+    52
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.949
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 141
+  },
+  "start": 742.58,
+  "end": 758.83,
+  "sentence": 81
+ },
+ {
+  "ru": "そしてばたりと腰を下ろし、柴田であろうとのど自慢であろうとなんにでもつきあうのである。",
+  "zh": "于是他又一屁股坐下去，管它是柴田还是歌喉擂台赛，什么都奉陪。",
+  "parent_id": "p0141",
+  "cue_id": "9bf79585f78b5ca2bbf027f9adde270b",
+  "source_row": 141,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    64,
+    107
+   ],
+   "zh": [
+    52,
+    82
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.844
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 141
+  },
+  "start": 758.83,
+  "end": 771.02,
+  "sentence": 82
+ },
+ {
+  "ru": "　市民の忠実な公僕であり、水俣市民のひとりである蓬氏は、運転手大塚青年と同様、控え目ではあるが、水俣病になった人々には全身的につきあっていた。",
+  "zh": "蓬先生是市民忠实的公仆，自己也是水俣市民中的一个。同开车的小伙子大塚一样，他虽不声不响，却是全身心地陪着得了水俣病的人们。",
+  "parent_id": "p0142",
+  "cue_id": "278ca908208a5e37a5a61a5bb3e01551",
+  "source_row": 142,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    71
+   ],
+   "zh": [
+    0,
+    61
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.892
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 142
+  },
+  "start": 771.02,
+  "end": 788.25,
+  "sentence": 83
+ },
+ {
+  "ru": "彼の哲学の原理に、少年が突きささってくるのだった。",
+  "zh": "少年直刺进他的哲学根本里来了。",
+  "parent_id": "p0142",
+  "cue_id": "0a384d7bde4c5c2cbe911972b27171a6",
+  "source_row": 142,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    71,
+    96
+   ],
+   "zh": [
+    61,
+    76
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.828
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 142
+  },
+  "start": 788.25,
+  "end": 794.62,
+  "sentence": 84
+ },
+ {
+  "ru": "彼は少年に血縁をすら感じているらしいが、中年男の自分の感受性を羞じているので、",
+  "zh": "看来他对少年甚至生出了骨肉相连的感觉，只是他一个中年男人，羞于自己这份多情，便开口说道，",
+  "parent_id": "p0142",
+  "cue_id": "eba84104a2bb5644af03dbd649e10d2f",
+  "source_row": 142,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    96,
+    135
+   ],
+   "zh": [
+    76,
+    120
+   ]
+  },
+  "ruby": [
+   {
+    "start": 31,
+    "end": 32,
+    "form": "羞",
+    "reading": "は",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.868
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 142
+  },
+  "start": 794.62,
+  "end": 803.1,
+  "sentence": 85
+ },
+ {
+  "ru": "「長嶋がやっぱりいちばん調子のよかねえ。",
+  "zh": "“到底还是长岛状态最好啊。",
+  "parent_id": "p0143",
+  "cue_id": "f1cca2b58387545593eb426ba6605ebb",
+  "source_row": 143,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    20
+   ],
+   "zh": [
+    0,
+    13
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.955
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 143
+  },
+  "start": 803.1,
+  "end": 808.93,
+  "sentence": 86
+ },
+ {
+  "ru": "さあと、終わった。",
+  "zh": "好啦，打完啦。",
+  "parent_id": "p0143",
+  "cue_id": "46d48c93c9b056f7993ee28b1235bf1b",
+  "source_row": 143,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    20,
+    29
+   ],
+   "zh": [
+    13,
+    20
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.714
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 143
+  },
+  "start": 808.93,
+  "end": 810.82,
+  "sentence": 87
+ },
+ {
+  "ru": "あば（そんなら）行こうか九平くん」",
+  "zh": "那咱们走吧，九平？”",
+  "parent_id": "p0143",
+  "cue_id": "9d333c7f593c5ed8a03698d1dbbe9997",
+  "source_row": 143,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    29,
+    46
+   ],
+   "zh": [
+    20,
+    30
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.533
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 143
+  },
+  "start": 810.82,
+  "end": 814.02,
+  "sentence": 88
+ },
+ {
+  "ru": "　などと話しかけるのである。",
+  "zh": "诸如此类。",
+  "parent_id": "p0144",
+  "cue_id": "0b771e9b8ee358d8b22433a6d30ae623",
+  "source_row": 144,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    14
+   ],
+   "zh": [
+    0,
+    5
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 144
+  },
+  "start": 814.02,
+  "end": 817.15,
+  "sentence": 89
+ },
+ {
+  "ru": "ダイヤルに手をかけている少年は、ようやく後むきのまま重く不明瞭な声で答えるのだ。",
+  "zh": "把手搭在调谐旋钮上的少年，终于依旧背朝着他，用沉滞而含混的声音答道。",
+  "parent_id": "p0144",
+  "cue_id": "f2fe53588102521f9adc48de58814ad7",
+  "source_row": 144,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    14,
+    54
+   ],
+   "zh": [
+    5,
+    39
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.917
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 144
+  },
+  "start": 817.15,
+  "end": 829.15,
+  "sentence": 90
+ },
+ {
+  "ru": "「いやばい、殺さるるもね」",
+  "zh": "“不去，会叫人杀了的嘛。”",
+  "parent_id": "p0145",
+  "cue_id": "a32e6e15a77e5c2ab27a4ff20844db91",
+  "source_row": 145,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    13
+   ],
+   "zh": [
+    0,
+    13
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.636
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 145
+  },
+  "start": 829.15,
+  "end": 833.312,
+  "sentence": 91
+ },
+ {
+  "ru": "「殺さるる？",
+  "zh": "“叫人杀了？",
+  "parent_id": "p0146",
+  "cue_id": "63e3cd79f46d5afc98161ec7e139eab2",
+  "source_row": 146,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    6
+   ],
+   "zh": [
+    0,
+    6
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.8
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 146
+  },
+  "start": 833.312,
+  "end": 835.17,
+  "sentence": 92
+ },
+ {
+  "ru": "……なんの、そげんこたなか。",
+  "zh": "……哪儿的话，没那样的事。",
+  "parent_id": "p0146",
+  "cue_id": "00a70233a95a54c284dce74027110096",
+  "source_row": 146,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    6,
+    20
+   ],
+   "zh": [
+    6,
+    19
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 146
+  },
+  "start": 835.17,
+  "end": 837.68,
+  "sentence": 93
+ },
+ {
+  "ru": "熊大のえらか先生たちの来て、よう診てくれよらすとぞ。",
+  "zh": "熊本大学了不起的大夫们来了，要给你好好瞧瞧病哪。",
+  "parent_id": "p0146",
+  "cue_id": "9b1168f407135e6c9d7efb0352b10086",
+  "source_row": 146,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    20,
+    46
+   ],
+   "zh": [
+    19,
+    43
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.929
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 146
+  },
+  "start": 837.68,
+  "end": 842.35,
+  "sentence": 94
+ },
+ {
+  "ru": "小父さんがついとるけん大丈夫じゃが」",
+  "zh": "有叔叔跟着你，管保没事。”",
+  "parent_id": "p0146",
+  "cue_id": "56e2e639c41c555083973a1eaa1d5caa",
+  "source_row": 146,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    46,
+    64
+   ],
+   "zh": [
+    43,
+    56
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.8
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 146
+  },
+  "start": 842.35,
+  "end": 846.39,
+  "sentence": 95
+ },
+ {
+  "ru": "「いや。",
+  "zh": "“不去。",
+  "parent_id": "p0147",
+  "cue_id": "9ac549916fbc5955ac8d2e4afa0f36a1",
+  "source_row": 147,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    4
+   ],
+   "zh": [
+    0,
+    4
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 147
+  },
+  "start": 846.39,
+  "end": 847.88,
+  "sentence": 96
+ },
+ {
+  "ru": "行けば殺さるるもね」",
+  "zh": "去了会叫人杀了的嘛。”",
+  "parent_id": "p0147",
+  "cue_id": "e5aa6e563bca57309b052ff93739b403",
+  "source_row": 147,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    4,
+    14
+   ],
+   "zh": [
+    4,
+    15
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.9
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 147
+  },
+  "start": 847.88,
+  "end": 852.92,
+  "sentence": 97
+ },
+ {
+  "ru": "　蓬氏はしばらく絶句する。",
+  "zh": "蓬先生一时说不出话来。",
+  "parent_id": "p0148",
+  "cue_id": "e55ed37101e35b12931b65cf4a284e42",
+  "source_row": 148,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    13
+   ],
+   "zh": [
+    0,
+    11
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.929
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 148
+  },
+  "start": 852.92,
+  "end": 858.07,
+  "sentence": 98
+ },
+ {
+  "ru": "　そもそも「殺さるるもね」などという発言は、水俣病に対する熊大研究陣の業績や権威や、水俣市行政や、そのリハビリテーション病院（昭和四十年四月に発足した先進的なこの病院は、少年がうんといいさえすれば、ベッドをあけてくれるはずである）が持っている「第三の医学」に対して、はなはだ不穏当で、筋違いの発言であるにちがいない。",
+  "zh": "要说起来，“会叫人杀了的嘛”这种话，对熊本大学研究人员在水俣病方面的业绩和权威，对水俣市的行政工作，对市属康复医院所掌握的“第三医学”，想必都是极不妥当、全不在理的话。这家走在前列的医院成立于昭和四十年四月，只要少年肯点个头，准会给他腾出一张床来。",
+  "parent_id": "p0149",
+  "cue_id": "b8cdf84b53cf552da49b1c7a165da417",
+  "source_row": 149,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    158
+   ],
+   "zh": [
+    0,
+    124
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.891
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 149
+  },
+  "start": 858.07,
+  "end": 896.29,
+  "sentence": 99
+ },
+ {
+  "ru": "　けれども、誰の目にも、若々しかるべきこれからの人生を、全く閉ざされているとしかみえぬ少年が、歴代の水俣病にかかわる衛生課吏員氏たちを撃退し、診察も入院もこばみ、その日も歌謡曲十人抜きのど自慢をきいてねばり、プロ野球で時間を稼ぎ、ある日は角力でだだをこねたあげくに、後ずさって追いつめられるように吐く「殺さるるもね」という言葉は切迫していた。",
+  "zh": "可是，在谁眼里看来，少年今后本该青春焕发的人生，都分明已被彻底封死了。他击退了历任经办水俣病事务的卫生课职员先生们，既不肯就诊，也不肯住院，那天又赖着听流行歌曲连闯十关的歌喉擂台赛，拿职业棒球赛拖延时间，另一天则缠着非听相扑不可。到头来，仿佛一步步后退，给逼得再无退路了，才吐出来的那句“会叫人杀了的嘛”，是何等迫切。",
+  "parent_id": "p0150",
+  "cue_id": "9b69fb55938658bd903fe59446fe0ddc",
+  "source_row": 150,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    171
+   ],
+   "zh": [
+    0,
+    159
+   ]
+  },
+  "ruby": [
+   {
+    "start": 119,
+    "end": 121,
+    "form": "角力",
+    "reading": "すもう",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.866
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 150
+  },
+  "start": 896.29,
+  "end": 935.17,
+  "sentence": 100
+ },
+ {
+  "ru": "　その言葉はもう十年間も、六歳から十六歳まで、そしておそらく終生、水俣病の原因物質を成長期の脳細胞の奥深く染みこませたまま、その原因物質とともに暮らし、それとたたかい（実際彼は毎日こけつまろびつしてたたかっていた）、",
+  "zh": "那句话——已经十年了，从六岁到十六岁，恐怕还要终此一生，引起水俣病的物质深深渗进了他发育期的脑细胞，留在那里。他同那致病物质一道过日子，跟它搏斗，事实上他每天都在跌跌撞撞地跟它搏斗。",
+  "parent_id": "p0151",
+  "cue_id": "6fd625f9582a56bba8ab226a8b7399f3",
+  "source_row": 151,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    108
+   ],
+   "zh": [
+    0,
+    91
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.897
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 151
+  },
+  "start": 935.17,
+  "end": 962.8,
+  "sentence": 101
+ },
+ {
+  "ru": "完全に失明し、手も足も口も満足に動かせず、身近に感じていた人間、姉や、近所の遊び仲間でもあった従兄や従妹などが、病院に行ったまま死んでしまい、自分も殺される、と、のっぴきならず思っていることは、",
+  "zh": "他双目完全失明，手脚、嘴巴，没有一样能随心意动弹。跟他亲近的人，姐姐，还有住在近旁、也是他玩伴的表哥和表妹等人，一去了医院，就此死了。他无论如何也不能不想，自己也会叫人杀了。",
+  "parent_id": "p0151",
+  "cue_id": "177c4fa35f2d512a80e62afd8b1095d7",
+  "source_row": 151,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    108,
+    205
+   ],
+   "zh": [
+    91,
+    178
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.915
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 151
+  },
+  "start": 962.8,
+  "end": 987.18,
+  "sentence": 102
+ },
+ {
+  "ru": "この少年が年月を経るにしたがって、奇怪な無人格性を埋没させてゆく大がかりな有機水銀中毒事件の発生や経過の奥に、すっぽりと囚われていることを意味していた。",
+  "zh": "这意味着，少年整个儿被囚禁在这场大规模有机汞中毒事件的发生与经过的深处，而这场事件那种奇异的、无从指认出人的性质，正随着岁月的推移日渐埋没。",
+  "parent_id": "p0151",
+  "cue_id": "c0f62d4d3aa459b89bbb2800685d12bd",
+  "source_row": 151,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    205,
+    281
+   ],
+   "zh": [
+    178,
+    248
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.897
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 151
+  },
+  "start": 987.18,
+  "end": 1009.03,
+  "sentence": 103
+ },
+ {
+  "ru": "　水俣病を忘れ去らねばならないとし、ついに解明されることのない過去の中にしまいこんでしまわねばならないとする風潮の、半ばは今もずるずると埋没してゆきつつあるその暗がりの中に、少年はたったひとり、とりのこされているのであった。",
+  "zh": "有一股风气，认定非把水俣病忘得干干净净不可，非把它收进那永远也不会弄个水落石出的过去里去不可。那片至今还有一半在一点点沉埋下去的幽暗里，独独撇下了少年一个人。",
+  "parent_id": "p0152",
+  "cue_id": "47dea1d7bba95e7793244fdd6740b292",
+  "source_row": 152,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    112
+   ],
+   "zh": [
+    0,
+    79
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.921
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 152
+  },
+  "start": 1009.03,
+  "end": 1035.642,
+  "sentence": 104
+ }
+]

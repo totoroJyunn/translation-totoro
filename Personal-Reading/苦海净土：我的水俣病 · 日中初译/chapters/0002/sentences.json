@@ -1,0 +1,1963 @@
+[
+ {
+  "ru": "　山中九平について語るとき、水俣市市役所衛生課吏員氏たちは、困惑ともなつかしさともつかぬ表情を破顔させて、",
+  "zh": "说起山中九平，水俣市政府卫生课的职员先生们，脸上便绽出一种说不清是困窘还是怀念的笑容，",
+  "parent_id": "p0074",
+  "cue_id": "fc391b1d9d0c527a9487a0929ad248bb",
+  "source_row": 74,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    53
+   ],
+   "zh": [
+    0,
+    43
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.868
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 74
+  },
+  "start": 7.87,
+  "end": 22.02,
+  "sentence": 0,
+  "idx": 0
+ },
+ {
+  "ru": "「山中九平なあ、いやあ、あの九平しゃんにゃ、かなわんばい」",
+  "zh": "“山中九平啊，哎呀，那位九平小先生，真拿他没法子哟。”",
+  "parent_id": "p0075",
+  "cue_id": "9ca449f0e76a59dc93edde6376d6afc7",
+  "source_row": 75,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    29
+   ],
+   "zh": [
+    0,
+    27
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.655
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 75
+  },
+  "start": 22.02,
+  "end": 28.55,
+  "sentence": 1,
+  "idx": 1
+ },
+ {
+  "ru": "　とおっしゃるのだった。",
+  "zh": "他们总这么说。",
+  "parent_id": "p0076",
+  "cue_id": "26098d585cb95f2da27300cf3ba945ac",
+  "source_row": 76,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    12
+   ],
+   "zh": [
+    0,
+    7
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.9
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 76
+  },
+  "start": 28.55,
+  "end": 32.7,
+  "sentence": 2,
+  "idx": 2
+ },
+ {
+  "ru": "市役所衛生課は彼には音をあげていた。",
+  "zh": "市政府卫生课叫他弄得直告饶。",
+  "parent_id": "p0076",
+  "cue_id": "b19a5d01f2c95734a0e5e67ba4de37aa",
+  "source_row": 76,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    12,
+    30
+   ],
+   "zh": [
+    7,
+    21
+   ]
+  },
+  "ruby": [
+   {
+    "start": 10,
+    "end": 11,
+    "form": "音",
+    "reading": "ね",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.87
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 76
+  },
+  "start": 32.7,
+  "end": 37.78,
+  "sentence": 3,
+  "idx": 3
+ },
+ {
+  "ru": "ことに衛生課吏員、蓬氏は、彼について語るとき目を細め、この少年に一目おいているふうでさえある。",
+  "zh": "尤其是卫生课的职员蓬先生，一说起他就眯起眼睛来，甚至像是对这少年另眼相看。",
+  "parent_id": "p0076",
+  "cue_id": "e6b66670b26b56c5bb0582dcd516d6f3",
+  "source_row": 76,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    30,
+    77
+   ],
+   "zh": [
+    21,
+    58
+   ]
+  },
+  "ruby": [
+   {
+    "start": 9,
+    "end": 10,
+    "form": "蓬",
+    "reading": "よもぎ",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.911
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 76
+  },
+  "start": 37.78,
+  "end": 52.52,
+  "sentence": 4,
+  "idx": 4
+ },
+ {
+  "ru": "　熊本大学医学部の水俣病患者の調査や検診が、水俣市立病院や、さらに現地部落でなされるとき、在宅患者たちにその通達をするのは市役所衛生課である。",
+  "zh": "熊本大学医学部在水俣市立医院，或是下到当地村子里，给水俣病患者做调查、体检时，负责通知在家休养的患者的，是市政府卫生课。",
+  "parent_id": "p0077",
+  "cue_id": "84750d158d7d56c3b229128cb3eca97b",
+  "source_row": 77,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    71
+   ],
+   "zh": [
+    0,
+    60
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.929
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 77
+  },
+  "start": 52.52,
+  "end": 70.77,
+  "sentence": 5,
+  "idx": 5
+ },
+ {
+  "ru": "　衛生課は、患者たちを検診の場所に収容すべき専用バスを持っていた。",
+  "zh": "卫生课有一辆接送患者到体检地点去的专用巴士。",
+  "parent_id": "p0078",
+  "cue_id": "7b5a24512dc35ad281b76e0f70492cdc",
+  "source_row": 78,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    33
+   ],
+   "zh": [
+    0,
+    22
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.881
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 78
+  },
+  "start": 70.77,
+  "end": 78.48,
+  "sentence": 6,
+  "idx": 6
+ },
+ {
+  "ru": "専用バスの運転手、大塚青年は、あたうかぎり一軒一軒の患家近くまで、狭い部落の道を乗り入れるのである。",
+  "zh": "开专车的小伙子大塚，沿着村里窄窄的路往里开，能开多近就开多近，尽量挨家挨户地去接。",
+  "parent_id": "p0078",
+  "cue_id": "cb0b62012d8750eb92b140c439a56aa9",
+  "source_row": 78,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    33,
+    83
+   ],
+   "zh": [
+    22,
+    63
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.891
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 78
+  },
+  "start": 78.48,
+  "end": 91.87,
+  "sentence": 7,
+  "idx": 7
+ },
+ {
+  "ru": "患家のすぐ近くに来てクラクションを鳴らす。",
+  "zh": "到了患者住家跟前，他就按喇叭。",
+  "parent_id": "p0078",
+  "cue_id": "522ce4445cfb5706a75caac3284a8048",
+  "source_row": 78,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    83,
+    104
+   ],
+   "zh": [
+    63,
+    78
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.818
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 78
+  },
+  "start": 91.87,
+  "end": 96.51,
+  "sentence": 8,
+  "idx": 8
+ },
+ {
+  "ru": "すると、たんぼや、切崖や、杉木立や、海沿いの道に、人びとは五人、三人と集まっていたり、家々の路地をゆっくりと出てくるのだった。",
+  "zh": "于是，田边、断崖边、杉树林边、海边的路上，人们有的已经三五成群地等在那里，有的正从各家门前的小巷里慢慢走出来。",
+  "parent_id": "p0078",
+  "cue_id": "223a7b66c75d515c9348f67cbab2773e",
+  "source_row": 78,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    104,
+    167
+   ],
+   "zh": [
+    78,
+    133
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.868
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 78
+  },
+  "start": 96.51,
+  "end": 113.61,
+  "sentence": 9,
+  "idx": 9
+ },
+ {
+  "ru": "　母親や、祖父母に抱かれたり、背負われたりしてくる、首のすわらない胎児性水俣病の子どもたちや、おぼつかない足つきの成人患者たちが寄りそって、海辺や田んぼのわきの道に立っているそのような風景は、やはり、ふつうの田舎のバス停の風景とは異なっていた。",
+  "zh": "患了胎儿性水俣病、脖子还挺不住的孩子们，由母亲或祖父母抱着、背着来的，还有脚步踉跄的成年患者，彼此依偎着，站在海边或稻田旁的路上。这样的情景，毕竟跟一般乡下的巴士站不一样。",
+  "parent_id": "p0079",
+  "cue_id": "a1b5492916855e519fc392c0e3ee9c1c",
+  "source_row": 79,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    122
+   ],
+   "zh": [
+    0,
+    86
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.911
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 79
+  },
+  "start": 113.61,
+  "end": 142.67,
+  "sentence": 10,
+  "idx": 10
+ },
+ {
+  "ru": "　そばを通る人びとは、いくらか身を引く気配で、子どもたちの異形の集団をみて、言葉少なに声をかけてとおり、それはあるときは、人びとのやさしさともみえたが、そうでないときもあるのだった。",
+  "zh": "从旁经过的人，看见这群形貌异样的孩子，身子似乎微微往旁边一让，三言两语打声招呼便走过去了。有时，这看去像是人们的温柔，有时却又不是。",
+  "parent_id": "p0080",
+  "cue_id": "b0d6bf0b5d9553dd978709c645a81c94",
+  "source_row": 80,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    91
+   ],
+   "zh": [
+    0,
+    66
+   ]
+  },
+  "ruby": [
+   {
+    "start": 19,
+    "end": 21,
+    "form": "気配",
+    "reading": "けはい",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.979
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 80
+  },
+  "start": 142.67,
+  "end": 163.99,
+  "sentence": 11,
+  "idx": 11
+ },
+ {
+  "ru": "　子どもたちと人びとが立っているというだけで、田んぼも、泥がはねる道も、波の光も凝固し、人びとは実に控えめな、とまどったような、心を深く屈折させたような顔をして、その上に人なつこい笑顔をいつも浮かべていた。",
+  "zh": "只因孩子们和大人们站在那里，稻田也好，溅着泥浆的路也好，波光也好，全凝固了。人们脸上的神情实在是拘谨极了，像是茫然无措，像是一颗心给折了又折，在这上面，总还浮着一层见人就亲的笑容。",
+  "parent_id": "p0081",
+  "cue_id": "72f85a95fafe5199b2b488be1f9486f2",
+  "source_row": 81,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    103
+   ],
+   "zh": [
+    0,
+    90
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.921
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 81
+  },
+  "start": 163.99,
+  "end": 189.11,
+  "sentence": 12,
+  "idx": 12
+ },
+ {
+  "ru": "　大塚運転手は、この人たちに、",
+  "zh": "司机大塚总是冲着这些人，",
+  "parent_id": "p0082",
+  "cue_id": "56b6ea2be85f5069b89f895449e135c9",
+  "source_row": 82,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    15
+   ],
+   "zh": [
+    0,
+    12
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.611
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 82
+  },
+  "start": 189.11,
+  "end": 194.46,
+  "sentence": 13,
+  "idx": 13
+ },
+ {
+  "ru": "「よう、とも子ちゃん、来たかい」",
+  "zh": "“哟，小朋子，来啦！”",
+  "parent_id": "p0083",
+  "cue_id": "6a15195f15475e0f8d59cd8f9cf57bc6",
+  "source_row": 83,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    16
+   ],
+   "zh": [
+    0,
+    11
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.917
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 83
+  },
+  "start": 194.46,
+  "end": 197.76,
+  "sentence": 14,
+  "idx": 14
+ },
+ {
+  "ru": "　などと、威勢のいい声をかけるのだった。",
+  "zh": "这么精神十足地吆喝一声。",
+  "parent_id": "p0084",
+  "cue_id": "f009a8d0523754ac9a240fe4ef05d462",
+  "source_row": 84,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    20
+   ],
+   "zh": [
+    0,
+    12
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 84
+  },
+  "start": 197.76,
+  "end": 202.63,
+  "sentence": 15,
+  "idx": 15
+ },
+ {
+  "ru": "　そして、この青年が力を入れて、バタンと扉をしめると、バスの中に、微妙な変化が、外の風景の中にいたときの、不安げな様子とはちがう変化が起きるのを私はいつも感じていた。",
+  "zh": "每回这小伙子一使劲，砰的一声关上门，我总觉出车里起了微妙的变化，跟方才置身外面那片风景时那副忐忑不安的模样不同了。",
+  "parent_id": "p0085",
+  "cue_id": "078ace4e8bbe568b975b061d34662227",
+  "source_row": 85,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    83
+   ],
+   "zh": [
+    0,
+    57
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.968
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 85
+  },
+  "start": 202.63,
+  "end": 223.7,
+  "sentence": 16,
+  "idx": 16
+ },
+ {
+  "ru": "それはおおかた、口のきけない子どもたちのあげる、かすかな声や、なめらかにほぐされてくる大人たちの会話であった。",
+  "zh": "这变化大抵来自不会说话的孩子们发出的细微声音，和大人们渐渐舒展开来、流畅起来的谈话声。",
+  "parent_id": "p0085",
+  "cue_id": "a294064a8f3a5d2483a2cec8132e874c",
+  "source_row": 85,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    83,
+    138
+   ],
+   "zh": [
+    57,
+    100
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.873
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 85
+  },
+  "start": 223.7,
+  "end": 236.19,
+  "sentence": 17,
+  "idx": 17
+ },
+ {
+  "ru": "十歳前後になった子どもたちは、母親や祖父の腕の中で、たいがい首を仰向けにがくんと背中の方にたれて、バスの外の景色を感じていた。",
+  "zh": "十岁上下的孩子们，在母亲或祖父的怀抱里，大多仰着脸，脖子往后一折，脑袋垂向背后，感受着巴士外头的景色。",
+  "parent_id": "p0085",
+  "cue_id": "97626481c6c75ea585093a735404ee4f",
+  "source_row": 85,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    138,
+    201
+   ],
+   "zh": [
+    100,
+    151
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.959
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 85
+  },
+  "start": 236.19,
+  "end": 252.06,
+  "sentence": 18,
+  "idx": 18
+ },
+ {
+  "ru": "子どもたちの視力は、まるで見えなかったり、視野が極度に狭められていた。",
+  "zh": "这些孩子，要么全然看不见，要么视野缩得极窄。",
+  "parent_id": "p0085",
+  "cue_id": "6b35c005b9fb5394a00069dfc712f397",
+  "source_row": 85,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    201,
+    236
+   ],
+   "zh": [
+    151,
+    173
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.865
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 85
+  },
+  "start": 252.06,
+  "end": 259.5,
+  "sentence": 19,
+  "idx": 19
+ },
+ {
+  "ru": "発語を阻止されている子どもたちのあげる微妙な声やその視線からは、みかけの「四肢の異常姿態」つまり、硬直して鳥のようになったかぼそいその手足を、胸に抱くようにしている小さな彼らが、バスに乗せられたことを非常に喜んでいるのがわかったし、大人たちは、そのような子どもたちをみくらべて微笑しあい、心をほぐしたようにおしゃべりをはじめるのだった。",
+  "zh": "从这些失去了说话能力的孩子发出的微妙声音里，从他们的视线里，可以看出，外表呈现“四肢姿态异常”，也就是说，把细弱得僵成鸟爪似的手脚仿佛抱在胸前的这些小人儿，能给人抱上巴士，心里是多么欢喜。大人们瞧瞧这个孩子，又瞧瞧那个孩子，相视一笑，像是心里的结也松开了，攀谈起来。",
+  "parent_id": "p0085",
+  "cue_id": "40be45276d2858c5b725a6fa846fd79b",
+  "source_row": 85,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    236,
+    404
+   ],
+   "zh": [
+    173,
+    306
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.902
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 85
+  },
+  "start": 259.5,
+  "end": 296.61,
+  "sentence": 20,
+  "idx": 20
+ },
+ {
+  "ru": "　そのようなバスの中の様子は、ことに水俣病発生いらい、人びとが、バスの外の、つまり自分たちが生まれ育ち住みつき、暮らしをたててきた故郷の景色の中に、いつもすっぽりと入りきれないで暮らしてきたことを物語っていた。",
+  "zh": "巴士里这番光景，道出了人们这些年来是怎样过日子的。尤其自打出了水俣病，他们始终没法把自己完完全全融进车外那片风景里去，那可是他们生在那里、长在那里、安家立命在那里的故乡的风景啊。",
+  "parent_id": "p0086",
+  "cue_id": "77f94f8856585ac499268d61c4a8b0d5",
+  "source_row": 86,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    105
+   ],
+   "zh": [
+    0,
+    89
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.948
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 86
+  },
+  "start": 296.61,
+  "end": 321.85,
+  "sentence": 21,
+  "idx": 21
+ },
+ {
+  "ru": "大塚運転手が、バタンとバスの扉をしめ、",
+  "zh": "司机大塚砰地关上车门，",
+  "parent_id": "p0086",
+  "cue_id": "83fba73449cd536581194a57c55b9f12",
+  "source_row": 86,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    105,
+    124
+   ],
+   "zh": [
+    89,
+    100
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.667
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 86
+  },
+  "start": 321.85,
+  "end": 326.73,
+  "sentence": 22,
+  "idx": 22
+ },
+ {
+  "ru": "「そうら、行くぞ」",
+  "zh": "“好嘞，走喽！”",
+  "parent_id": "p0087",
+  "cue_id": "7c4e552cc1b55bf4970383d4a53aed6f",
+  "source_row": 87,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    9
+   ],
+   "zh": [
+    0,
+    8
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 87
+  },
+  "start": 326.73,
+  "end": 328.5,
+  "sentence": 23,
+  "idx": 23
+ },
+ {
+  "ru": "　というようなかけ声をかけてハンドルを握ると、人びとは安堵し、なごやかさを取りもどし、凝固していた外の風景から解きはなたれて、運転手青年の存在などはすっかり忘れてしまったようにみえるほど、自然なバスの中の光景になるのであった。",
+  "zh": "他这样招呼一声，握住方向盘，人们就安下心来，重又和和气气，从外面凝固了的风景里解脱出来了。车里的光景变得那么自然，简直像是大家已经把开车的小伙子忘得一干二净了。",
+  "parent_id": "p0088",
+  "cue_id": "00bb97e28c1d5e03844549516b984d41",
+  "source_row": 88,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    113
+   ],
+   "zh": [
+    0,
+    80
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.827
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 88
+  },
+  "start": 328.5,
+  "end": 351.92,
+  "sentence": 24,
+  "idx": 24
+ },
+ {
+  "ru": "　この青年は、「よう」とか「やあ」とか、かけ声のような挨拶を、返事のできない子どもたちにかけるほかは、おおかたむっつりと口をひき結び、子どもたちのくたくたと扱いにくい体を座席に乗せることを吏員氏とともに手伝ったりして、運転手席に戻ると、目元の微笑を消して、どこかおこってさえ見える顔つきをしていた。",
+  "zh": "这小伙子除了冲着没法答话的孩子们“哟”“嗨”地吆喝一声，算是打了招呼，大半时候总是闷声不响，紧紧抿着嘴。他和市政府的职员一道，帮着把孩子们软塌塌、无从着手的身子安顿到座位上去，等回到驾驶座，眼角那点笑意便消失了，脸上甚至有几分像在生气。",
+  "parent_id": "p0089",
+  "cue_id": "dbe1921340995abe8b8d39f4055098c7",
+  "source_row": 89,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    149
+   ],
+   "zh": [
+    0,
+    118
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.881
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 89
+  },
+  "start": 351.92,
+  "end": 382.13,
+  "sentence": 25,
+  "idx": 25
+ },
+ {
+  "ru": "それは彼が、不必要なお世辞をひとつも持っていないことを現わしていた。",
+  "zh": "那张脸表明，他连一句多余的客套话也没有。",
+  "parent_id": "p0089",
+  "cue_id": "c279864dc3ca583bb2deaa73ae277350",
+  "source_row": 89,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    149,
+    183
+   ],
+   "zh": [
+    118,
+    138
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 89
+  },
+  "start": 382.13,
+  "end": 391.77,
+  "sentence": 26,
+  "idx": 26
+ },
+ {
+  "ru": "　彼の水俣病の人たちに接する態度はいつもこんなふうだった。",
+  "zh": "他跟得了水俣病的人相处，向来如此。",
+  "parent_id": "p0090",
+  "cue_id": "1b021ac7227f5a95861f50165e376d71",
+  "source_row": 90,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    29
+   ],
+   "zh": [
+    0,
+    17
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.938
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 90
+  },
+  "start": 391.77,
+  "end": 398.02,
+  "sentence": 27,
+  "idx": 27
+ },
+ {
+  "ru": "彼は押しつけがましく表にあらわれるあの善意というものを、むっつりと武骨な、それでいてどことなく愛嬌のある顔の奥にかくしていた。",
+  "zh": "他把那往往要露在面上、硬塞给人家的所谓善意，藏在一张寡言粗笨、却又不知哪里有几分讨人喜欢的脸后头。",
+  "parent_id": "p0090",
+  "cue_id": "f6fb3a4930695dcca5a0aeb572fc4681",
+  "source_row": 90,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    29,
+    92
+   ],
+   "zh": [
+    17,
+    66
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.829
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 90
+  },
+  "start": 398.02,
+  "end": 412.2,
+  "sentence": 28,
+  "idx": 28
+ },
+ {
+  "ru": "むしろ彼は、自分でもわからないままに、蓄積されてゆくいきどおりをためこんでいて、始末に困っているようにさえみえる。",
+  "zh": "倒不如说，他仿佛连自己也不明白，心里怎么就一天天积了一肚子愤懑，正愁不知该拿它怎么办才好。",
+  "parent_id": "p0090",
+  "cue_id": "67fb5cb17f715b318751dbd6d8cdc73f",
+  "source_row": 90,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    92,
+    149
+   ],
+   "zh": [
+    66,
+    111
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.932
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 90
+  },
+  "start": 412.2,
+  "end": 424.37,
+  "sentence": 29,
+  "idx": 29
+ },
+ {
+  "ru": "　それはたしかに、昔から水俣川の上流に住み海辺の友だちと行き来して育ってきた彼の、同じ故郷を持つもの同士への本能的な連帯心のようなものでもあった。",
+  "zh": "他从小住在水俣川上游，跟海边的朋友们你来我往长大的，那也确像是同乡之间本能地生出的一份休戚与共的情意。",
+  "parent_id": "p0091",
+  "cue_id": "1ca42ed3eaac59ec834880725e868fa6",
+  "source_row": 91,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    73
+   ],
+   "zh": [
+    0,
+    51
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.87
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 91
+  },
+  "start": 424.37,
+  "end": 442.49,
+  "sentence": 30,
+  "idx": 30
+ },
+ {
+  "ru": "水俣病事件に対する水俣市の住民の、幾通りもの微妙な反応の現われ方のうち、彼の態度は、実にもっともであり、それはこの土地をめぐっている地下水のような、尽きぬやさしさをあらわしていた。",
+  "zh": "水俣市民对水俣病事件有种种微妙的反应，表露出来的方式也各不相同，他这样的态度实在是再自然不过了，流露出一种像这片土地下四处流转的地下水一样，永不枯竭的温柔。",
+  "parent_id": "p0091",
+  "cue_id": "e4b2ae40c5e550f4bed35f29b1f138b4",
+  "source_row": 91,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    73,
+    163
+   ],
+   "zh": [
+    51,
+    129
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.899
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 91
+  },
+  "start": 442.49,
+  "end": 466.15,
+  "sentence": 31,
+  "idx": 31
+ },
+ {
+  "ru": "　水俣病発生当時、青年は、市内のタクシーの運転手をしていた。",
+  "zh": "水俣病刚发生时，小伙子在市里开出租车。",
+  "parent_id": "p0092",
+  "cue_id": "7dcea6a1cc635d80a217f04f7d14eb88",
+  "source_row": 92,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    30
+   ],
+   "zh": [
+    0,
+    19
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.842
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 92
+  },
+  "start": 466.15,
+  "end": 472.37,
+  "sentence": 32,
+  "idx": 32
+ },
+ {
+  "ru": "あの騒ぎの中で、彼は、全国からどっとやってきた報道関係者や、厚生省、「ナニナニ省」などの役人や、国会議員たちや、そしてえたいの知れぬ学者らしき人物などを乗せて走りまわっていたのである。",
+  "zh": "那一片纷乱当中，他载着从全国各地一下子涌来的新闻记者，厚生省和“什么什么省”的官员，国会议员，还有些来历不明、像是学者一样的人物，东奔西跑。",
+  "parent_id": "p0092",
+  "cue_id": "3249e84a55d65ef098d46a86e0b80f60",
+  "source_row": 92,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    30,
+    122
+   ],
+   "zh": [
+    19,
+    89
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.899
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 92
+  },
+  "start": 472.37,
+  "end": 492.06,
+  "sentence": 33,
+  "idx": 33
+ },
+ {
+  "ru": "　水俣病で来たなと思える彼のお客の行先は、日窒工場であり、湯の児温泉であり、大和屋旅館であり、それから市立病院であり、市役所であり、さまざまであったが、よそから来て、患家や、部落にせっせと通ったのは熊大医学陣であり、そうしたことを通じて彼なりの判断を水俣病全体に持っているらしくみえたが、みずから進んではそのようなことを口にはしないのである。",
+  "zh": "乘客当中，一看就是为水俣病来的那些人，有上日窒工厂去的，有上汤之儿温泉去的，有去大和屋旅馆的，还有去市立医院、去市政府的，去哪儿的都有。而从外地来了，一趟趟勤往患者家里、村子里跑的，是熊本大学的医学研究人员。经过这些事，看来他对水俣病的整个来龙去脉，已有了他自己的判断，不过他从不主动开口讲这些事。",
+  "parent_id": "p0093",
+  "cue_id": "85ac079cc2925cbc8fbc3acf2b79379a",
+  "source_row": 93,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    171
+   ],
+   "zh": [
+    0,
+    149
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.871
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 93
+  },
+  "start": 492.06,
+  "end": 530.96,
+  "sentence": 34,
+  "idx": 34
+ },
+ {
+  "ru": "　市役所衛生課の運転手になった彼のバスに乗りこみ彼がバタンと扉をしめると、小さな患者たちも、大人たちも、安心して、バスの窓から入る風に、「しのぶちゃん」の頭から、ふわりと小さな花帽子が飛んだということだけでもうバス全体が、はしゃいで笑み崩れるのであった。",
+  "zh": "如今他成了市政府卫生课的司机，大家上了他的巴士，他砰地把门一关，小患者也好，大人们也好，心里都踏实了。哪怕只是车窗里吹进一阵风，把“小忍”头上那顶小花帽轻飘飘吹跑了，整车的人就都欢腾起来，笑作一团。",
+  "parent_id": "p0094",
+  "cue_id": "a134e4f374805ee09f65ec3c7e0d7584",
+  "source_row": 94,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    127
+   ],
+   "zh": [
+    0,
+    99
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.965
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 94
+  },
+  "start": 530.96,
+  "end": 563.12,
+  "sentence": 35,
+  "idx": 35
+ },
+ {
+  "ru": "　昭和二十九年から三十四年にかけて、水俣病の多発した部落の漁家に出生した子どもたちのうち、脳性小児麻痺様の子どもたちの部落集中率の高さがいぶかられていたが、三十七年十一月、水俣病診査会はこれら子どもたちのうちまず十七名を、三十九年三月末に六名を、計二十三名が、胎児性水俣病であると発表した。",
+  "zh": "昭和二十九年至三十四年间，在水俣病多发村落的渔家出生的孩子当中，出现了症状酷似小儿脑性瘫痪的孩子，如此高比例地集中在这些村落里，早就惹人疑惑。三十七年十一月，水俣病诊查会先公布其中十七名，三十九年三月底又公布六名，共计二十三名，患的都是胎儿性水俣病。",
+  "parent_id": "p0095",
+  "cue_id": "a8680b7468485883a1063965757ffc25",
+  "source_row": 95,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    145
+   ],
+   "zh": [
+    0,
+    125
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.906
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 95
+  },
+  "start": 563.12,
+  "end": 602.62,
+  "sentence": 36,
+  "idx": 36
+ },
+ {
+  "ru": "子どもたちは、母親の胎内ですでに有機水銀に侵されて、この世に生を受けたのであった。",
+  "zh": "孩子们还在母亲腹中，便已受了有机汞的侵害，就这样来到了人世。",
+  "parent_id": "p0095",
+  "cue_id": "82e9cde5ea8957c18aa887704d86188a",
+  "source_row": 95,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    145,
+    186
+   ],
+   "zh": [
+    125,
+    155
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.872
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 95
+  },
+  "start": 602.62,
+  "end": 614.53,
+  "sentence": 37,
+  "idx": 37
+ },
+ {
+  "ru": "　胎児性水俣病の発生地域は、水俣病発生地域を正確に追い、「神の川」の先部落、鹿児島県出水市米ノ津町から、熊本県水俣市に入り芦北郡田浦におよんだのである。",
+  "zh": "胎儿性水俣病的发病区域丝毫不差地沿袭了水俣病的发病区域，从“神之川”那头的村子，鹿儿岛县出水市米之津町，进入熊本县水俣市，一直延伸到芦北郡田浦。",
+  "parent_id": "p0096",
+  "cue_id": "d00c3819364655cd915361d5e0345166",
+  "source_row": 96,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    76
+   ],
+   "zh": [
+    0,
+    72
+   ]
+  },
+  "ruby": [
+   {
+    "start": 61,
+    "end": 63,
+    "form": "芦北",
+    "reading": "あしきた",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.865
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 96
+  },
+  "start": 614.53,
+  "end": 635.49,
+  "sentence": 38,
+  "idx": 38
+ },
+ {
+  "ru": "誕生日が来ても、二年目が来ても、子どもたちは歩くことはおろか、這うことも、しゃべることも、箸を握って食べることもできなかった。",
+  "zh": "周岁到了，第二个年头也到了，孩子们别说走路，连爬也不会爬，话也不会说，筷子也不会拿来吃饭。",
+  "parent_id": "p0096",
+  "cue_id": "d202e267f94958928be7707b957ecb1d",
+  "source_row": 96,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    76,
+    139
+   ],
+   "zh": [
+    72,
+    117
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.938
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 96
+  },
+  "start": 635.49,
+  "end": 652.72,
+  "sentence": 39,
+  "idx": 39
+ },
+ {
+  "ru": "ときどき正体不明の痙攣やひきつけを起こすのである。",
+  "zh": "时不时还发作一阵说不清由来的痉挛、抽风。",
+  "parent_id": "p0096",
+  "cue_id": "8dca141485495a2fb7b946dfbbffafa8",
+  "source_row": 96,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    139,
+    164
+   ],
+   "zh": [
+    117,
+    137
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.933
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 96
+  },
+  "start": 652.72,
+  "end": 659.39,
+  "sentence": 40,
+  "idx": 40
+ },
+ {
+  "ru": "魚を食べたこともない乳幼児が、水俣病だとは母親たちも思いあたるはずもなく、診定をうけるまで、市内の病院をまわり歩き、その治療費のため、舟や漁具を売り払って借財をこしらえたりしていた。",
+  "zh": "连鱼都没吃过一口的婴幼儿，得的竟是水俣病，做母亲的哪里想得到。在确诊以前，她们跑遍了市里的医院，为了付医药费，卖光了船和渔具，还背上了债。",
+  "parent_id": "p0096",
+  "cue_id": "82cc05ba8efd5014888a63bb9355e4a2",
+  "source_row": 96,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    164,
+    255
+   ],
+   "zh": [
+    137,
+    206
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.857
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 96
+  },
+  "start": 659.39,
+  "end": 680.93,
+  "sentence": 41,
+  "idx": 41
+ },
+ {
+  "ru": "　四年たち、五年たちするうちに、子どもたちはやむをえず、村道の奥の家々に、一日の大半をひとりで寝ころがされたまま、枕元を走りまわる猫の親子や、舟虫や、家の外で働く肉親の気配を全身で感じながら暮らしてきたのである。",
+  "zh": "四年过去，五年过去，无可奈何，孩子们便被独个儿搁在村道深处的一家家屋子里，一天大半光阴躺在那里，浑身上下感受着枕边跑来跑去的母猫和小猫、海蟑螂，感受着亲人在屋外做活的气息，就这么过了下来。",
+  "parent_id": "p0097",
+  "cue_id": "9797b88a1dcd5d35aa3ae9285ff1719e",
+  "source_row": 97,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    106
+   ],
+   "zh": [
+    0,
+    94
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.937
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 97
+  },
+  "start": 680.93,
+  "end": 709.24,
+  "sentence": 42,
+  "idx": 42
+ },
+ {
+  "ru": "　いくらか這いまわったり、なまじよろりと立つことのできる子の方がむしろ、配慮を要した。",
+  "zh": "倒是那些多少能爬几步，偏又能摇摇晃晃站起来的孩子，更得费心照料。",
+  "parent_id": "p0098",
+  "cue_id": "4ec53befe2bd5638b2396452c58223b2",
+  "source_row": 98,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    43
+   ],
+   "zh": [
+    0,
+    32
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.837
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 98
+  },
+  "start": 709.24,
+  "end": 717.46,
+  "sentence": 43,
+  "idx": 43
+ },
+ {
+  "ru": "　コタツやイロリの火の中に落ちこんだり、あがり框から転げ落ちたりせぬよう、そこらを這ったり立ったりできるほどのゆるみを与えられて、背負い帯などで、柱に、皮脂のうすいおなかをつないでおかねばならない。",
+  "zh": "为免他们栽进被炉或地炉的火里，或从上屋的木台沿上滚下来，只好用背孩子的布带之类，兜住那没几两油水的小肚皮，把人拴在柱子上，留出够他们在附近爬一爬、站一站的松紧。",
+  "parent_id": "p0099",
+  "cue_id": "f4001b0bafbd5230bcc981026959ae2a",
+  "source_row": 99,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    99
+   ],
+   "zh": [
+    0,
+    80
+   ]
+  },
+  "ruby": [
+   {
+    "start": 23,
+    "end": 24,
+    "form": "框",
+    "reading": "がまち",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.91
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 99
+  },
+  "start": 717.46,
+  "end": 736.51,
+  "sentence": 44,
+  "idx": 44
+ },
+ {
+  "ru": "それでも掘りゴタツに落ちてしまったりして火傷し、縁からおちた打傷など、多少の生傷は、たいていの子どもが持っていた。",
+  "zh": "即便这样，还是会掉进地坑式的被炉里烫伤，从走廊边沿摔下来跌青了身子，几乎每个孩子都多多少少带着新伤。",
+  "parent_id": "p0099",
+  "cue_id": "e7e8d5d836165de9920ace8f642a1279",
+  "source_row": 99,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    99,
+    156
+   ],
+   "zh": [
+    80,
+    130
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.885
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 99
+  },
+  "start": 736.51,
+  "end": 750.19,
+  "sentence": 45,
+  "idx": 45
+ },
+ {
+  "ru": "コタツに落ちても、おおかたの子が助けを呼ぶことはできないのである。",
+  "zh": "就是掉进了被炉，多半孩子也叫不出一声救命。",
+  "parent_id": "p0099",
+  "cue_id": "ada29aeede815af691d909325bfdc3d1",
+  "source_row": 99,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    156,
+    189
+   ],
+   "zh": [
+    130,
+    151
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.875
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 99
+  },
+  "start": 750.19,
+  "end": 760.73,
+  "sentence": 46,
+  "idx": 46
+ },
+ {
+  "ru": "　この子たちのうちには、やはり水俣病で父や姉や兄をなくしている子もいるが、父や兄姉のことはおろか、自分が生まれもつかぬ胎児性水俣病であることを、まったく自覚することもできないのである。",
+  "zh": "这些孩子里，有的父亲或者哥哥姐姐也是得水俣病死的，别说父亲、哥哥姐姐的事，就连自己得了这原不该随身带到世上来的胎儿性水俣病，他们也一点都意识不到。",
+  "parent_id": "p0100",
+  "cue_id": "f49a3d3ec6b659d2bbcbdc534e8f9aeb",
+  "source_row": 100,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    92
+   ],
+   "zh": [
+    0,
+    73
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.924
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 100
+  },
+  "start": 760.73,
+  "end": 783.92,
+  "sentence": 47,
+  "idx": 47
+ },
+ {
+  "ru": "しかし、兄弟が学校にゆき、親たちが漁や畠に出はらい、がらんとした家の内に、ひとりで柱と体を結びあって暮らさねばならぬことは、子どもたちにとって本意ないことである。",
+  "zh": "可是，兄弟姐妹上学去了，爹娘也全都出海打鱼、下地干活去了，空荡荡的屋子里，独自一人与柱子拴在一起过日子，孩子们心里是万万不情愿的。",
+  "parent_id": "p0100",
+  "cue_id": "1bf44cbc95a85976bec6460afedc0054",
+  "source_row": 100,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    92,
+    173
+   ],
+   "zh": [
+    73,
+    138
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.958
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 100
+  },
+  "start": 783.92,
+  "end": 803.6,
+  "sentence": 48,
+  "idx": 48
+ },
+ {
+  "ru": "　ひとりで何年も寝ころがされている子たちのまなざしは、どのように思惟的な眸よりもさらに透視的であり、十歳そこそこの生活感情の中で孤独、孤絶こそもっとも深く培われたのであり、だからこの子たちがバスに乗り、その貌が一途に家の外の空にむけてかがやくとしても不思議ではなかった。",
+  "zh": "给人独个儿搁在那里，一躺就是好几年的孩子们，那目光比怎样善于沉思的眼睛都更能看穿事物。他们活了才十来年，滋养得最深厚的感情，便是孤独，是与世隔绝的孤寂。所以，孩子们一上巴士，一张脸只管朝着屋外的天空发起光来，也就毫不奇怪了。",
+  "parent_id": "p0101",
+  "cue_id": "9b81282eedf05441ae9a3d3268892ec0",
+  "source_row": 101,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    135
+   ],
+   "zh": [
+    0,
+    112
+   ]
+  },
+  "ruby": [
+   {
+    "start": 36,
+    "end": 37,
+    "form": "眸",
+    "reading": "ひとみ",
+    "source": "epub"
+   },
+   {
+    "start": 77,
+    "end": 78,
+    "form": "培",
+    "reading": "つちか",
+    "source": "epub"
+   },
+   {
+    "start": 103,
+    "end": 104,
+    "form": "貌",
+    "reading": "かお",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.862
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 101
+  },
+  "start": 803.6,
+  "end": 835.54,
+  "sentence": 49,
+  "idx": 49
+ },
+ {
+  "ru": "洗い立てのおしめを当ててもらい、着物を着かえさせてもらい、肉親の腕に抱きとられる間に、子どもたちはもうバスに乗りにゆくことを、孤独な家の中から外へ出ることを感じ出す。",
+  "zh": "给换上刚洗净的尿布，换过衣裳，给亲人抱进怀里的工夫，孩子们就已觉察到，要坐巴士去了，要从孤零零的屋子里出去了。",
+  "parent_id": "p0101",
+  "cue_id": "452ef71ab5835f768df40663ead090c1",
+  "source_row": 101,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    135,
+    218
+   ],
+   "zh": [
+    112,
+    167
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.898
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 101
+  },
+  "start": 835.54,
+  "end": 852.63,
+  "sentence": 50,
+  "idx": 50
+ },
+ {
+  "ru": "ほぼ十歳前後といっても彼らは例外なく赤んぼのようにあどけなく、バスに乗って病院にゆく、つまり、彼らの家の中よりも異なった「社会」にふれるということへの期待を（もちろん不安とともに）全身であらわしていた。",
+  "zh": "说是大约都在十岁上下，个个却还像婴儿一般天真无邪。他们用整个身子表露着对坐巴士去医院的期待，也就是对接触一个有别于自家屋里的“社会”的期待，当然也伴随着不安。",
+  "parent_id": "p0101",
+  "cue_id": "3c20b5cd2ebd5cc3ad5ce4cb5aaabe13",
+  "source_row": 101,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    218,
+    319
+   ],
+   "zh": [
+    167,
+    246
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.965
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 101
+  },
+  "start": 852.63,
+  "end": 875.79,
+  "sentence": 51,
+  "idx": 51
+ },
+ {
+  "ru": "　そのような様子の子どもたちをみるのは、自分たちの死後、この子がどうなるか、と考えざるをえない親たちにとってはいかにもいじらしく、お互いに今はまだ生きていて抱きあっているという束の間の交感は束の間の慰藉であるのにちがいなく、",
+  "zh": "做父母的不能不想，自己死后，这孩子怎么办呢。看见孩子这副模样，真叫他们又怜又爱。此时此刻，彼此都还活着，还相互拥抱着，这片刻的心意相通，想必也是片刻的慰藉。",
+  "parent_id": "p0102",
+  "cue_id": "3114217f6b2c548490f5b9ecebc41074",
+  "source_row": 102,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    112
+   ],
+   "zh": [
+    0,
+    78
+   ]
+  },
+  "ruby": [
+   {
+    "start": 78,
+    "end": 79,
+    "form": "抱",
+    "reading": "いだ",
+    "source": "epub"
+   },
+   {
+    "start": 88,
+    "end": 89,
+    "form": "束",
+    "reading": "つか",
+    "source": "epub"
+   },
+   {
+    "start": 90,
+    "end": 91,
+    "form": "間",
+    "reading": "ま",
+    "source": "epub"
+   },
+   {
+    "start": 99,
+    "end": 101,
+    "form": "慰藉",
+    "reading": "いしや",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.932
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 102
+  },
+  "start": 875.79,
+  "end": 904.17,
+  "sentence": 52,
+  "idx": 52
+ },
+ {
+  "ru": "専用バスの中は、そのような肉親の情愛がひしひしと切なく、「しのぶちゃん」のご自慢の花帽子が、窓から入る風にふわりと浮きあがり、座席の間の床に落ち、",
+  "zh": "专车里，骨肉亲情这般紧紧逼上心头，叫人心酸。“小忍”那顶她自己顶得意的小花帽，给车窗里吹进来的风轻轻一托，落到座位间的地板上，",
+  "parent_id": "p0102",
+  "cue_id": "dd227adec967565db00930b92bfac59b",
+  "source_row": 102,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    112,
+    185
+   ],
+   "zh": [
+    78,
+    141
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.841
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 102
+  },
+  "start": 904.17,
+  "end": 922.12,
+  "sentence": 53,
+  "idx": 53
+ },
+ {
+  "ru": "しのぶちゃんがきょとんとしてあらぬ方をみて帽子の落ちたことを知らないで（彼女は目も耳も少しわるいので）いるのがさもおかしい、といっては笑み崩れ、バスが横ゆれにゆれ、一光くんと松子ちゃんの頭がぶつかっても、バス中がドッとはしゃぐのであった。",
+  "zh": "小忍却傻愣愣地看着别处，一点儿不知道帽子掉了，她的眼睛耳朵都有点不好使。大伙儿说，这可真逗人呀，便一个个笑得直不起腰。巴士往旁一晃，一光和小松子的脑袋撞在一起，满车又哄的一声欢腾起来。",
+  "parent_id": "p0102",
+  "cue_id": "403e7d6505c95d7c989a69ca4db528e7",
+  "source_row": 102,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    185,
+    304
+   ],
+   "zh": [
+    141,
+    233
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.858
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 102
+  },
+  "start": 922.12,
+  "end": 946.83,
+  "sentence": 54,
+  "idx": 54
+ }
+]

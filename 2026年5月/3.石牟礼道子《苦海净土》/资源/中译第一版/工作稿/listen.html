@@ -1,0 +1,123 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>苦海净土 · 我的水俣病　|　听校稿</title>
+<style>
+:root{color-scheme:light;--paper:#fbfaf6;--ink:#202e30;--muted:#566a6d;--rule:#d8dcd7;--accent:#155f5e;--wash:#e3efeb;--note:#86502c;--sz:20px}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);margin:0;font:15px/1.55 system-ui,sans-serif}main,.wrap{max-width:1290px;margin:auto;padding:0 4vw}
+header{position:sticky;top:0;background:var(--paper);z-index:3;border-bottom:1px solid var(--rule);box-shadow:0 5px 15px #14202106}.wrap{padding-top:13px;padding-bottom:12px}.line{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.line+.line{margin-top:10px}h1{font:600 21px/1.45 "Songti SC",serif;margin:0;letter-spacing:.08em}.sub,#status{font-size:13px;color:var(--muted)}#status{margin-left:auto}button,select,input::file-selector-button,summary{border-radius:7px;border:1px solid var(--rule);background:transparent;font:inherit;color:var(--ink);cursor:pointer;padding:6px 11px;max-width:100%}button:hover,summary:hover{background:var(--wash)}button:disabled{opacity:.45;cursor:default}
+button.on,.accent{color:white;background:var(--accent);border-color:var(--accent)}.accent:hover,button.on:hover{background:#357670}select{min-width:0}#chapter,#tracks{max-width:275px;flex:1}.audio{min-width:250px;flex:2;height:36px}#hint{color:var(--note);font-size:14px}#hint:empty{display:none}
+h2{font:600 32px/1.35 "Songti SC",serif;margin:25px 0 5px}h3{font-size:1.2em}
+article{display:grid;grid-template-columns:1fr 1fr;column-gap:4vw;row-gap:8px;padding:22px 4px 25px;border-bottom:1px solid var(--rule);scroll-margin-top:var(--offset,170px);overflow-wrap:anywhere}article.active{box-shadow:inset 3px 0 var(--accent);padding-left:14px;background:linear-gradient(90deg,var(--wash),transparent 40%)}article.title .ja,article.title .zh{font-weight:bold;color:var(--accent)}
+article .tools{grid-column:1/-1;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);flex-wrap:wrap}article button{padding:3px 8px;font-size:13px}article .number{font-variant-numeric:tabular-nums;color:var(--muted);letter-spacing:.06em}article .flag{color:var(--note)}.ja,.zh,textarea{font:var(--sz)/1.95 "Songti SC","Noto Serif CJK SC",serif;white-space:pre-wrap}.ja{font:calc(var(--sz) - 1px)/1.95 "Hiragino Mincho ProN","Yu Mincho",serif;color:var(--muted)}.zh{cursor:text}.zh:focus-visible,textarea:focus,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+textarea{resize:vertical;width:100%;background:var(--paper);color:var(--ink);padding:4px 8px;border:1px solid var(--rule);border-radius:5px}.only .ja{display:none}.only article{grid-template-columns:1fr}.only main{max-width:860px}.edited .number{color:var(--accent);font-weight:bold}section{display:flex;gap:12px;margin:28px 0 80px}#next{margin-left:auto}dialog{color:var(--ink);background:var(--paper);border:1px solid var(--rule);padding:24px;border-radius:16px;width:min(92vw,520px)}dialog::backdrop{background:#14272d55}dialog p{font-size:15px}dialog label{display:block;margin:16px 0}.sr{font-size:13px;color:var(--muted)}
+@media(max-width:820px){.wrap{padding:9px 3vw}.line{gap:5px}.sub{display:none}button,select{font-size:13px;padding:6px 7px}h1{font-size:17px}#status{font-size:12px}.audio{min-width:175px;width:100%}.line+.line{margin-top:6px}article{grid-template-columns:1fr;gap:12px}#chapter,#tracks{flex:auto;max-width:48%;width:40%}.ja{font-size:16px}#status{flex:auto}#hint{font-size:12px}}
+@media(prefers-color-scheme:dark){:root{--paper:#191f25;--ink:#f0ebe0;--muted:#b6bfc4;--rule:#35434b;--accent:#8dd1bb;--wash:#263c3d;--note:#f2ba88;color-scheme:dark}button.on,.accent{color:#102c27}button.on:hover,.accent:hover{background:#92dfcc}}
+@media print{header,section,.tools,#intro{display:none!important}article{break-inside:avoid;border:0;padding:7px}:root{--sz:13pt;--ink:black;--paper:white;--muted:#333;--wash:white}}
+</style>
+<header><div class="wrap">
+<div class="line"><h1>苦海净土</h1><span class="sub">我的水俣病　·　石牟礼道子　/　中文初译 · 待校</span><span id="status"></span>
+<button id="lang">只看中文</button><button id="backup" class="accent">导出校对稿</button><button id="help">选项</button></div>
+<div class="line"><select id="chapter" aria-label="选择篇章"></select><select id="tracks" aria-label="选择朗读录音"></select>
+<audio controls preload="metadata" class="audio"></audio><button id="back">退 5 秒</button><button id="ahead">进 5 秒</button>
+<select id="rate" aria-label="播放速度"><option>0.7×</option><option>0.8×</option><option>0.9×</option><option selected>1×</option><option>1.1×</option><option>1.25×</option><option>1.5×</option></select></div><div id="hint"></div></div></header>
+<main><p id="intro" class="sr">按小节配听，句段位置由你选择。点「修改」或双击中文即可校对。改动暂存在当前浏览器，请定期导出校对稿。</p><div id="page"></div><section><button id="prev">上一节</button><button id="next">下一节</button></section></main>
+<dialog id="settings"><form method="dialog"><div class="line"><strong>听校选项</strong><button style="margin-left:auto">关闭</button></div></form>
+<p>本页读取上一级「资源」文件夹内的原录音。若浏览器未能读取，可在下方一次选取全部 M4A 文件。不会上传。</p>
+<label>手动连接录音　<input type="file" multiple id="files" accept="audio/*,.m4a"></label>
+<label>正文字号　<input id="size" type="range" min="16" max="30" value="20"></label>
+<label><input id="autonext" type="checkbox"> 播完自动接下一轨（录音序号有缺口时停下）</label>
+<p>导出的是含原文、初译、当前译文和核对标记的完整 JSON 文件。浏览器临时数据可能被清理，换浏览器或换电脑前请先导出。导入会先核对底稿。</p>
+<label>导入校对稿　<input type="file" id="load" accept=".json"></label>
+<p id="stats" class="sr"></p></dialog>
+<script type="application/json" id="data">__BOOK__</script>
+<script>
+'use strict';
+const $=x=>document.querySelector(x),book=JSON.parse($('#data').textContent), audio=$('audio'), C=$('#chapter'), T=$('#tracks'), sections=book.sections, tracks=book.tracks,rows=book.rows;
+const key='kuhai-proof-v1:'+book.version, empty=()=>({edits:{},done:{},section:0,track:0,sec:0,focus:null});
+let state=empty(),saved=true;
+try{Object.assign(state,JSON.parse(localStorage.getItem(key))||{})}catch{saved=false}
+const label=id=>state.edits[id]??rows[id-1].zh,localFiles=new Map(),title=id=>label(id).split('\n')[0],size=x=>document.documentElement.style.setProperty('--sz',x+'px');
+function status(){const n=Object.keys(state.edits).length,d=Object.keys(state.done).length;$('#status').textContent=(saved?'':'暂存不可用，请导出 · ')+n+' 处修改　'+d+' / '+(rows.length-31)+' 已核'}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));saved=true}catch{saved=false}status()}
+function hint(t){$('#hint').textContent=t}
+function jump(id){const n=document.getElementById('p'+id);if(n)n.scrollIntoView({block:'start'})}
+function setupMenus(){
+ C.replaceChildren(...sections.map((s,i)=>new Option(s.name,i)));
+ T.replaceChildren(...tracks.map((a,i)=>new Option(String(i+1).padStart(2,'0')+'　'+title(a.section)+' · '+a.part,i)),new Option('无独立同名录音',-1));
+}
+function mark(node){const prev=$('.active');if(prev===node)return;if(prev)prev.classList.remove('active');node.classList.add('active');state.focus=Number(node.id.slice(1))}
+function btn(s,run){let b=document.createElement('button');b.textContent=s;b.onclick=run;return b}
+function draw(s,focus){
+ $('#page').replaceChildren();C.value=s;state.section=s;
+ const section=sections[s];$('#prev').disabled=s===0;$('#next').disabled=s===sections.length-1;
+ const frag=document.createDocumentFragment();
+ for(const row of rows.slice(section.start-1,section.end)){
+  const id=row.id,node=document.createElement('article'),tools=document.createElement('div'),number=document.createElement('span'),ja=document.createElement('div'),zh=document.createElement('div');
+  node.id='p'+id;node.classList.toggle('title',row.heading);node.classList.toggle('edited',id in state.edits);
+  tools.className='tools';number.className='number';number.textContent=String(id).padStart(4,'0');
+  ja.className='ja';ja.lang='ja';ja.textContent=row.ja;zh.className='zh';zh.textContent=label(id);
+  let editor;
+  const toggle=btn('',()=>{if(state.done[id])delete state.done[id];else state.done[id]=true;sync();save()});
+  function sync(){toggle.textContent=state.done[id]?'已核 ✓':'标为已核';toggle.classList.toggle('on',!!state.done[id]);toggle.setAttribute('aria-pressed',!!state.done[id]);node.classList.toggle('edited',id in state.edits);original.hidden=!(id in state.edits)}
+  const original=btn('查看初译',()=>alert(row.zh));
+  function finish(){if(!editor)return;zh.textContent=label(id);editor.replaceWith(zh);editor=null;edit.textContent='修改';sync();save()}
+  const edit=btn('修改',()=>{
+   if(editor){finish();return}
+   const height=zh.offsetHeight;
+   editor=document.createElement('textarea');editor.value=label(id);editor.setAttribute('aria-label','修改第'+id+'段');editor.style.height=Math.max(106,height+30)+'px';edit.textContent='收起';zh.replaceWith(editor);
+   editor.oninput=()=>{if(editor.value===row.zh)delete state.edits[id];else state.edits[id]=editor.value;delete state.done[id];sync();save();editor.style.height='auto';editor.style.height=Math.max(106,editor.scrollHeight+5)+'px'};
+   editor.onkeydown=e=>{if(!e.isComposing&&(e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();finish()}};
+   editor.focus({preventScroll:true});
+  });
+  zh.ondblclick=()=>edit.click();node.addEventListener('focusin',()=>mark(node));node.onclick=()=>{mark(node);save()};
+  tools.append(number,edit,toggle,original);sync();
+  if(row.note){const note=document.createElement('span');note.className='flag';note.textContent=row.note;tools.append(note)}
+  node.append(tools,ja,zh);frag.append(node)
+ }
+ $('#page').append(frag);
+ if(focus&&document.getElementById('p'+focus)){mark(document.getElementById('p'+focus));jump(focus)}
+ else{state.focus=null;window.scrollTo(0,0)}
+}
+function track(i,sec=0,play=false){
+ audio.pause();audio.removeAttribute('src');audio.onloadedmetadata=null;state.track=i;T.value=i;state.sec=sec;hint('');
+ if(i<0){audio.load();hint('本节无独立同名录音。可从录音菜单选择前一轨查听。');return}
+ const a=tracks[i];
+ if(i===34||i===38)hint(i===34?'录音由④跳至⑥，请核对缺号。':'录音由②跳至④，请核对缺号。');
+ audio.onloadedmetadata=()=>{if(sec>0&&sec<audio.duration)audio.currentTime=sec;audio.playbackRate=parseFloat($('#rate').value)};
+ audio.src=localFiles.get(a.file.normalize('NFC'))||'../'+encodeURIComponent(a.file);
+ if(play)audio.play().catch(()=>hint('点播放继续，若无法读取请在「选项」中连接录音。'))
+}
+audio.onerror=()=>{if(audio.getAttribute('src'))hint('未能打开录音。请在「选项」中选择本书的 M4A 文件。')};
+audio.ontimeupdate=()=>{if(audio.readyState&&Number.isFinite(audio.currentTime)&&Math.abs(audio.currentTime-state.sec)>=2){state.sec=audio.currentTime;save()}};
+window.addEventListener('pagehide',()=>{if(audio.readyState)state.sec=audio.currentTime;save()});
+audio.onended=()=>{const i=state.track+1;if(!$('#autonext').checked||i>=tracks.length)return;if(tracks[i].part>1&&tracks[i].part!==tracks[i-1].part+1){hint('下一轨前有缺号，已暂停。请核对后手动选轨。');return}pick(i,true)};
+function go(s){const a=sections[s];draw(s);track(tracks.findIndex(t=>t.section===a.audio));save()}
+function pick(i,play=false){const s=sections.findIndex(a=>a.audio===tracks[i]?.section);if(s>=0&&s!==state.section)draw(s);track(i,0,play);save()}
+C.onchange=()=>go(+C.value);T.onchange=()=>pick(+T.value,!audio.paused);
+$('#prev').onclick=()=>go(+C.value-1);$('#next').onclick=()=>go(+C.value+1);
+$('#rate').onchange=e=>{audio.playbackRate=parseFloat(e.target.value);state.rate=e.target.value;save()};
+$('#back').onclick=()=>{if(audio.readyState)audio.currentTime=Math.max(0,audio.currentTime-5)};
+$('#ahead').onclick=()=>{if(audio.readyState)audio.currentTime=Math.min(audio.duration,audio.currentTime+5)};
+$('#size').oninput=e=>{state.sz=e.target.value;size(state.sz);save()};
+$('#lang').onclick=()=>{state.only=document.body.classList.toggle('only');$('#lang').textContent=state.only?'日中对照':'只看中文';save()};
+$('#files').onchange=e=>{for(const file of e.target.files)localFiles.set(file.name.normalize('NFC'),URL.createObjectURL(file));track(state.track,state.sec);$('#settings').close()};
+$('#help').onclick=()=>{$('#stats').textContent='底稿为第一部，共 '+(rows.length-31)+' 段（含标题），另附原书目录对照。可用 ⌘ + 回车收起编辑框。';$('#settings').showModal()};
+$('#backup').onclick=()=>{
+ const data={version:book.version,book:book.title,position:{section:state.section,track:state.track,sec:state.sec,focus:state.focus},rows:rows.map(r=>({...r,current:label(r.id),checked:!!state.done[r.id]}))};
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));link.download='苦海净土-校对稿-'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+};
+$('#load').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;e.target.value='';
+ try{const b=JSON.parse(await f.text()),d=empty();
+ if(b.version!==book.version||b.rows.length!==rows.length)throw Error();
+ for(let k=0;k<rows.length;k++){const r=b.rows[k],o=rows[k];if(r.id!==o.id||r.ja!==o.ja||r.zh!==o.zh||typeof r.current!=='string'||typeof r.checked!=='boolean')throw Error();if(r.current!==o.zh)d.edits[r.id]=r.current;if(r.checked)d.done[r.id]=true}
+ if(!confirm('导入 '+Object.keys(d.edits).length+' 处修改，替换本页的校对记录？建议先导出当前记录。'))return;
+ state.edits=d.edits;state.done=d.done;$('#settings').close();draw(state.section,state.focus);save()
+ }catch{alert('这份文件与本版底稿不匹配，未导入。')}
+};
+new ResizeObserver(()=>document.documentElement.style.setProperty('--offset',($('header').offsetHeight+10)+'px')).observe($('header'));
+if(state.only){document.body.classList.add('only');$('#lang').textContent='日中对照'}
+if(state.sz){$('#size').value=state.sz;size(state.sz)}
+if(state.rate)$('#rate').value=state.rate;
+setupMenus();draw(state.section,state.focus);track(state.track,state.sec);status();
+</script></html>

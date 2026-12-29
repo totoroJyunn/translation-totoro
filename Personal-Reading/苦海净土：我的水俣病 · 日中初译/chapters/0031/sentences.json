@@ -1,0 +1,920 @@
+[
+ {
+  "ru": "九竜権現さま",
+  "zh": "九龙权现大人",
+  "parent_id": "p0915",
+  "cue_id": "bcddcf29cfae5291aa33e6cbe0272778",
+  "source_row": 915,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    6
+   ],
+   "zh": [
+    0,
+    6
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.5
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 915
+  },
+  "start": 0.52,
+  "end": 6.09,
+  "sentence": 0,
+  "idx": 0
+ },
+ {
+  "ru": "　こえて三十九年初秋──",
+  "zh": "时至昭和三十九年初秋——",
+  "parent_id": "p0916",
+  "cue_id": "bf6a827c3d04502db8e902c5f54bb1a8",
+  "source_row": 916,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    12
+   ],
+   "zh": [
+    0,
+    12
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 916
+  },
+  "start": 6.09,
+  "end": 12.28,
+  "sentence": 1,
+  "idx": 1
+ },
+ {
+  "ru": "　江津野杢太郎少年（９歳─昭和30年11月生）の家（水俣市八ノ窪）の〈床の間〉ともいうべき壁が改装されているのを、わたくしはしげしげと見上げていた。",
+  "zh": "我仰起脸，久久端详着江津野杢太郎小弟弟（九岁，昭和三十年十一月生）家里（水俣市八之洼）那面新近改装过的、该算作“壁龛”的墙。",
+  "parent_id": "p0917",
+  "cue_id": "430558f122b151feafd27cd6ed11b345",
+  "source_row": 917,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    74
+   ],
+   "zh": [
+    0,
+    62
+   ]
+  },
+  "ruby": [
+   {
+    "start": 4,
+    "end": 5,
+    "form": "杢",
+    "reading": "もく",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.796
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 917
+  },
+  "start": 12.28,
+  "end": 34.59,
+  "sentence": 2,
+  "idx": 2
+ },
+ {
+  "ru": "　床の間というものが、その家のほぼいちばん奥のつきあたりに、しつらえられてあるものであるとしたら、まさしく土間から、四畳の畳の一畳ごとに段落のついた窪みを、ひとまたぎした突き当たりの目前の江津野家の壁は、床の間というものであるに相違なく、いやそのような思案をめぐらすまでもなく、一目でこの家の土間に立てば、そこが床の間であり神殿であリ須弥壇であることは見てとれることである。",
+  "zh": "倘若壁龛这东西，总是安设在一户人家差不多最里头、到头了的地方，那么，从泥地间往上一跨，跨过那四张榻榻米一张一落、洼陷下去的地方，迎面便到了头，江津野家的这面墙，无疑就是壁龛了。其实，哪里还用得着这么左思右想，只消往这家的泥地间一站，一眼便看得出，那里是壁龛，是神殿，也是须弥坛。",
+  "parent_id": "p0918",
+  "cue_id": "edd6db97d0a15f3c8fecbbc5f050aa79",
+  "source_row": 918,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    187
+   ],
+   "zh": [
+    0,
+    139
+   ]
+  },
+  "ruby": [
+   {
+    "start": 167,
+    "end": 170,
+    "form": "須弥壇",
+    "reading": "しゆみだん",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.838
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 918
+  },
+  "start": 34.59,
+  "end": 77.12,
+  "sentence": 3,
+  "idx": 3
+ },
+ {
+  "ru": "　わたくしは一種の敬虔な気分にとらわれていた。",
+  "zh": "一种近乎虔敬的心情攫住了我。",
+  "parent_id": "p0919",
+  "cue_id": "75c94990979d5b08ab7d46f5a32592ca",
+  "source_row": 919,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    23
+   ],
+   "zh": [
+    0,
+    14
+   ]
+  },
+  "ruby": [
+   {
+    "start": 9,
+    "end": 11,
+    "form": "敬虔",
+    "reading": "けいけん",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.885
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 919
+  },
+  "start": 77.12,
+  "end": 83.12,
+  "sentence": 4,
+  "idx": 4
+ },
+ {
+  "ru": "「こんだの夏前の梅雨で、どうもこうも、神さんたちの在らす後の壁が、くされ落ちてしもうて、あん衆たちの、坐り工合の悪かろうごたる気のして、変えてさしあげました。",
+  "zh": "“今年入夏前那场梅雨一淋，神仙们背后那堵墙呀，实在没法子，朽得掉下来了。寻思着那几位怕是坐得不舒坦，就给换了。",
+  "parent_id": "p0920",
+  "cue_id": "1445dbd9c3e658c798ae07b7638ca404",
+  "source_row": 920,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    79
+   ],
+   "zh": [
+    0,
+    55
+   ]
+  },
+  "ruby": [
+   {
+    "start": 8,
+    "end": 10,
+    "form": "梅雨",
+    "reading": "ながし",
+    "source": "epub"
+   },
+   {
+    "start": 25,
+    "end": 26,
+    "form": "在",
+    "reading": "お",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.765
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 920
+  },
+  "start": 83.12,
+  "end": 101.37,
+  "sentence": 5,
+  "idx": 5
+ },
+ {
+  "ru": "背中のアッポンポンにほげて、夏の来るちゅうのに寒しゃさす」",
+  "zh": "背后豁开那么个大窟窿，眼看夏天到了，倒叫他们受寒哩。”",
+  "parent_id": "p0920",
+  "cue_id": "a09aad6a87ba57e7819f21095f744f0a",
+  "source_row": 920,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    79,
+    108
+   ],
+   "zh": [
+    55,
+    82
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.833
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 920
+  },
+  "start": 101.37,
+  "end": 108.9,
+  "sentence": 6,
+  "idx": 6
+ },
+ {
+  "ru": "　爺さまと婆さまはこもごも目を細め、我が家の神々さまを仰ぎみる。",
+  "zh": "老爷爷和老婆婆，你一言我一语，眯细了眼睛，仰望自家的众神。",
+  "parent_id": "p0921",
+  "cue_id": "98719009ac165b658028f31a19698007",
+  "source_row": 921,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    32
+   ],
+   "zh": [
+    0,
+    29
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.714
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 921
+  },
+  "start": 108.9,
+  "end": 118.72,
+  "sentence": 7,
+  "idx": 7
+ },
+ {
+  "ru": "　入口のほかに窓というものをつけないでいるこの家内全体が、この日ひとしお韻々たるわだつみのいろこの宮──それはもちろん青木繁流のロマネスクなどではさらさらなく──のごとき景観を呈していたのは、さきごろまで舟虫の食った破れ舟の舟板が、重々しくこの家の神棚の後ろの壁にうちつけられていたのが、ひときわ青み渡った波形のエスロン板にとり替えられているからであった。",
+  "zh": "这所除了门口便不曾开过一扇窗的屋子，这一天，通体格外像一座隐隐回荡着海涛声的海神鱼鳞宫——当然，跟青木繁笔下那一派浪漫情调，丝毫也不沾边——那是因为，前些日子还厚沉沉地钉在这家神龛背后墙上的、让海虫蛀蚀了的破船板，如今已换成了一片蓝得分外透亮的“艾斯隆”波纹板。",
+  "parent_id": "p0922",
+  "cue_id": "622a2d52402c52a08a65f8327bb025f8",
+  "source_row": 922,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    178
+   ],
+   "zh": [
+    0,
+    131
+   ]
+  },
+  "ruby": [
+   {
+    "start": 36,
+    "end": 38,
+    "form": "韻々",
+    "reading": "いんいん",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.831
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 922
+  },
+  "start": 118.72,
+  "end": 163.88,
+  "sentence": 8,
+  "idx": 8
+ },
+ {
+  "ru": "　神棚にそったうしろ一坪ばかりの壁自体はとりもなおさず、八畳ほどのこの家全体の明りとりともなっていた。",
+  "zh": "沿着神龛背后那一坪来大的整面墙，本身也就成了这整座八张榻榻米大小的屋子采光的地方。",
+  "parent_id": "p0923",
+  "cue_id": "0e5ed6c752ab5c4c98db0e10e5a94c2d",
+  "source_row": 923,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    51
+   ],
+   "zh": [
+    0,
+    41
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.902
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 923
+  },
+  "start": 163.88,
+  "end": 176.51,
+  "sentence": 9,
+  "idx": 9
+ },
+ {
+  "ru": "当世流のこのエスロン波板の壁といえども、山腹にたぐり揚げられた朽ち舟が苔むして、おのずから竜骨を保護するおもむきを有しているこの江津野家の縷々たる年月に早くも溶けあい、",
+  "zh": "便是这时兴的艾斯隆波纹板墙，也早早地融进了江津野家绵绵不断的岁月里。这一家，好比一只拖上半山腰的朽船，苔藓生满了船身，自然而然护住了龙骨。",
+  "parent_id": "p0923",
+  "cue_id": "e251b14b2a2a5bb8bab2aec16919dac8",
+  "source_row": 923,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    51,
+    135
+   ],
+   "zh": [
+    41,
+    110
+   ]
+  },
+  "ruby": [
+   {
+    "start": 69,
+    "end": 70,
+    "form": "縷",
+    "reading": "る",
+    "source": "epub"
+   },
+   {
+    "start": 70,
+    "end": 71,
+    "form": "々",
+    "reading": "る",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.81
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 923
+  },
+  "start": 176.51,
+  "end": 195.05,
+  "sentence": 10,
+  "idx": 10
+ },
+ {
+  "ru": "ゆらめくような波形の青い光を放ち、その海底のもののような光線は、入口土間に置かれた古い大きな水甕や、庭先にころがりこわれたままになっているボラ籠や、そのようなボラ籠のある庭先にかげりはじめている日ざしとまじわりあい、",
+  "zh": "墙上漾起波纹似的蓝光，那仿佛来自海底的光线，和门口泥地间那只又旧又大的水缸，和滚落在院子里、坏了就那么搁着的鲻鱼笼，和那搁着鲻鱼笼的院子里渐渐暗下来的日光，交融在了一起，",
+  "parent_id": "p0923",
+  "cue_id": "cd96f92d1b655ab1ab8fccf4dfe5053c",
+  "source_row": 923,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    135,
+    243
+   ],
+   "zh": [
+    110,
+    195
+   ]
+  },
+  "ruby": [
+   {
+    "start": 19,
+    "end": 20,
+    "form": "海",
+    "reading": "うな",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.848
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 923
+  },
+  "start": 195.05,
+  "end": 219.01,
+  "sentence": 11,
+  "idx": 11
+ },
+ {
+  "ru": "まだ電燈をつけない家の中に──この家のたったひとつの裸電球は、いつも家族たちの食堂の上に垂れているのだった──不思議な明るさをもたらしていた。",
+  "zh": "给还没有点灯的屋里——这家唯一一只光秃秃的电灯泡，向来就垂在一家人吃饭的地方上头——带来了一片奇异的明亮。",
+  "parent_id": "p0923",
+  "cue_id": "e10204106c84518aaf755c256f52f539",
+  "source_row": 923,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    243,
+    314
+   ],
+   "zh": [
+    195,
+    248
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.728
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 923
+  },
+  "start": 219.01,
+  "end": 239.21,
+  "sentence": 12,
+  "idx": 12
+ },
+ {
+  "ru": "　土間から上がってすぐの二畳が家族たちの食堂だった。",
+  "zh": "从泥地间一上去，紧挨着的两张榻榻米，就是一家人的饭厅。",
+  "parent_id": "p0924",
+  "cue_id": "75b266187a8a5083a03250e50422553d",
+  "source_row": 924,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    26
+   ],
+   "zh": [
+    0,
+    27
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.9
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 924
+  },
+  "start": 239.21,
+  "end": 244.97,
+  "sentence": 13,
+  "idx": 13
+ },
+ {
+  "ru": "そこには爺さまの手造りの食卓が、かなりの凹凸が目立つとしても、遠い昔からそうやっておかれているもののように、一種の安定を持って置かれていた。",
+  "zh": "那里摆着老爷爷亲手做的饭桌，虽说高高低低，很是扎眼，却像远古时候起就那么摆着似的，自有一份安稳。",
+  "parent_id": "p0924",
+  "cue_id": "3a1db23267645b94ad34b9253584c199",
+  "source_row": 924,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    26,
+    96
+   ],
+   "zh": [
+    27,
+    75
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.887
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 924
+  },
+  "start": 244.97,
+  "end": 260.51,
+  "sentence": 14,
+  "idx": 14
+ },
+ {
+  "ru": "食卓のかたわらにはなつかしい手鈎のついたあの鉄鍋が置かれていたり、卓の上には爺さまの煙草盆や宝焼酎の三合びんやコップの箸立てやが、縁のかけた年代ものの湯のみ茶碗とともに置かれているのだった。",
+  "zh": "桌旁有时搁着那口带提梁的、叫人怀念的铁锅。桌上，老爷爷的烟盘、三合装的宝牌烧酒瓶、拿玻璃杯充的筷子筒，跟磕缺了口的老茶碗摆在一块儿。",
+  "parent_id": "p0924",
+  "cue_id": "a3bea82265f459549c3214ec6c9c6327",
+  "source_row": 924,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    96,
+    191
+   ],
+   "zh": [
+    75,
+    141
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.839
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 924
+  },
+  "start": 260.51,
+  "end": 282.88,
+  "sentence": 15,
+  "idx": 15
+ },
+ {
+  "ru": "それら決して稜線のととのうことのない小道具類や柱や、勝手な存在の向き向きはしていても、どれひとつとしてこの家から離れては存在しえないちいさな台所用具たちを、波形の青い光はすっぽりとやわらかくくるみこんでいた。",
+  "zh": "那些个边边角角怎么也齐整不了的小物件，那些柱子，还有那各朝各的方向、各有各的模样，却没有一样能离了这家而单独存身的小小炊具，全让那波纹状的蓝光轻轻柔柔地裹住了。",
+  "parent_id": "p0924",
+  "cue_id": "e4e0f00c3c1f5f63b3ce28ff6fcadbe4",
+  "source_row": 924,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    191,
+    295
+   ],
+   "zh": [
+    141,
+    221
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.886
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 924
+  },
+  "start": 282.88,
+  "end": 309.0,
+  "sentence": 16,
+  "idx": 16
+ },
+ {
+  "ru": "　最初この家を訪れた秋にわたくしはこの家の神棚が普通のそれよりずいぶんとおもむきを異にしていることに気づいていた。",
+  "zh": "头一回登门的那个秋天，我就觉出这家的神龛和寻常人家的大不一样。",
+  "parent_id": "p0925",
+  "cue_id": "7e0ba8ee994f5aedba5826a4c1b83fdf",
+  "source_row": 925,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    57
+   ],
+   "zh": [
+    0,
+    31
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.939
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 925
+  },
+  "start": 309.0,
+  "end": 321.02,
+  "sentence": 17,
+  "idx": 17
+ },
+ {
+  "ru": "幾分近視と乱視ぎみのわたくしはこの家の敷居をまたぐとき、いくどもまばたきした末に、小暗い家の中のすぐ目の前の、舟板でしつらえられた壁に、横にさし渡された一間ほどの棚がかけられてあり、恐ろしく煤をかぶった壁と棚と、そしてまた棚の上にずらりと並んだ、なにか形の定かならぬくろぐろした御神体をみたのであった。",
+  "zh": "我眼睛有点近视，又有点散光，迈过这家门槛时，眨巴了好几遍眼睛，才看见幽暗的屋里，就在眼前那面拿船板拼成的墙上，横架着一块约莫一个开间长的搁板。墙和搁板给烟熏得厉害，搁板上又是一溜黑黢黢、辨不出形状的神体。",
+  "parent_id": "p0925",
+  "cue_id": "b16764dbc04858aeb77804e98cc310db",
+  "source_row": 925,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    57,
+    208
+   ],
+   "zh": [
+    31,
+    133
+   ]
+  },
+  "ruby": [
+   {
+    "start": 95,
+    "end": 96,
+    "form": "煤",
+    "reading": "すす",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.861
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 925
+  },
+  "start": 321.02,
+  "end": 357.41,
+  "sentence": 18,
+  "idx": 18
+ },
+ {
+  "ru": "そのような物たちの間にそこだけ煤の薄い、白い瀬戸物の二本の花立てがあり、花立てには替えたての榊の枝と、野菊の花があげられているのをみた。",
+  "zh": "只在这些东西当中，有两只白瓷花筒，独独那上头烟灰薄些，筒里供着新换的杨桐枝和野菊花。",
+  "parent_id": "p0925",
+  "cue_id": "658b647263ec557588fe1f4c30519693",
+  "source_row": 925,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    208,
+    276
+   ],
+   "zh": [
+    133,
+    175
+   ]
+  },
+  "ruby": [
+   {
+    "start": 46,
+    "end": 47,
+    "form": "榊",
+    "reading": "さかき",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.949
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 925
+  },
+  "start": 357.41,
+  "end": 374.82,
+  "sentence": 19,
+  "idx": 19
+ },
+ {
+  "ru": "横にさし渡された一間ほどの棚は一家の神棚であり、ほかに仏壇らしいものも見当たらぬ家の内なので、これは仏壇をもかねているのにちがいなかった。",
+  "zh": "横架的那一个开间来长的搁板，便是一家的神龛了。屋里再找不出别的像佛坛的东西来，想必也兼作佛坛。",
+  "parent_id": "p0925",
+  "cue_id": "71d4bf45b36a51a9ae7224aa391a14fa",
+  "source_row": 925,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    276,
+    345
+   ],
+   "zh": [
+    175,
+    222
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.797
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 925
+  },
+  "start": 374.82,
+  "end": 391.84,
+  "sentence": 20,
+  "idx": 20
+ },
+ {
+  "ru": "　見るからに老い先みじかげな老夫婦と、誰の目にも、──あんわれもだいぶ水俣病の気のまじっとるばい、腰つきも、もののいい方も中風にゃ早か年頃じゃもね──という工合にみえて、",
+  "zh": "江津野一家共六口人。老两口，一看就知道来日无多了。还有老两口的独生儿子。任谁瞧了他都说——那人身上也掺了好些水俣病的症候哟，瞧那腰身，那说话的样儿，这岁数害中风还嫌早呢——",
+  "parent_id": "p0926",
+  "cue_id": "df54344a923c55c1942148d70e245868",
+  "source_row": 926,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    85
+   ],
+   "zh": [
+    0,
+    86
+   ]
+  },
+  "ruby": [
+   {
+    "start": 39,
+    "end": 40,
+    "form": "気",
+    "reading": "け",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.767
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 926
+  },
+  "start": 391.84,
+  "end": 411.77,
+  "sentence": 21,
+  "idx": 21
+ },
+ {
+  "ru": "本人の自覚症状が水俣病の公式的な発生の時期よりいくぶん早すぎたという理由で、いやそれよりも一軒の家から何人も奇病が出ては、お上からいただく生活保護のことでもいちだんと世間がせまいということで、診察を受けにゆくことを遠慮している老夫婦のひとり息子と、",
+  "zh": "可他自己发觉身上不对劲的时候，比官方公布的水俣病发生的日子略早了些。说是因为这个，其实更要紧的是，一户人家要是接二连三出了好些个怪病，单为领官家的生活救济，在人前就越发抬不起头来，因而也就不好意思去看病。",
+  "parent_id": "p0926",
+  "cue_id": "0f86fb45ec6a5592a717337d155a8b1a",
+  "source_row": 926,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    85,
+    209
+   ],
+   "zh": [
+    86,
+    188
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.825
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 926
+  },
+  "start": 411.77,
+  "end": 439.74,
+  "sentence": 22,
+  "idx": 22
+ },
+ {
+  "ru": "（彼のことを村の人たちは清人しゃんとよぶのだった）この息子のもとを逃げ出した嫁女が産んだ三人の孫とが──中の孫の杢太郎少年は排泄すら自由にならぬ胎児性水俣病であるが──計六人が、江津野家の一家であった。",
+  "zh": "（村里人管他叫清人哥。）还有从这儿子身边逃走了的媳妇生下的三个孙子——当中的那个，杢太郎小弟弟，害的是胎儿性水俣病，连大小便也由不得自己。",
+  "parent_id": "p0926",
+  "cue_id": "642362571a5f55d59e2c106df80d9805",
+  "source_row": 926,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    209,
+    310
+   ],
+   "zh": [
+    188,
+    257
+   ]
+  },
+  "ruby": [
+   {
+    "start": 62,
+    "end": 64,
+    "form": "排泄",
+    "reading": "はいせつ",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.821
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 926
+  },
+  "start": 439.74,
+  "end": 467.475,
+  "sentence": 23,
+  "idx": 23
+ }
+]

@@ -1,0 +1,966 @@
+[
+ {
+  "ru": "　猫のいなくなった部落の家々に鼠がふえた。",
+  "zh": "村里没了猫，家家户户的老鼠多了起来。",
+  "parent_id": "p0865",
+  "cue_id": "b5290fc9c0a757f5a2680a297ae727a6",
+  "source_row": 865,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    21
+   ],
+   "zh": [
+    0,
+    18
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.88
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 865
+  },
+  "start": 6.74,
+  "end": 13.61,
+  "sentence": 0
+ },
+ {
+  "ru": "　台所といっても大方が窓もない土間の隅に水甕がひっそり置かれ、水甕の陰に鱗のこびりついた洗い桶があり、茶碗を置く棚が申しわけに外につき出してあるくらいだし、鼠たちは遠慮なしに赤土でこねたへっついの上にかけあがり、鉄鍋の上を通り水甕の縁に飛び移り、吊るされた鈎の手に飛んで伝って、手籠の中に入ったりするのである。",
+  "zh": "说是厨房，多半不过是在连窗也没有的泥地屋一角，悄没声儿地搁着口水缸，水缸背后有只粘着鱼鳞的洗衣盆，往屋外勉强挑出一小截架子来放饭碗罢了。老鼠们毫不客气地蹿上红土和泥砌的锅灶，越过铁锅，跳到水缸沿上，又飞身跳上吊钩的弯头，顺着爬进提篮里去。",
+  "parent_id": "p0866",
+  "cue_id": "02a6460a85d25ac0af9a7b37706730be",
+  "source_row": 866,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    155
+   ],
+   "zh": [
+    0,
+    119
+   ]
+  },
+  "ruby": [
+   {
+    "start": 128,
+    "end": 129,
+    "form": "鈎",
+    "reading": "かぎ",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.888
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 866
+  },
+  "start": 13.61,
+  "end": 52.16,
+  "sentence": 1
+ },
+ {
+  "ru": "吊りさげられた手籠の中には、ゆでたじゃがいもの、食べのこしの薄皮などが入っていたりするのである。",
+  "zh": "吊起来的提篮里，有时有些吃剩下的煮土豆的薄皮儿。",
+  "parent_id": "p0866",
+  "cue_id": "6560738c2a4458f5be532ac4ce6c3b88",
+  "source_row": 866,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    155,
+    203
+   ],
+   "zh": [
+    119,
+    143
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.9
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 866
+  },
+  "start": 52.16,
+  "end": 62.67,
+  "sentence": 2
+ },
+ {
+  "ru": "鼠たちはすぐそのような土間から石垣道にくぐり出る。",
+  "zh": "老鼠们转眼就从这样的泥地屋钻到石墙边的路上来。",
+  "parent_id": "p0866",
+  "cue_id": "2c484bd8366f54938e43191d3374376f",
+  "source_row": 866,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    203,
+    228
+   ],
+   "zh": [
+    143,
+    166
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.966
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 866
+  },
+  "start": 62.67,
+  "end": 69.66,
+  "sentence": 3
+ },
+ {
+  "ru": "おぼろな月明りの道を横切り、石垣をくぐって舟へ飛んで、手ぐりの釣糸やうず高く積まれてひさしく使わない網などを片っ端から噛んだ。",
+  "zh": "横过月色朦胧的小路，钻过石墙，跃上船去，手钓的钓线、堆得老高、许久不曾动用的渔网，挨个儿啃遍。",
+  "parent_id": "p0866",
+  "cue_id": "92167bd8f2405117a8340763f8f87502",
+  "source_row": 866,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    228,
+    291
+   ],
+   "zh": [
+    166,
+    213
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.905
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 866
+  },
+  "start": 69.66,
+  "end": 86.97,
+  "sentence": 4
+ },
+ {
+  "ru": "ひたひたと打つ夜ふけの波の間に、カリリ、カリリ、と石垣にそってつながれている舟のあちこちで、夜ごとに音がするのである。",
+  "zh": "深夜，一声声轻轻拍来的波浪声中，沿石墙系着的一条条船上，夜夜都能听见这儿一声咯吱，那儿一声咯吱。",
+  "parent_id": "p0866",
+  "cue_id": "7f76ae90aa0c5f7b9b673810e5289adc",
+  "source_row": 866,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    291,
+    350
+   ],
+   "zh": [
+    213,
+    261
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.787
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 866
+  },
+  "start": 86.97,
+  "end": 101.76,
+  "sentence": 5
+ },
+ {
+  "ru": "舟たちは曳き綱をながくのばして、鼠を逃れていた。",
+  "zh": "船儿放长了缆绳，躲避着老鼠。",
+  "parent_id": "p0866",
+  "cue_id": "12dc35c088d4522c9cf39b3356449885",
+  "source_row": 866,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    350,
+    374
+   ],
+   "zh": [
+    261,
+    275
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.926
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 866
+  },
+  "start": 101.76,
+  "end": 111.42,
+  "sentence": 6
+ },
+ {
+  "ru": "　沖の糠餌には寄らないボラやチヌの大魚が、ふらふらと朝の渚にたどりつく。",
+  "zh": "在外海，拿糠作饵也引不过来的大鲻鱼、大黑鲷，却晃晃悠悠地漂到了清晨的水边。",
+  "parent_id": "p0867",
+  "cue_id": "81dd0ec75f2b5156a74c7b7108841e31",
+  "source_row": 867,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    36
+   ],
+   "zh": [
+    0,
+    37
+   ]
+  },
+  "ruby": [
+   {
+    "start": 3,
+    "end": 5,
+    "form": "糠餌",
+    "reading": "ぬかえ",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.683
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 867
+  },
+  "start": 111.42,
+  "end": 122.03,
+  "sentence": 7
+ },
+ {
+  "ru": "水あそびしているちいさな子どもたちは、キャッキャッと声をあげながら、波の間からそのような魚を抱えあげてくるのだった。",
+  "zh": "玩水的小娃娃们尖声欢笑着，从波浪里把这样的鱼一条条抱了起来。",
+  "parent_id": "p0867",
+  "cue_id": "32abe2e90c7c52b095dd5ff3c53fd69d",
+  "source_row": 867,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    36,
+    94
+   ],
+   "zh": [
+    37,
+    67
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.903
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 867
+  },
+  "start": 122.03,
+  "end": 133.05,
+  "sentence": 8
+ },
+ {
+  "ru": "ボラもチヌも、捉えられると、背びれや胸びれをいっぱいにぴいんと拡げたまま、かすかに、びち、びち、とふるえていた。",
+  "zh": "鲻鱼也好，黑鲷也好，一被捉住，背鳍胸鳍便全都硬挺挺地张开着，只微微地，啪，啪，颤动几下。",
+  "parent_id": "p0867",
+  "cue_id": "0d198d802ba6520fb63a792f0e62e3e4",
+  "source_row": 867,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    94,
+    150
+   ],
+   "zh": [
+    67,
+    111
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.846
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 867
+  },
+  "start": 133.05,
+  "end": 146.44,
+  "sentence": 9
+ },
+ {
+  "ru": "　国道三号線は熱いほこりをしずめて海岸線にそってのび、月ノ浦も茂道も湯堂も、部落の夏はひっそりしていた。",
+  "zh": "三号国道上，灼热的尘土沉落了，路沿着海岸线伸向远方。月之浦，茂道，汤堂，村落的夏天静悄悄的。",
+  "parent_id": "p0868",
+  "cue_id": "2a7d3a1bee6a55f1b64e4f830af0c596",
+  "source_row": 868,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    52
+   ],
+   "zh": [
+    0,
+    46
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.719
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 868
+  },
+  "start": 146.44,
+  "end": 162.85,
+  "sentence": 10
+ },
+ {
+  "ru": "子どもたちは、手応えのない魚獲りに飽きると渚を走り出す。",
+  "zh": "捉起鱼来手上全不见挣扎，孩子们玩腻了，撒腿沿着水边跑。",
+  "parent_id": "p0868",
+  "cue_id": "940548a288625d7ea01702d9817a19ee",
+  "source_row": 868,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    52,
+    80
+   ],
+   "zh": [
+    46,
+    73
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.719
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 868
+  },
+  "start": 162.85,
+  "end": 170.26,
+  "sentence": 11
+ },
+ {
+  "ru": "岩蔭や海ぞいにつづく湧き水のほとりで、小魚をとって食う水鳥たちが、口ばしを水に漬けたまま、ふく、ふく、と息をしていて飛び立つことができないでいた。",
+  "zh": "岩石背阴处，沿海一路涌出的泉水边，捉小鱼吃的水鸟把嘴喙浸在水里，呼，呼，喘着气，怎么也飞不起来。",
+  "parent_id": "p0868",
+  "cue_id": "0172d3c2da03504f84091e573b5fb29d",
+  "source_row": 868,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    80,
+    153
+   ],
+   "zh": [
+    73,
+    121
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.897
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 868
+  },
+  "start": 170.26,
+  "end": 188.18,
+  "sentence": 12
+ },
+ {
+  "ru": "子どもたちが拾いあげると、だらりとやわらかい首をたれ、せつなげに目をあけたまま死んだ。",
+  "zh": "孩子们把它们捡起来，软绵绵的脖颈就耷拉了下去，眼睛痛苦地睁着，死了。",
+  "parent_id": "p0868",
+  "cue_id": "8412f31e00cd5d9ea17d6747f9495b96",
+  "source_row": 868,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    153,
+    196
+   ],
+   "zh": [
+    121,
+    155
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.929
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 868
+  },
+  "start": 188.18,
+  "end": 199.91,
+  "sentence": 13
+ },
+ {
+  "ru": "鹿児島県出水郡米ノ津前田あたりから水俣湾の渚は、茂道、湯堂、月ノ浦、百間、明神、梅戸、丸島、大廻り、水俣川川口の八幡舟津、日当、大崎ガ鼻、湯の児の海岸へと、そのような鳥たちの死骸がおちており、砂の中の貝たちは日に日に口をあけて、日が照ると、渚はそれらの腐臭が一面に漂うのである。",
+  "zh": "从鹿儿岛县出水郡米之津前田一带起，沿着水俣湾的水际，茂道、汤堂、月之浦、百间、明神、梅户、丸岛、大迴，水俣川河口的八幡舟津、日当、大崎岬，直到汤之儿的海岸，四下里都落着这样的鸟尸。沙里的贝，一天比一天多地张开了口，日头一晒，整个水边就飘满了这一切腐烂的臭气。",
+  "parent_id": "p0868",
+  "cue_id": "db388248a9b05410b588f70d470202c9",
+  "source_row": 868,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    196,
+    335
+   ],
+   "zh": [
+    155,
+    284
+   ]
+  },
+  "ruby": [
+   {
+    "start": 37,
+    "end": 39,
+    "form": "明神",
+    "reading": "みようじん",
+    "source": "epub"
+   },
+   {
+    "start": 40,
+    "end": 42,
+    "form": "梅戸",
+    "reading": "うめど",
+    "source": "epub"
+   },
+   {
+    "start": 43,
+    "end": 45,
+    "form": "丸島",
+    "reading": "まるしま",
+    "source": "epub"
+   },
+   {
+    "start": 46,
+    "end": 48,
+    "form": "大廻",
+    "reading": "おおまわ",
+    "source": "epub"
+   },
+   {
+    "start": 56,
+    "end": 60,
+    "form": "八幡舟津",
+    "reading": "はちまんふなつ",
+    "source": "epub"
+   },
+   {
+    "start": 61,
+    "end": 63,
+    "form": "日当",
+    "reading": "ひあて",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.71
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 868
+  },
+  "start": 199.91,
+  "end": 245.16,
+  "sentence": 14
+ },
+ {
+  "ru": "　海は網を入れればねっとりと絡みついて重く、それは魚群を入れた重さではなかった。",
+  "zh": "大海，一下网就黏稠稠地缠住网，沉甸甸的，那可不是兜住了鱼群的分量。",
+  "parent_id": "p0869",
+  "cue_id": "a29c8e9ce3095eca9a0eb239ac97e18f",
+  "source_row": 869,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    40
+   ],
+   "zh": [
+    0,
+    33
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.955
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 869
+  },
+  "start": 245.16,
+  "end": 255.31,
+  "sentence": 15
+ },
+ {
+  "ru": "工場の排水口を中心に、沖の恋路島から袋湾、茂道湾、それから反対側の明神ガ崎にかけて、漁場の底には網を絡める厚い糊状の沈澱物があった。",
+  "zh": "以工厂排水口为中心，从海上的恋路岛直到袋湾、茂道湾，又一直到另一头的明神岬，渔场海底积着厚厚一层缠网的糨糊样沉淀物。",
+  "parent_id": "p0869",
+  "cue_id": "82cfe3a429785a6187412ccc62df98f2",
+  "source_row": 869,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    40,
+    106
+   ],
+   "zh": [
+    33,
+    91
+   ]
+  },
+  "ruby": [
+   {
+    "start": 13,
+    "end": 15,
+    "form": "恋路",
+    "reading": "こき",
+    "source": "epub"
+   },
+   {
+    "start": 50,
+    "end": 51,
+    "form": "絡",
+    "reading": "から",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.758
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 869
+  },
+  "start": 255.31,
+  "end": 274.11,
+  "sentence": 16
+ },
+ {
+  "ru": "重い網をたぐれば、その沈澱物は海を濁して漂いあがり、いやな臭いを立てた。",
+  "zh": "一把一把收起沉重的网来，那沉淀物就漂浮起来，搅浑了海水，发出一股难闻的气味。",
+  "parent_id": "p0869",
+  "cue_id": "b316de56a38f54919f921a7a4b3630a1",
+  "source_row": 869,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    106,
+    142
+   ],
+   "zh": [
+    91,
+    129
+   ]
+  },
+  "ruby": [
+   {
+    "start": 17,
+    "end": 18,
+    "form": "濁",
+    "reading": "にご",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.791
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 869
+  },
+  "start": 274.11,
+  "end": 283.27,
+  "sentence": 17
+ },
+ {
+  "ru": "漁民たちはその臭いから追われるように魚の気の少ない網をふり濯いで帰ってくる。",
+  "zh": "渔民们像叫那股子气味追赶着似的，把几乎不见鱼影的网抖一抖，涮一涮，便回来了。",
+  "parent_id": "p0869",
+  "cue_id": "c742cb5a0742581ead97c1b185cf7baf",
+  "source_row": 869,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    142,
+    180
+   ],
+   "zh": [
+    129,
+    167
+   ]
+  },
+  "ruby": [
+   {
+    "start": 29,
+    "end": 30,
+    "form": "濯",
+    "reading": "すす",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.848
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 869
+  },
+  "start": 283.27,
+  "end": 292.17,
+  "sentence": 18
+ },
+ {
+  "ru": "高台から見る海はよどみ、べっとりした暗緑色だった。",
+  "zh": "从高处望去，海水滞着不动，黏糊糊一片暗绿。",
+  "parent_id": "p0869",
+  "cue_id": "2526b1ccef895c2481885233caf04622",
+  "source_row": 869,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    180,
+    205
+   ],
+   "zh": [
+    167,
+    188
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.667
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 869
+  },
+  "start": 292.17,
+  "end": 301.14,
+  "sentence": 19
+ },
+ {
+  "ru": "見てみろ、海が海の色しとらんぞ、部落の者は寄り寄りそういって坂道に佇んだ。",
+  "zh": "瞧瞧，海都没个海的颜色喽，村里人三三两两，这样说着，在坡道上站住了脚。",
+  "parent_id": "p0869",
+  "cue_id": "0d9ea23282ad5dd2ad7f0828219edd8f",
+  "source_row": 869,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    205,
+    242
+   ],
+   "zh": [
+    188,
+    223
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.81
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 869
+  },
+  "start": 301.14,
+  "end": 315.08,
+  "sentence": 20
+ },
+ {
+  "ru": "若者たちは眼を光らせて舟を乗りまわし、ドベ臭くなった海の臭を嗅いできて、あそこも臭かった、そこも臭うなっとるぞといいあった。",
+  "zh": "年轻人两眼放光，驾着船四处转，去闻那变得一股臭泥味的海，回来互相说，那边也臭了，那头也有味啦。",
+  "parent_id": "p0869",
+  "cue_id": "cbcc9787f68d5c0dad2aea98f3ec9aa9",
+  "source_row": 869,
+  "source_part": 7,
+  "source_range": {
+   "ja": [
+    242,
+    304
+   ],
+   "zh": [
+    223,
+    270
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.899
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 869
+  },
+  "start": 315.08,
+  "end": 330.34,
+  "sentence": 21
+ },
+ {
+  "ru": "　土用が来て、村の鍼灸院にはもぐさの煙がたちこめていて、煙の下に這う人びとの中でハイカラ病が増えた。",
+  "zh": "三伏天到了，村里的针灸院艾烟缭绕，伏在烟雾底下的人们中间，得时髦病的多了起来。",
+  "parent_id": "p0870",
+  "cue_id": "7a2fe8421ec65a6f9cfc0a08b52be2c8",
+  "source_row": 870,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    50
+   ],
+   "zh": [
+    0,
+    39
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.869
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 870
+  },
+  "start": 330.34,
+  "end": 345.82,
+  "sentence": 22
+ },
+ {
+  "ru": "赤土の段々畑も、まばらな針葉樹の林道も、村全体が炒り上げられるようだった。",
+  "zh": "红土的梯田也好，针叶树林间稀稀落落的林道也好，整个村子像要给炒干了。",
+  "parent_id": "p0870",
+  "cue_id": "b672ed16d4c75b1fa47e70931572661a",
+  "source_row": 870,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    50,
+    87
+   ],
+   "zh": [
+    39,
+    73
+   ]
+  },
+  "ruby": [
+   {
+    "start": 24,
+    "end": 25,
+    "form": "炒",
+    "reading": "い",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.771
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 870
+  },
+  "start": 345.82,
+  "end": 357.46,
+  "sentence": 23
+ },
+ {
+  "ru": "坂道のところを茂平に背負われ、リヤカーに便乗させてもらってきたゆきは、背中から腕、足じゅうに火のともったもぐさを、びっしりつけたまま、急に、う、う、うう、と呻き声をあげて跳ねあがり、驚いた皆が押え切れぬような恐ろしい力で、開けはなされた鍼灸院の障子を突き外して暴れまわり、縁から転げて悶絶した。",
+  "zh": "阿雪上坡那一段由茂平背着，又搭了人家的双轮手拉车才来到这儿。她从背脊到胳膊，直到两腿两脚，密密麻麻敷满了点着火的艾绒，忽然，呜，呜，呜呜，呻吟着一跃而起，那一身骇人的力气，吓坏了的大伙儿怎么也按不住。她一头撞脱了针灸院敞开着的纸拉门，四处狂冲乱闯，从外廊上翻滚下去，痛得昏死了过去。",
+  "parent_id": "p0870",
+  "cue_id": "f247d63be6a95995902318ae59a22a7f",
+  "source_row": 870,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    87,
+    234
+   ],
+   "zh": [
+    73,
+    214
+   ]
+  },
+  "ruby": [
+   {
+    "start": 78,
+    "end": 79,
+    "form": "呻",
+    "reading": "うめ",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.772
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 870
+  },
+  "start": 357.46,
+  "end": 392.28,
+  "sentence": 24
+ },
+ {
+  "ru": "　ゆきや、止しゃんの嫁御や、網元の末娘など十人くらいが、二岬ほど先の海のそばの街の伝染病院にかつぎこまれて間もなく、白い上衣を着た熊本の大学病院の先生方やら、市役所の人々が来て、一日がかりで村中の診察と調査が念入りに行なわれ、生活ぶりを、中でも食い物のことなどを聞かれ、軽い「よいよい」状の者たちは特に調べようがながかった。",
+  "zh": "阿雪、阿止的媳妇、渔网东家的小女儿等约十个人，被抬进隔着两个岬角的海边镇上的传染病医院。没过多久，身穿白上衣的熊本大学医院的大夫们和市政府的人都来了，花了整整一天，给全村人仔仔细细做了诊察和调查，问日子怎么过，尤其细问了平常吃些什么。有几分“摇摆瘫”模样的人，查得格外久。",
+  "parent_id": "p0871",
+  "cue_id": "54d57cad33915871b647d37fc1c3948c",
+  "source_row": 871,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    162
+   ],
+   "zh": [
+    0,
+    136
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.844
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 871
+  },
+  "start": 392.28,
+  "end": 433.559,
+  "sentence": 25
+ }
+]

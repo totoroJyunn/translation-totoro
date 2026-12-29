@@ -1,0 +1,1898 @@
+[
+ {
+  "ru": "あとがき",
+  "zh": "后记",
+  "parent_id": "p1862",
+  "cue_id": "da36bda08be25326ab157d3d7aa82839",
+  "source_row": 1862,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    4
+   ],
+   "zh": [
+    0,
+    2
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1862
+  },
+  "start": 0.45,
+  "end": 3.28,
+  "sentence": 0
+ },
+ {
+  "ru": "　政府見解発表後、昭和四十三年十月から始まった数次の補償交渉は、水俣病患者互助会側が提示した死者千三百万円患者年額六十万円に対し、チッソ側はゼロ回答をもってこれにうそぶいている。",
+  "zh": "政府见解发表以后，自昭和四十三年十月起，赔偿交涉已进行了数轮。水俣病患者互助会方面提出，死者每人一千三百万日元，患者每人每年六十万日元，智索方面却傲然以一个零作答。",
+  "parent_id": "p1863",
+  "cue_id": "0143abe0dfe75c308f9d159e02afc91d",
+  "source_row": 1863,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    89
+   ],
+   "zh": [
+    0,
+    82
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.897
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1863
+  },
+  "start": 3.28,
+  "end": 31.23,
+  "sentence": 1
+ },
+ {
+  "ru": "第三者機関あっせんに、ふたたび互助会が依頼した寺本熊本県知事に、江頭社長は、",
+  "zh": "互助会再度托熊本县知事寺本从中斡旋，物色第三方机构。江头社长对寺本知事说，",
+  "parent_id": "p1863",
+  "cue_id": "08bd1156c0755e5da395c7395b2f16d6",
+  "source_row": 1863,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    89,
+    127
+   ],
+   "zh": [
+    82,
+    119
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.765
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1863
+  },
+  "start": 31.23,
+  "end": 40.94,
+  "sentence": 2
+ },
+ {
+  "ru": "「チッソとしては三十四年暮れの見舞金契約は有効。",
+  "zh": "“智索认为，三十四年年底签订的慰问金契约有效。",
+  "parent_id": "p1864",
+  "cue_id": "2716ea7fbfca51c69311a466004d9a61",
+  "source_row": 1864,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    24
+   ],
+   "zh": [
+    0,
+    23
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.906
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1864
+  },
+  "start": 40.94,
+  "end": 46.7,
+  "sentence": 3
+ },
+ {
+  "ru": "補償交渉はチッソの好意でおこなわれており、補償金は見舞金の上積みを考えている」",
+  "zh": "赔偿交涉是出于智索的一片好意才进行的。至于赔偿金，考虑在慰问金的基础上再加一些。”",
+  "parent_id": "p1864",
+  "cue_id": "19ce2a7317de5a5ca81aeebecdfedee2",
+  "source_row": 1864,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    24,
+    63
+   ],
+   "zh": [
+    23,
+    64
+   ]
+  },
+  "ruby": [
+   {
+    "start": 29,
+    "end": 31,
+    "form": "上積",
+    "reading": "うわづ",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.882
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1864
+  },
+  "start": 46.7,
+  "end": 55.65,
+  "sentence": 4
+ },
+ {
+  "ru": "　と発言。さらに十二月十九日、厚生省への要望書の中で「追加補償問題」という言葉を使い、従来の見舞金契約書を有効とする補償態度をさらに明確化、",
+  "zh": "进而，十二月十九日，在给厚生省的意见书中，他又用了“追加赔偿问题”这几个字，愈发明确地表明他在赔偿问题上的态度，即原有的慰问金契约书依然有效，",
+  "parent_id": "p1865",
+  "cue_id": "8d88655b1a4c5d76aa09424ba07862f5",
+  "source_row": 1865,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    70
+   ],
+   "zh": [
+    0,
+    71
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.845
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1865
+  },
+  "start": 55.65,
+  "end": 72.86,
+  "sentence": 5
+ },
+ {
+  "ru": "「互助会の要求額が非常に高いので難航しているが、これは一企業一地域の問題ではなく公正な基準を求める必要があると思う」（熊日）と居直るに至った。",
+  "zh": "“互助会要求的数额很高，交涉因而困难重重。不过，这并非一家企业、一个地区的问题，我认为有必要寻求公正的标准。”（《熊本日日新闻》）竟至如此理直气壮。",
+  "parent_id": "p1866",
+  "cue_id": "9505b7ef7a82536d9055847e38418388",
+  "source_row": 1866,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    71
+   ],
+   "zh": [
+    0,
+    74
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.896
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1866
+  },
+  "start": 72.86,
+  "end": 88.24,
+  "sentence": 6
+ },
+ {
+  "ru": "この言葉には、十五年の歳月を経て政府見解が出された後も、一企業が、一地域に対しておこなった自らの極罪に対し、万全の償いをもって天下の前に服さねばならぬという態度は、ごうもみうけられない。",
+  "zh": "整整十五年，政府见解终于发表了，然而，一家企业对一个地区犯下滔天罪行，理应在天下人面前服罪，尽一切可能作出补偿。在这番话里，丝毫看不出这样的态度。",
+  "parent_id": "p1866",
+  "cue_id": "3e348724ea9855cdac7b56245416b2cb",
+  "source_row": 1866,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    71,
+    164
+   ],
+   "zh": [
+    74,
+    147
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.838
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1866
+  },
+  "start": 88.24,
+  "end": 110.65,
+  "sentence": 7
+ },
+ {
+  "ru": "「──公正な審判に服する」というならとにかく、恐るべき厚顔無恥、わたくしたちにこの上まだ、〈ことば〉がありうるであろうか、とわたくしは思い沈む。",
+  "zh": "要说是“——服从公正的审判”，倒也罢了。面对这骇人的厚颜无耻，我们难道还可能有〈言语〉吗？一念及此，我的心便沉下去。",
+  "parent_id": "p1867",
+  "cue_id": "65c2de49c1115201aad01ce00f79ad27",
+  "source_row": 1867,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    72
+   ],
+   "zh": [
+    0,
+    58
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.903
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1867
+  },
+  "start": 110.65,
+  "end": 129.12,
+  "sentence": 8
+ },
+ {
+  "ru": "　ここにして、補償交渉のゼロ地点にとじこめられ、市民たちの形なき迫害と無視のなかで、死につつある患者たちの吐く言葉となるのである。",
+  "zh": "到了这里，便只剩下患者们吐出的话。他们给禁锢在赔偿交涉的零点上，在市民们无形的迫害和漠视中，正在死去。",
+  "parent_id": "p1868",
+  "cue_id": "ca63d663c8fd50d5b994177c52787b41",
+  "source_row": 1868,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    65
+   ],
+   "zh": [
+    0,
+    51
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.973
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1868
+  },
+  "start": 129.12,
+  "end": 147.69,
+  "sentence": 9
+ },
+ {
+  "ru": "「銭は一銭もいらん。",
+  "zh": "“钱，一分钱也不要。",
+  "parent_id": "p1869",
+  "cue_id": "d08407eefc1954dd9fa0a9a0aaeb5a0c",
+  "source_row": 1869,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    10
+   ],
+   "zh": [
+    0,
+    10
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.818
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1869
+  },
+  "start": 147.69,
+  "end": 150.96,
+  "sentence": 10
+ },
+ {
+  "ru": "そのかわり、会社のえらか衆の、上から順々に、水銀母液ば飲んでもらおう。",
+  "zh": "只求公司里那些大人物，从最上头起，挨个儿喝下水银母液。",
+  "parent_id": "p1869",
+  "cue_id": "1dbd6cf85e145ce39e3162f0027dd578",
+  "source_row": 1869,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    10,
+    45
+   ],
+   "zh": [
+    10,
+    37
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.93
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1869
+  },
+  "start": 150.96,
+  "end": 161.01,
+  "sentence": 11
+ },
+ {
+  "ru": "上から順々に、四十二人死んでもらう。",
+  "zh": "从最上头起，挨个儿，请四十二个人去死。",
+  "parent_id": "p1869",
+  "cue_id": "6e8ae7534bfe57f3b410e2a12b28a686",
+  "source_row": 1869,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    184,
+    202
+   ],
+   "zh": [
+    146,
+    165
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1869
+  },
+  "start": 161.01,
+  "end": 166.44,
+  "sentence": 12
+ },
+ {
+  "ru": "奥さんがたにも飲んでもらう。",
+  "zh": "太太们也请喝。",
+  "parent_id": "p1869",
+  "cue_id": "295ee2a21b575bf6be724c4dfd9d7106",
+  "source_row": 1869,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    202,
+    216
+   ],
+   "zh": [
+    165,
+    172
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.857
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1869
+  },
+  "start": 166.44,
+  "end": 168.95,
+  "sentence": 13
+ },
+ {
+  "ru": "胎児性の生まれるように。",
+  "zh": "好生出胎儿性水俣病的孩子来。",
+  "parent_id": "p1869",
+  "cue_id": "7d20a4e3b2b55896b22460b5bd4bed49",
+  "source_row": 1869,
+  "source_part": 7,
+  "source_range": {
+   "ja": [
+    216,
+    228
+   ],
+   "zh": [
+    172,
+    186
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1869
+  },
+  "start": 168.95,
+  "end": 172.87,
+  "sentence": 14
+ },
+ {
+  "ru": "そのあと順々に六十九人、水俣病になってもらう。",
+  "zh": "接下来，挨个儿，请六十九个人得上水俣病。",
+  "parent_id": "p1869",
+  "cue_id": "2ff09a3c034f577f92edae8dd435db84",
+  "source_row": 1869,
+  "source_part": 8,
+  "source_range": {
+   "ja": [
+    228,
+    251
+   ],
+   "zh": [
+    186,
+    206
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.909
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1869
+  },
+  "start": 172.87,
+  "end": 179.41,
+  "sentence": 15
+ },
+ {
+  "ru": "あと百人ぐらい潜在患者になってもらう。",
+  "zh": "再请一百来个人当潜在患者。",
+  "parent_id": "p1869",
+  "cue_id": "b6a1a6c98dce5cecac9344d0362f3dbb",
+  "source_row": 1869,
+  "source_part": 9,
+  "source_range": {
+   "ja": [
+    251,
+    270
+   ],
+   "zh": [
+    206,
+    219
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1869
+  },
+  "start": 179.41,
+  "end": 184.38,
+  "sentence": 16
+ },
+ {
+  "ru": "それでよか」",
+  "zh": "这就行了。”",
+  "parent_id": "p1869",
+  "cue_id": "5f5ca97877735b9abadc6d79f67fb327",
+  "source_row": 1869,
+  "source_part": 10,
+  "source_range": {
+   "ja": [
+    270,
+    276
+   ],
+   "zh": [
+    219,
+    225
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1869
+  },
+  "start": 184.38,
+  "end": 189.11,
+  "sentence": 17
+ },
+ {
+  "ru": "　もはやそれは、死霊あるいは生霊たちの言葉というべきである。",
+  "zh": "这已经该说是死灵，或是生灵的话了。",
+  "parent_id": "p1870",
+  "cue_id": "4ba7efbfea585820a8e558a711b1a2c0",
+  "source_row": 1870,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    30
+   ],
+   "zh": [
+    0,
+    17
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.906
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1870
+  },
+  "start": 189.11,
+  "end": 201.39,
+  "sentence": 18
+ },
+ {
+  "ru": "　補償交渉の推移を見つづけていて、はしなくも私は足尾鉱毒事件谷中村残留民の高田仙次郎を思いおこす。",
+  "zh": "一路看着赔偿交涉的推移，我不由得想起足尾矿毒事件中留守谷中村的高田仙次郎。",
+  "parent_id": "p1871",
+  "cue_id": "7ca9169aaee25af49440b11efe77cf57",
+  "source_row": 1871,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    49
+   ],
+   "zh": [
+    0,
+    37
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.779
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1871
+  },
+  "start": 201.39,
+  "end": 214.04,
+  "sentence": 19
+ },
+ {
+  "ru": "彼は文盲にして役人たちに土地買収承諾の印を、献納書だと詐りとられてしまい、谷中残留民に対する強制破壊の直前、「本当に国家が必要ならば私の土地と家屋は無代で国家に献納します」といい、田中正造は仙次郎に「貴下は神のごとしです」と書き送った。",
+  "zh": "他不识字，官吏们骗他说是捐献书，哄他在土地收购同意书上盖了章。就在谷中村留守村民的家园即将遭到强行拆毁之际，他说，“国家要是真有需要，我的土地和房屋，情愿分文不取，献给国家。”田中正造给仙次郎去信写道，“您有如神明。”",
+  "parent_id": "p1871",
+  "cue_id": "be3738953f595eb69332538ca5c2396b",
+  "source_row": 1871,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    49,
+    167
+   ],
+   "zh": [
+    37,
+    146
+   ]
+  },
+  "ruby": [
+   {
+    "start": 27,
+    "end": 28,
+    "form": "詐",
+    "reading": "いつわ",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.854
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1871
+  },
+  "start": 214.04,
+  "end": 245.43,
+  "sentence": 20
+ },
+ {
+  "ru": "（私はこの章のある「思想の科学」日本民主主義の原型特集号（一九六二年九月号）を座右にひきよせ、水俣病にかかわる自己との対話のよすがとしていることを、ここに記さねばならない。）",
+  "zh": "（我得在这里记上一笔。载有这一章的《思想的科学》“日本民主主义的原型”专号〔一九六二年九月号〕，我总是拉到手边来，借它同那个与水俣病牵连在一起的自己对话。）",
+  "parent_id": "p1871",
+  "cue_id": "fe5416d1ba405f39955390f0c2992bab",
+  "source_row": 1871,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    167,
+    254
+   ],
+   "zh": [
+    146,
+    224
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.771
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1871
+  },
+  "start": 245.43,
+  "end": 264.24,
+  "sentence": 21
+ },
+ {
+  "ru": "　水俣病患者たちがしばしばいう「──水俣病患者のわたしたちがモノいえば、国家のため、県のため、市のためになりまっせん……」という言葉は、仙次郎では国に提供するのは個人の私有財産であるが（もちろん生存権であったが）、七十数年後の水俣病事件では、日本資本主義がさらなる苛酷度をもって繁栄の名のもとに食い尽くすものは、もはや直接個人のいのちそのものであることを、わたくしたちは知る。",
+  "zh": "水俣病患者常常说，“——我们这些水俣病人要是一开口，对国家不好，对县不好，对市里也不好……”从这句话里，我们知道，在仙次郎那时候，献给国家的还是个人的私有财产（当然，那也就是生存权）。而七十多年后的水俣病事件中，日本资本主义以更甚的残酷，打着繁荣的旗号，一口吃尽的，已径直是一个人自己的性命了。",
+  "parent_id": "p1872",
+  "cue_id": "f6af55e8ac4b5421adeea379304efaeb",
+  "source_row": 1872,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    188
+   ],
+   "zh": [
+    0,
+    147
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.913
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1872
+  },
+  "start": 264.24,
+  "end": 310.02,
+  "sentence": 22
+ },
+ {
+  "ru": "谷中村の怨念は幽暗の水俣によみがえった。",
+  "zh": "谷中村的怨念，在幽暗的水俣复活了。",
+  "parent_id": "p1872",
+  "cue_id": "a82023d9e57f5ae78a7c15a8f20ab3ea",
+  "source_row": 1872,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    188,
+    208
+   ],
+   "zh": [
+    147,
+    164
+   ]
+  },
+  "ruby": [
+   {
+    "start": 4,
+    "end": 6,
+    "form": "怨念",
+    "reading": "おんねん",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.815
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1872
+  },
+  "start": 310.02,
+  "end": 319.63,
+  "sentence": 23
+ },
+ {
+  "ru": "　ここに登場する人びとはその意味のみならず、この国の農漁民の、つまりわたくしたちの、祖像であり、ひとびとの魂には、わたくしたち自身のはるかな原思想が韻々と宿されているのである。",
+  "zh": "在这里出场的人们，不只在这层意义上，都是这个国家的农民渔民，也就是我们自己的先祖之像。他们的灵魂中，悠悠回响着我们自己遥远的原初思想。",
+  "parent_id": "p1873",
+  "cue_id": "0da14b9ac85e56da8196fc2d70752c68",
+  "source_row": 1873,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    88
+   ],
+   "zh": [
+    0,
+    67
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.928
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1873
+  },
+  "start": 319.63,
+  "end": 338.31,
+  "sentence": 24
+ },
+ {
+  "ru": "このようにして、ほろぼされるものたちになりかわり、生まれでるものたちの祖像を、わたくしは新潟水俣病患者たちの姿の中にみいだす。",
+  "zh": "就这样，我在新潟水俣病患者的身影里，发现了那些代被毁灭者而生的人们的先祖之像。",
+  "parent_id": "p1873",
+  "cue_id": "8e2f8bad0ab35c5a8ef269a5efbbccf6",
+  "source_row": 1873,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    88,
+    151
+   ],
+   "zh": [
+    67,
+    106
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.831
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1873
+  },
+  "start": 338.31,
+  "end": 354.32,
+  "sentence": 25
+ },
+ {
+  "ru": "「昔なら、両親の仇、きょうだいの仇、オレ自身の仇をとりにゆくところだ。",
+  "zh": "“要搁从前，我早就去给爹娘报仇，给兄弟姐妹报仇，给我自个儿报仇了。",
+  "parent_id": "p1874",
+  "cue_id": "7dbdc0957915570789aad6b0ca428766",
+  "source_row": 1874,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    35
+   ],
+   "zh": [
+    0,
+    33
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.718
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1874
+  },
+  "start": 354.32,
+  "end": 362.67,
+  "sentence": 26
+ },
+ {
+  "ru": "昭電の奴らなんて、どんな家に住んで、どんな食いものを食って、どんな金で、渡世をしているもんだか、ロクな金で暮らしているはずがねえ。",
+  "zh": "昭电那帮家伙，住的什么房子，吃的什么饭，拿的什么钱过日子呀？他们花的，哪儿会是正经来路的钱。",
+  "parent_id": "p1874",
+  "cue_id": "577564074d315de883439521d6be8173",
+  "source_row": 1874,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    35,
+    100
+   ],
+   "zh": [
+    33,
+    79
+   ]
+  },
+  "ruby": [
+   {
+    "start": 36,
+    "end": 38,
+    "form": "渡世",
+    "reading": "とせい",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.853
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1874
+  },
+  "start": 362.67,
+  "end": 374.9,
+  "sentence": 27
+ },
+ {
+  "ru": "人を殺したその金で。",
+  "zh": "杀了人得来的钱哪。",
+  "parent_id": "p1874",
+  "cue_id": "716f5f3332b65b69a3297128443139e3",
+  "source_row": 1874,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    100,
+    110
+   ],
+   "zh": [
+    79,
+    88
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1874
+  },
+  "start": 374.9,
+  "end": 378.57,
+  "sentence": 28
+ },
+ {
+  "ru": "　あいつら、殺してやっても、殺しがいもねえような人間だ。",
+  "zh": "“那帮人，杀了他们都不值当动手。",
+  "parent_id": "p1875",
+  "cue_id": "9f1fb93bb48e5b77b54fd106090451be",
+  "source_row": 1875,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    28
+   ],
+   "zh": [
+    0,
+    16
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.893
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1875
+  },
+  "start": 378.57,
+  "end": 383.57,
+  "sentence": 29
+ },
+ {
+  "ru": "オラが助からねえのは、人間のクズのような昭電の奴らのせいではねえ。",
+  "zh": "我不得救，可不是因为昭电那群人渣。",
+  "parent_id": "p1875",
+  "cue_id": "15b4818c9c8e5f318471a9323e5b7628",
+  "source_row": 1875,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    28,
+    61
+   ],
+   "zh": [
+    16,
+    33
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.947
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1875
+  },
+  "start": 383.57,
+  "end": 390.79,
+  "sentence": 30
+ },
+ {
+  "ru": "オラがねむれねえのは、九州の患者さんたちが助からねえからだ。",
+  "zh": "我夜里睡不着，是因为九州的病友们还没得救。",
+  "parent_id": "p1875",
+  "cue_id": "b19c28dd8e9959ab839d22d72dd557ba",
+  "source_row": 1875,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    61,
+    91
+   ],
+   "zh": [
+    33,
+    54
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.857
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1875
+  },
+  "start": 390.79,
+  "end": 398.05,
+  "sentence": 31
+ },
+ {
+  "ru": "オレがもし総理大臣だったら、笑わねえでくんねえよ、オレがもし大臣だったら、水俣の患者さんのなかで、ともかく救ってあげたい人は、社会復帰できるひとを先に、最高の医学と、最高の社会福祉とで救ってみせる。",
+  "zh": "我要是当了首相，求你别笑我呀，我要是当了大臣，水俣的病友里，无论如何我想先救那些还能回到社会上去的人，拿最好的医学，最好的社会福利，我一定救给你看。",
+  "parent_id": "p1875",
+  "cue_id": "b9536464c2d0592bb138d138aa027926",
+  "source_row": 1875,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    91,
+    190
+   ],
+   "zh": [
+    54,
+    128
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.879
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1875
+  },
+  "start": 398.05,
+  "end": 421.45,
+  "sentence": 32
+ },
+ {
+  "ru": "二番目にタカエちゃんのような、ああ、あの人は復帰できるのだろうか、あの人と会ったのは一分もない、四十秒だ。",
+  "zh": "第二个呢，就是像高江姑娘那样的，唉，她还能回到社会上去吗？我见她连一分钟也不到，四十秒。",
+  "parent_id": "p1875",
+  "cue_id": "63641228480a59849ab9428404c80d24",
+  "source_row": 1875,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    190,
+    243
+   ],
+   "zh": [
+    128,
+    172
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.877
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1875
+  },
+  "start": 421.45,
+  "end": 433.94,
+  "sentence": 33
+ },
+ {
+  "ru": "だけどオレは自分が患者だから、ひとめでその人の指のおきかた、目の色で患者の気持がわかる。",
+  "zh": "可我自个儿是病人，瞧一眼那人的指头怎么搁的，眼睛里什么神色，病人的心情我就懂了。",
+  "parent_id": "p1875",
+  "cue_id": "ea86d4447d17526b9743dc8c8f1117e6",
+  "source_row": 1875,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    243,
+    287
+   ],
+   "zh": [
+    172,
+    212
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.92
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1875
+  },
+  "start": 433.94,
+  "end": 444.98,
+  "sentence": 34
+ },
+ {
+  "ru": "坂上さんがいったんですよ、あんたら、新潟の人たちは、水俣のものが犠牲になったおかげで助かったでしょうがと。",
+  "zh": "坂上女士跟我说，你们新潟的人，亏得我们水俣人做了牺牲，才得救了吧。",
+  "parent_id": "p1875",
+  "cue_id": "c04774c218695fadbdaba9cdccc2a4b8",
+  "source_row": 1875,
+  "source_part": 7,
+  "source_range": {
+   "ja": [
+    287,
+    340
+   ],
+   "zh": [
+    212,
+    245
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.879
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1875
+  },
+  "start": 444.98,
+  "end": 457.08,
+  "sentence": 35
+ },
+ {
+  "ru": "オレはしかし助からねえ。",
+  "zh": "可我没得救。",
+  "parent_id": "p1875",
+  "cue_id": "9a3ecd28e7985c20a4eac3e95db6d588",
+  "source_row": 1875,
+  "source_part": 8,
+  "source_range": {
+   "ja": [
+    340,
+    352
+   ],
+   "zh": [
+    245,
+    251
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.917
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1875
+  },
+  "start": 457.08,
+  "end": 459.95,
+  "sentence": 36
+ },
+ {
+  "ru": "あの人たちが助からねえと……」",
+  "zh": "那些人要是得不了救，我就……”",
+  "parent_id": "p1875",
+  "cue_id": "26e19e4505b15f10a643276e825d414a",
+  "source_row": 1875,
+  "source_part": 9,
+  "source_range": {
+   "ja": [
+    352,
+    367
+   ],
+   "zh": [
+    251,
+    266
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1875
+  },
+  "start": 459.95,
+  "end": 464.34,
+  "sentence": 37
+ },
+ {
+  "ru": "　この青年の父親はもつれる言葉をつづりあわせていう。",
+  "zh": "这青年的父亲，把纠缠在一处的字音一点一点缀起来，说，",
+  "parent_id": "p1876",
+  "cue_id": "75b38886a1f7527ca86397bf592f274e",
+  "source_row": 1876,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    26
+   ],
+   "zh": [
+    0,
+    26
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.897
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1876
+  },
+  "start": 464.34,
+  "end": 471.68,
+  "sentence": 38
+ },
+ {
+  "ru": "「昭電の廃液が基盤になっていると国が結論出しましたねえ。",
+  "zh": "“国家总算下了结论，说根子在昭电的废液上了呀。",
+  "parent_id": "p1877",
+  "cue_id": "19ffc15252ba5d6fbc80a38127138993",
+  "source_row": 1877,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    28
+   ],
+   "zh": [
+    0,
+    23
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.886
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1877
+  },
+  "start": 471.68,
+  "end": 479.49,
+  "sentence": 39
+ },
+ {
+  "ru": "九州の方も、水俣市民の形なき迫害もあって、まだまだ死んだ仏は浮かばれめえ。",
+  "zh": "九州那边，又有水俣市民无形的迫害，死去的亡人，怕是还远远不得超生。",
+  "parent_id": "p1877",
+  "cue_id": "9214db3eb0125722b906d43e49eeaecf",
+  "source_row": 1877,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    28,
+    65
+   ],
+   "zh": [
+    23,
+    56
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.854
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1877
+  },
+  "start": 479.49,
+  "end": 490.29,
+  "sentence": 40
+ },
+ {
+  "ru": "それでもおら、世の中は進むもんだと思っておりますがね。",
+  "zh": "可我呀，还是觉得世道总是往前走的。",
+  "parent_id": "p1877",
+  "cue_id": "8ba99176038b5b7a94a836b980d43aae",
+  "source_row": 1877,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    65,
+    92
+   ],
+   "zh": [
+    56,
+    73
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.964
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1877
+  },
+  "start": 490.29,
+  "end": 497.45,
+  "sentence": 41
+ },
+ {
+  "ru": "十五年前にはいまの結論は考えられなかった。",
+  "zh": "十五年前，做梦也想不到会有今天这个结论。",
+  "parent_id": "p1877",
+  "cue_id": "11d837771f08515a900aa3c68c0aaa70",
+  "source_row": 1877,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    92,
+    113
+   ],
+   "zh": [
+    73,
+    93
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1877
+  },
+  "start": 497.45,
+  "end": 503.44,
+  "sentence": 42
+ },
+ {
+  "ru": "昭電がんばっているようだけれども、こうなりゃあ根くらべだ。",
+  "zh": "昭电好像还在硬撑，到了这步田地，就看谁能熬得过谁啦。",
+  "parent_id": "p1877",
+  "cue_id": "ae4472fcbd6b507db6067a63b7075ab7",
+  "source_row": 1877,
+  "source_part": 5,
+  "source_range": {
+   "ja": [
+    113,
+    142
+   ],
+   "zh": [
+    93,
+    119
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.867
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1877
+  },
+  "start": 503.44,
+  "end": 509.32,
+  "sentence": 43
+ },
+ {
+  "ru": "訴訟うった仲間では、暮しに困る家といやあ、おれんちばっかりだ。",
+  "zh": "打官司的伙伴里头，要说过日子犯难的，单单我一家。",
+  "parent_id": "p1877",
+  "cue_id": "5dadb1efca85513f81c6e5193ab129f4",
+  "source_row": 1877,
+  "source_part": 6,
+  "source_range": {
+   "ja": [
+    142,
+    173
+   ],
+   "zh": [
+    119,
+    143
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.971
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1877
+  },
+  "start": 509.32,
+  "end": 516.31,
+  "sentence": 44
+ },
+ {
+  "ru": "なあに負けはしねえ、おれの家、ひとりのこらず、水銀にやられちまって、この上なんにももうこわくねえ。",
+  "zh": "嗐，输不了。我家里没一个逃过，全叫水银给害了，还有什么好怕的。",
+  "parent_id": "p1877",
+  "cue_id": "2d5a0df78a0d5f0d913df5dff9ce7600",
+  "source_row": 1877,
+  "source_part": 7,
+  "source_range": {
+   "ja": [
+    173,
+    222
+   ],
+   "zh": [
+    143,
+    174
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.816
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1877
+  },
+  "start": 516.31,
+  "end": 528.76,
+  "sentence": 45
+ },
+ {
+  "ru": "ほかの家は田畑あるし、たまにヤツメとったり鮭とったりゆうゆうとしたもんだ、決して負けるこたあねえ」",
+  "zh": "别的人家有田有地，时不时捞点儿八目鳗，打点儿鲑鱼，从容得很。绝不会输的。”",
+  "parent_id": "p1877",
+  "cue_id": "be5a58a6edc5573e9ecad4985eb44dc4",
+  "source_row": 1877,
+  "source_part": 8,
+  "source_range": {
+   "ja": [
+    222,
+    271
+   ],
+   "zh": [
+    174,
+    211
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.88
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1877
+  },
+  "start": 528.76,
+  "end": 542.33,
+  "sentence": 46
+ },
+ {
+  "ru": "　極限状況を超えて光芒を放つ人間の美しさと、企業の論理とやらに寄生する者との、あざやかな対比をわたくしたちはみることができるのである。",
+  "zh": "越过极限处境，放射出光芒的人的美，同那些寄生于所谓企业逻辑的人，我们在这里看到了何等鲜明的对照。",
+  "parent_id": "p1878",
+  "cue_id": "6dc8d002673551d6a4e775afadda939d",
+  "source_row": 1878,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    67
+   ],
+   "zh": [
+    0,
+    48
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.881
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1878
+  },
+  "start": 542.33,
+  "end": 557.89,
+  "sentence": 47
+ },
+ {
+  "ru": "　──意識の故郷であれ、実在の故郷であれ、今日この国の棄民政策の刻印をうけて潜在スクラップ化している部分を持たない都市、農漁村があるであろうか。",
+  "zh": "——无论是意识里的故乡，还是实有的故乡，在今日的这个国家，可还有哪一座城市、哪一个农渔村，内部没有一部分打上了国家弃民政策的烙印，正暗暗地沦为废料呢？",
+  "parent_id": "p1880",
+  "cue_id": "10f306638fe1515faeffe3874f1169f5",
+  "source_row": 1880,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    72
+   ],
+   "zh": [
+    0,
+    75
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.741
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1880
+  },
+  "start": 557.89,
+  "end": 572.89,
+  "sentence": 48
+ },
+ {
+  "ru": "このような意識のネガを風土の水に漬けながら、心情の出郷を遂げざるを得なかった者たちにとって、故郷とは、もはやあの、出奔した切ない未来である。",
+  "zh": "有些人，把这样一张意识的底片浸在乡土的水里，却不得不在感情上背井离乡。对于他们，故乡如今已是那个出奔了的、令人心痛的未来了。",
+  "parent_id": "p1880",
+  "cue_id": "05dcaeb99c805667b46ec9d908c7a9a4",
+  "source_row": 1880,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    72,
+    142
+   ],
+   "zh": [
+    75,
+    137
+   ]
+  },
+  "ruby": [
+   {
+    "start": 57,
+    "end": 59,
+    "form": "出奔",
+    "reading": "しゆつぽん",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.94
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1880
+  },
+  "start": 572.89,
+  "end": 588.86,
+  "sentence": 49
+ },
+ {
+  "ru": "　地方を出てゆく者と、居ながらにして出郷を遂げざるを得ないものとの等距離に身を置きあうことができれば、わたくしたちは故郷を再び媒体にして、民衆の心情とともに、おぼろげな抽象世界である未来を、共有できそうにおもう。",
+  "zh": "倘若离乡远去的人，同身在家乡却不得不离乡的人，能够彼此站在等距离的位置上，那么我们似乎就能再以故乡为媒介，同民众的心情一道，共享未来这个朦胧的抽象世界。",
+  "parent_id": "p1881",
+  "cue_id": "bbd16eac42a45be9a3f3dbf4c7b989d1",
+  "source_row": 1881,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    106
+   ],
+   "zh": [
+    0,
+    76
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.906
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1881
+  },
+  "start": 588.86,
+  "end": 614.34,
+  "sentence": 50
+ },
+ {
+  "ru": "その密度の中に彼らの唄があり、私たちの詩もあろうというものだ。",
+  "zh": "在那浓密处，有他们的歌，想来也会有我们的诗。",
+  "parent_id": "p1881",
+  "cue_id": "de7477b1a03b5fd6b4c2da7ae025250f",
+  "source_row": 1881,
+  "source_part": 2,
+  "source_range": {
+   "ja": [
+    106,
+    137
+   ],
+   "zh": [
+    76,
+    98
+   ]
+  },
+  "ruby": [
+   {
+    "start": 19,
+    "end": 20,
+    "form": "詩",
+    "reading": "ポエム",
+    "source": "epub"
+   }
+  ],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.914
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1881
+  },
+  "start": 614.34,
+  "end": 622.74,
+  "sentence": 51
+ },
+ {
+  "ru": "そこで私たちの作業を記録主義とよぶことにする……と私は現代の記録を出すについて書いている。",
+  "zh": "于是，我们且把自己的工作叫作记录主义……这是我在创办《现代的记录》时写下的话。",
+  "parent_id": "p1881",
+  "cue_id": "b7bda7f9565c5fe093addf02faa2501a",
+  "source_row": 1881,
+  "source_part": 3,
+  "source_range": {
+   "ja": [
+    137,
+    182
+   ],
+   "zh": [
+    98,
+    137
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1881
+  },
+  "start": 622.74,
+  "end": 636.7,
+  "sentence": 52
+ },
+ {
+  "ru": "未完のこの書の経緯を、いくばくかはそれで伝えているようにおもう。",
+  "zh": "我想，这几句话多少也道出了这部未完之书的来龙去脉。",
+  "parent_id": "p1881",
+  "cue_id": "56aa555ef0f959b38437f5cf2e5970c0",
+  "source_row": 1881,
+  "source_part": 4,
+  "source_range": {
+   "ja": [
+    182,
+    214
+   ],
+   "zh": [
+    137,
+    162
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.941
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1881
+  },
+  "start": 636.7,
+  "end": 643.98,
+  "sentence": 53
+ },
+ {
+  "ru": "　──一九六八年十二月二十一日未明──",
+  "zh": "——一九六八年十二月二十一日黎明前——",
+  "parent_id": "p1885",
+  "cue_id": "0d60462e609b5ec3b06ae2b963ecf95b",
+  "source_row": 1885,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    19
+   ],
+   "zh": [
+    0,
+    19
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 0.769
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1885
+  },
+  "start": 646.35,
+  "end": 652.85,
+  "sentence": 54
+ },
+ {
+  "ru": "石牟礼道子",
+  "zh": "石牟礼道子",
+  "parent_id": "p1886",
+  "cue_id": "eca586552bbf54a5bce4d8e75f4b0eaf",
+  "source_row": 1886,
+  "source_part": 1,
+  "source_range": {
+   "ja": [
+    0,
+    5
+   ],
+   "zh": [
+    0,
+    5
+   ]
+  },
+  "ruby": [],
+  "alignment": {
+   "translation_status": "imported_unreviewed",
+   "status": "file_import",
+   "confidence": 1.0
+  },
+  "translation_provenance": {
+   "provider": "AI",
+   "status": "unreviewed",
+   "source": "对照底稿.json",
+   "row": 1886
+  },
+  "start": 652.85,
+  "end": 654.8,
+  "sentence": 55
+ }
+]
